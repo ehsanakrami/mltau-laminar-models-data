@@ -1,0 +1,51 @@
+{
+    "versions": {
+        "numpy": "2.3.5",
+        "scipy": "1.16.3",
+        "scikit_fem": "12.0.2"
+    },
+    "scope": "classical steady Q2/Q1 Stokes MMS; no learned multiplier",
+    "cases": [
+        {
+            "n": 2,
+            "free_dofs": 109,
+            "velocity_l2": 0.05788580413660262,
+            "velocity_h1_seminorm": 0.9735628416453356,
+            "pressure_l2": 0.05920515957119446,
+            "divergence_l2": 0.5207726306268526,
+            "max_free_residual": 5.551115123125783e-17
+        },
+        {
+            "n": 4,
+            "free_dofs": 1155,
+            "velocity_l2": 0.024499242941342925,
+            "velocity_h1_seminorm": 0.5847991005619989,
+            "pressure_l2": 0.014759082752532996,
+            "divergence_l2": 0.49518913338028037,
+            "max_free_residual": 3.0161914400782505e-16
+        },
+        {
+            "n": 8,
+            "free_dofs": 10855,
+            "velocity_l2": 0.0018714968875642012,
+            "velocity_h1_seminorm": 0.0992816098926026,
+            "pressure_l2": 0.0035736333371737808,
+            "divergence_l2": 0.07324044389962193,
+            "max_free_residual": 1.6237229385801328e-15
+        }
+    ],
+    "rates": {
+        "velocity_l2": [
+            1.2404724175828006,
+            3.710472614707077
+        ],
+        "velocity_h1_seminorm": [
+            0.735333012810017,
+            2.558342677714397
+        ],
+        "pressure_l2": [
+            2.004119844770702,
+            2.0461395402477094
+        ]
+    }
+}

@@ -1,0 +1,23 @@
+SH                     e_u 2.677813003780e-02 (archived 2.677813003780e-02) e_p 1.938440913662e-02 (archived 1.938440913662e-02) e_div 2.674693e-01
+same-target constant   e_u 1.657815648910e-02 (archived 1.657815648910e-02) e_p 1.354707021485e-02 (archived 1.354707021485e-02) e_div 2.746720e-01
+pressure ridge         e_u 1.249041544818e-02 (archived 1.249041544818e-02) e_p 8.375222192604e-03 (archived 8.375222192604e-03) e_div 2.771303e-01
+ridge/constant: e_u 0.7534 e_p 0.6182 e_div 1.0090; ridge/SH e_div 1.0361
+error maxima on the former 641^2 grid [np.float64(0.06198033806504477), np.float64(0.056951815905219805), np.float64(0.08193450247282635)] = former colour ranges [0.061980338065, 0.0569518159052, 0.0819345024728]
+exact pressure mean 0.405284734569 (4/pi^2 = 0.405284734569)
+row 0: exact range [-0.999988, 0.999988] shown on +-1.0; error scale 0..6.197009e-02; per arm max sh 6.197009e-02, const 3.942825e-02, ridge 3.173076e-02
+row 1: exact range [-0.999988, 0.999988] shown on +-1.0; error scale 0..5.689594e-02; per arm max sh 5.689594e-02, const 3.597912e-02, ridge 2.660767e-02
+row 2: exact range [-0.405261, 0.594715] shown on +-0.6; error scale 0..8.193450e-02; per arm max sh 8.193450e-02, const 5.459726e-02, ridge 3.320758e-02
+[supp_ridge_mms_fields.pdf] compacted: fonts subset (CFF), 12 field rasters JPEG q90, metadata removed
+[supp_ridge_mms_fields] file figures/elev_20261213/supp_ridge_mms_fields.pdf size 227.7 kB sha256 c65ae533023fd4e0cf4483b460a484d47c4a8d72831d402831423f702acc4c78
+[supp_ridge_mms_fields] pdffonts:
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+LIZODU+LMRoman8-Regular              Type 1C           WinAnsi          yes yes no       9  0
+RFCSCV+LMMathItalic9-Regular         Type 1C           WinAnsi          yes yes no      11  0
+ZCRXES+LMRoman9-Regular              Type 1C           WinAnsi          yes yes no      13  0
+RKJZTP+LMMathItalic8-Regular         Type 1C           Custom           yes yes no      16  0
+YVQHSM+LMMathItalic7-Regular         Type 1C           Custom           yes yes no      18  0
+YTYXEB+LMRoman8-Regular              Type 1C           WinAnsi          yes yes no      20  0
+VQUKIL+LMMathSymbols9-Regular        Type 1C           Custom           yes yes no      25  0
+DUMYIS+LMRoman9-Regular              Type 1C           Custom           yes yes no      33  0
+

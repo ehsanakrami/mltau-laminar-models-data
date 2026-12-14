@@ -1,0 +1,192 @@
+[
+  {
+    "arm": "constant",
+    "admitted_with_SH": 12,
+    "standalone_C_admitted": 13,
+    "SH_joint": 7,
+    "constant_SH_joint": 7,
+    "common_pairs": 12,
+    "family_pairs": {
+      "mms": 3,
+      "kov": 4,
+      "poly": 4,
+      "gaussian": 1
+    },
+    "ratios": {
+      "velocity_L2": 1.0,
+      "p_L2": 1.0,
+      "div_L2": 1.0
+    },
+    "family_pressure_ratios": {
+      "mms": 1.0,
+      "kov": 1.0,
+      "poly": 1.0,
+      "gaussian": 1.0
+    },
+    "penalized_loss": 1.1218652194291197,
+    "criteria": {
+      "admissions": false,
+      "joint_count": true,
+      "every_family_common_pair": true,
+      "pressure": false,
+      "velocity": true,
+      "divergence": true,
+      "case_velocity": true,
+      "case_divergence": true,
+      "family_pressure": true
+    },
+    "eligible": false
+  },
+  {
+    "arm": "old_ridge",
+    "admitted_with_SH": 13,
+    "standalone_C_admitted": 13,
+    "SH_joint": 9,
+    "constant_SH_joint": 7,
+    "common_pairs": 12,
+    "family_pairs": {
+      "mms": 3,
+      "kov": 4,
+      "poly": 4,
+      "gaussian": 1
+    },
+    "ratios": {
+      "velocity_L2": 0.9289090418916807,
+      "p_L2": 0.8299991870007005,
+      "div_L2": 1.0137976855627338
+    },
+    "family_pressure_ratios": {
+      "mms": 0.6767419756525791,
+      "kov": 0.9726907822386373,
+      "poly": 0.7876151206675638,
+      "gaussian": 1.0011687315915703
+    },
+    "penalized_loss": 0.6639783512575608,
+    "criteria": {
+      "admissions": true,
+      "joint_count": true,
+      "every_family_common_pair": true,
+      "pressure": true,
+      "velocity": true,
+      "divergence": true,
+      "case_velocity": true,
+      "case_divergence": true,
+      "family_pressure": true
+    },
+    "eligible": false
+  },
+  {
+    "arm": "a025",
+    "admitted_with_SH": 13,
+    "standalone_C_admitted": 13,
+    "SH_joint": 8,
+    "constant_SH_joint": 7,
+    "common_pairs": 12,
+    "family_pairs": {
+      "mms": 3,
+      "kov": 4,
+      "poly": 4,
+      "gaussian": 1
+    },
+    "ratios": {
+      "velocity_L2": 0.9861111246047137,
+      "p_L2": 0.9775869952206592,
+      "div_L2": 1.0063512379496589
+    },
+    "family_pressure_ratios": {
+      "mms": 0.9458348218491485,
+      "kov": 0.9899265064898453,
+      "poly": 0.9840144535112065,
+      "gaussian": 1.0000031472853217
+    },
+    "penalized_loss": 0.8019680745866141,
+    "criteria": {
+      "admissions": true,
+      "joint_count": true,
+      "every_family_common_pair": true,
+      "pressure": false,
+      "velocity": true,
+      "divergence": true,
+      "case_velocity": true,
+      "case_divergence": true,
+      "family_pressure": true
+    },
+    "eligible": false
+  },
+  {
+    "arm": "a050",
+    "admitted_with_SH": 13,
+    "standalone_C_admitted": 13,
+    "SH_joint": 8,
+    "constant_SH_joint": 7,
+    "common_pairs": 12,
+    "family_pairs": {
+      "mms": 3,
+      "kov": 4,
+      "poly": 4,
+      "gaussian": 1
+    },
+    "ratios": {
+      "velocity_L2": 0.9706827539171458,
+      "p_L2": 0.9525709086519104,
+      "div_L2": 1.0128517579068792
+    },
+    "family_pressure_ratios": {
+      "mms": 0.8792803670316259,
+      "kov": 0.9799302018700301,
+      "poly": 0.9713303561674682,
+      "gaussian": 1.0003160161012716
+    },
+    "penalized_loss": 0.7784703771041479,
+    "criteria": {
+      "admissions": true,
+      "joint_count": true,
+      "every_family_common_pair": true,
+      "pressure": false,
+      "velocity": true,
+      "divergence": true,
+      "case_velocity": true,
+      "case_divergence": true,
+      "family_pressure": true
+    },
+    "eligible": false
+  },
+  {
+    "arm": "a100",
+    "admitted_with_SH": 13,
+    "standalone_C_admitted": 13,
+    "SH_joint": 8,
+    "constant_SH_joint": 7,
+    "common_pairs": 12,
+    "family_pairs": {
+      "mms": 3,
+      "kov": 4,
+      "poly": 4,
+      "gaussian": 1
+    },
+    "ratios": {
+      "velocity_L2": 0.9238554437095122,
+      "p_L2": 0.8772581817616038,
+      "div_L2": 1.0254043606319367
+    },
+    "family_pressure_ratios": {
+      "mms": 0.6654475014140689,
+      "kov": 0.9567825692721044,
+      "poly": 0.9572063964747065,
+      "gaussian": 1.0021029598485016
+    },
+    "penalized_loss": 0.704122252544374,
+    "criteria": {
+      "admissions": true,
+      "joint_count": true,
+      "every_family_common_pair": true,
+      "pressure": true,
+      "velocity": true,
+      "divergence": false,
+      "case_velocity": true,
+      "case_divergence": true,
+      "family_pressure": true
+    },
+    "eligible": false
+  }
+]

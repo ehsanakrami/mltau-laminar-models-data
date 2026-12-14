@@ -1,0 +1,22 @@
+% Paired geometric-mean ratios ML-S/comparator per mesh block, from the per-case confirmation record.
+{\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{Stretched (12 cases)} & \multicolumn{3}{c}{Isotropic (12 cases)} & All 24\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(l){8-8}
+Comparator & $e_u$ & $e_p$ & $\ediv$ & $e_u$ & $e_p$ & $\ediv$ & $e_u$\\
+\midrule
+$c=1/64$ & 0.531 & 0.356 & 0.910 & 1.065 & 0.798 & 0.997 & 0.752\\
+$c=1/32$ & 0.511 & 0.336 & 0.934 & 1.060 & 0.939 & 1.000 & 0.736\\
+$c=1/16$ (validation constant) & 0.482 & 0.308 & 0.970 & 1.039 & 1.038 & 1.001 & 0.708\\
+$c=1/8$ & 0.443 & 0.272 & 1.013 & 0.992 & 1.087 & 0.998 & 0.663\\
+$c=1/4$ & 0.387 & 0.227 & 1.053 & 0.903 & 1.090 & 0.988 & 0.591\\
+coth & 0.327 & 0.188 & 1.077 & 0.892 & 1.361 & 0.964 & 0.540\\
+metric & 0.291 & 0.174 & 1.017 & 0.786 & 0.776 & 1.000 & 0.478\\
+directional coth & 0.415 & 0.254 & 0.999 & 0.892 & 1.361 & 0.964 & 0.609\\
+Earlier metric-RSS implementation & 0.273 & 0.160 & 1.071 & 0.596 & 0.614 & 0.968 & 0.403\\
+Earlier metric-coth implementation & 0.428 & 0.264 & 0.999 & 0.881 & 1.425 & 0.955 & 0.614\\
+Earlier spatial network & 0.555 & 0.373 & 1.045 & 0.788 & 0.640 & 0.926 & 0.661\\
+SH & 0.228 & 0.130 & 1.131 & 0.583 & 0.651 & 0.932 & 0.365\\
+\bottomrule
+\end{tabular}}

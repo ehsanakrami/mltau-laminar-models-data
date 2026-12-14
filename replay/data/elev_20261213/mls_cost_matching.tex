@@ -1,0 +1,78 @@
+\begin{longtable}{llrrrr}
+\caption{Discrete-grid cost-only matching of ML-S against each classical
+control, with the budget set by the median wall time of ML-S on its own grid.
+$e_u/e_{u,b}$ is the velocity error of ML-S on its grid divided by that of
+comparator $b$ on the selected grid (below one favours ML-S); a dash denotes
+no complete affordable comparator grid. The adverse columns use the third
+quartile of the ML-S wall times and the first quartile of the comparator's.}
+\label{tab:supp-extended-cost-matching}\\
+\toprule
+ML-S grid & Comparator & Selected grid & $e_u/e_{u,b}$ & Adverse grid & Adverse ratio\\\midrule
+\endfirsthead
+\multicolumn{6}{l}{Table \thetable{} (continued)}\\
+\toprule
+ML-S grid & Comparator & Selected grid & $e_u/e_{u,b}$ & Adverse grid & Adverse ratio\\\midrule
+\endhead
+\bottomrule
+\endfoot
+MMS $24\times24$ & SH & $48\times48$ & 2.420 & $48\times48$ & 2.420\\
+MMS $24\times24$ & coth & $48\times48$ & 4.379 & $48\times48$ & 4.379\\
+MMS $24\times24$ & metric & -- & -- & $48\times48$ & 2.581\\
+MMS $24\times24$ & dir. coth & $48\times48$ & 4.379 & $48\times48$ & 4.379\\
+MMS $24\times24$ & $c=1/16$ & $48\times48$ & 4.257 & $48\times48$ & 4.257\\
+MMS $36\times36$ & SH & $48\times48$ & 1.180 & $48\times48$ & 1.180\\
+MMS $36\times36$ & coth & $48\times48$ & 2.135 & $64\times64$ & 3.846\\
+MMS $36\times36$ & metric & $48\times48$ & 1.259 & $48\times48$ & 1.259\\
+MMS $36\times36$ & dir. coth & $48\times48$ & 2.135 & $48\times48$ & 2.135\\
+MMS $36\times36$ & $c=1/16$ & $48\times48$ & 2.076 & $48\times48$ & 2.076\\
+MMS $48\times48$ & SH & $48\times48$ & 0.727 & $48\times48$ & 0.727\\
+MMS $48\times48$ & coth & $64\times64$ & 2.371 & $64\times64$ & 2.371\\
+MMS $48\times48$ & metric & $48\times48$ & 0.776 & $48\times48$ & 0.776\\
+MMS $48\times48$ & dir. coth & $48\times48$ & 1.316 & $48\times48$ & 1.316\\
+MMS $48\times48$ & $c=1/16$ & $48\times48$ & 1.280 & $48\times48$ & 1.280\\
+MMS $64\times64$ & SH & $64\times64$ & 0.736 & $64\times64$ & 0.736\\
+MMS $64\times64$ & coth & $64\times64$ & 1.340 & $64\times64$ & 1.340\\
+MMS $64\times64$ & metric & $64\times64$ & 0.782 & $64\times64$ & 0.782\\
+MMS $64\times64$ & dir. coth & $64\times64$ & 1.340 & $64\times64$ & 1.340\\
+MMS $64\times64$ & $c=1/16$ & $64\times64$ & 1.293 & $64\times64$ & 1.293\\
+Kovasznay $24\times24$ & SH & $48\times48$ & 1.891 & $48\times48$ & 1.891\\
+Kovasznay $24\times24$ & coth & $48\times48$ & 2.532 & $48\times48$ & 2.532\\
+Kovasznay $24\times24$ & metric & $48\times48$ & 3.329 & $48\times48$ & 3.329\\
+Kovasznay $24\times24$ & dir. coth & $48\times48$ & 2.532 & $48\times48$ & 2.532\\
+Kovasznay $24\times24$ & $c=1/16$ & $48\times48$ & 3.510 & $48\times48$ & 3.510\\
+Kovasznay $36\times36$ & SH & $48\times48$ & 0.883 & $48\times48$ & 0.883\\
+Kovasznay $36\times36$ & coth & $48\times48$ & 1.182 & $48\times48$ & 1.182\\
+Kovasznay $36\times36$ & metric & $48\times48$ & 1.555 & $48\times48$ & 1.555\\
+Kovasznay $36\times36$ & dir. coth & $48\times48$ & 1.182 & $48\times48$ & 1.182\\
+Kovasznay $36\times36$ & $c=1/16$ & $48\times48$ & 1.639 & $48\times48$ & 1.639\\
+Kovasznay $48\times48$ & SH & $48\times48$ & 0.506 & $48\times48$ & 0.506\\
+Kovasznay $48\times48$ & coth & $48\times48$ & 0.678 & $48\times48$ & 0.678\\
+Kovasznay $48\times48$ & metric & $48\times48$ & 0.891 & $64\times64$ & 1.576\\
+Kovasznay $48\times48$ & dir. coth & $48\times48$ & 0.678 & $48\times48$ & 0.678\\
+Kovasznay $48\times48$ & $c=1/16$ & $48\times48$ & 0.940 & $48\times48$ & 0.940\\
+Kovasznay $64\times64$ & SH & $64\times64$ & 0.460 & $64\times64$ & 0.460\\
+Kovasznay $64\times64$ & coth & $64\times64$ & 0.664 & $64\times64$ & 0.664\\
+Kovasznay $64\times64$ & metric & $64\times64$ & 0.890 & $64\times64$ & 0.890\\
+Kovasznay $64\times64$ & dir. coth & $64\times64$ & 0.664 & $64\times64$ & 0.664\\
+Kovasznay $64\times64$ & $c=1/16$ & $64\times64$ & 0.937 & $64\times64$ & 0.937\\
+Stretched MMS $48\times6$ & SH & $112\times14$ & 2.891 & $144\times18$ & 5.187\\
+Stretched MMS $48\times6$ & coth & $144\times18$ & 8.526 & $144\times18$ & 8.526\\
+Stretched MMS $48\times6$ & metric & $144\times18$ & 5.334 & $144\times18$ & 5.334\\
+Stretched MMS $48\times6$ & dir. coth & $144\times18$ & 10.342 & $144\times18$ & 10.342\\
+Stretched MMS $48\times6$ & $c=1/16$ & $144\times18$ & 10.058 & $144\times18$ & 10.058\\
+Stretched MMS $80\times10$ & SH & $112\times14$ & 0.545 & $144\times18$ & 0.978\\
+Stretched MMS $80\times10$ & coth & $144\times18$ & 1.608 & $144\times18$ & 1.608\\
+Stretched MMS $80\times10$ & metric & $112\times14$ & 0.582 & $144\times18$ & 1.006\\
+Stretched MMS $80\times10$ & dir. coth & $112\times14$ & 1.093 & $144\times18$ & 1.950\\
+Stretched MMS $80\times10$ & $c=1/16$ & $112\times14$ & 1.075 & $144\times18$ & 1.897\\
+Stretched MMS $112\times14$ & SH & $144\times18$ & 0.525 & $144\times18$ & 0.525\\
+Stretched MMS $112\times14$ & coth & $144\times18$ & 0.863 & $144\times18$ & 0.863\\
+Stretched MMS $112\times14$ & metric & $144\times18$ & 0.540 & $144\times18$ & 0.540\\
+Stretched MMS $112\times14$ & dir. coth & $144\times18$ & 1.046 & $144\times18$ & 1.046\\
+Stretched MMS $112\times14$ & $c=1/16$ & $144\times18$ & 1.017 & $144\times18$ & 1.017\\
+Stretched MMS $144\times18$ & SH & $144\times18$ & 0.307 & $144\times18$ & 0.307\\
+Stretched MMS $144\times18$ & coth & $144\times18$ & 0.505 & $144\times18$ & 0.505\\
+Stretched MMS $144\times18$ & metric & $144\times18$ & 0.316 & $144\times18$ & 0.316\\
+Stretched MMS $144\times18$ & dir. coth & $144\times18$ & 0.613 & $144\times18$ & 0.613\\
+Stretched MMS $144\times18$ & $c=1/16$ & $144\times18$ & 0.596 & $144\times18$ & 0.596\\
+\end{longtable}

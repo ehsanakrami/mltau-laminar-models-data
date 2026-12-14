@@ -1,0 +1,2 @@
+n = 32 (2D): largest relative difference of the scores, untuned arms 6.10e-14, calibrated arms 5.22e-14; pairs {'cal_SH': ([0.47723309339045483, 0.007812500000000002], [0.47723309339044995, 0.007812500000000002]), 'cal_coth': ([1.3926088017668814, 0.007812500000000002], [1.3926088017668221, 0.007812500000000002])}; seconds default 40.5, nested dissection 49.5
+exit 0

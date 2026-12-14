@@ -1,0 +1,103 @@
+{
+  "primary_comparator": {
+    "level": 6,
+    "time_tag": 4
+  },
+  "sensitivity_comparators": [
+    {
+      "level": 5,
+      "time_tag": 4
+    },
+    {
+      "level": 6,
+      "time_tag": 2
+    }
+  ],
+  "pressure_probe_y": 0.199999,
+  "our_pressure_probe_y": 0.2,
+  "archive_sha256": "08db59605b2f60efc512d2bbc79628ea5d1cc720c0986938a16920884a0215be",
+  "source": "https://wwwold.mathematik.tu-dortmund.de/~featflow/media/dfg_bench2new_2d/20141124_dfg_bench2_official.zip",
+  "records": [
+    {
+      "level": 5,
+      "time_tag": 4,
+      "cycles": {
+        "CD": {
+          "min": 3.1635107385,
+          "max": 3.2266179539,
+          "amplitude": 0.06310721540000008,
+          "midrange": 3.1950643461999997,
+          "time_average": 3.195125142553987
+        },
+        "CL": {
+          "min": -1.0209211769,
+          "max": 0.98619352619,
+          "amplitude": 2.00711470309,
+          "midrange": -0.017363825354999973,
+          "time_average": -0.018069897911652467
+        },
+        "dp": {
+          "min": 2.420597785,
+          "max": 2.50722497769,
+          "amplitude": 0.08662719268999997,
+          "midrange": 2.463911381345,
+          "time_average": 2.4641733908025807
+        }
+      }
+    },
+    {
+      "level": 6,
+      "time_tag": 2,
+      "cycles": {
+        "CD": {
+          "min": 3.1642983528,
+          "max": 3.2273892186,
+          "amplitude": 0.0630908658,
+          "midrange": 3.1958437857,
+          "time_average": 3.1959077280134474
+        },
+        "CL": {
+          "min": -1.0209842056813712,
+          "max": 0.98629201907,
+          "amplitude": 2.0072762247513714,
+          "midrange": -0.017346093305685595,
+          "time_average": -0.01805586668049835
+        },
+        "dp": {
+          "min": 2.42041613393,
+          "max": 2.50699663096,
+          "amplitude": 0.08658049702999993,
+          "midrange": 2.463706382445,
+          "time_average": 2.4639656983625584
+        }
+      }
+    },
+    {
+      "level": 6,
+      "time_tag": 4,
+      "cycles": {
+        "CD": {
+          "min": 3.164264028,
+          "max": 3.2273923346,
+          "amplitude": 0.06312830660000035,
+          "midrange": 3.1958281813,
+          "time_average": 3.1958873786141138
+        },
+        "CL": {
+          "min": -1.0212866642,
+          "max": 0.98656549629,
+          "amplitude": 2.00785216049,
+          "midrange": -0.01736058395500001,
+          "time_average": -0.018055741590243563
+        },
+        "dp": {
+          "min": 2.42036197503,
+          "max": 2.50702497068,
+          "amplitude": 0.0866629956499998,
+          "midrange": 2.4636934728549997,
+          "time_average": 2.463951465960301
+        }
+      }
+    }
+  ]
+}

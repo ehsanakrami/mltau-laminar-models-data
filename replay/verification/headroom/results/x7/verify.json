@@ -1,0 +1,225 @@
+{
+ "2d": {
+  "newton_vs_fem_solve_max_abs": 0.0,
+  "newton_iterations": 5,
+  "newton_nd_vs_fem_rel": 1.5265566588595902e-16,
+  "cavity_lid_max_abs": 0.0,
+  "cavity_other_boundary_max_abs": 0.0,
+  "cavity_force_max_abs": 0.0,
+  "fine_nodes_u_max_abs": 0.0,
+  "fine_nodes_p_max_abs": 0.0,
+  "coarse_z0_vs_cavity_z0_max_abs": 0.0,
+  "coarse_force_max_abs": 0.0,
+  "nested_nodes_u_max_abs": 0.0,
+  "nested_nodes_p_max_abs": 0.0,
+  "grad_vs_fd_rel": 1.171173102934567e-09,
+  "upper_face_values_finite": true,
+  "lid_value_at_top_mid": 1.0,
+  "self_scores": {
+   "u": 7.217912269992326e-17,
+   "p": 9.978048264783246e-18,
+   "d": 0.0710308966706302,
+   "H1": 9.505132901850641e-16
+  },
+  "self_floors": {
+   "u": 0.0,
+   "p": 0.0,
+   "norm_u": 0.1935634944839027,
+   "norm_p": 0.03544934273358908
+  },
+  "coarse_SH": {
+   "u": 0.03352638942501142,
+   "p": 0.00925042028916155,
+   "d": 0.252603952478136,
+   "H1": 0.8452096225915772,
+   "F": -8.353695182453572,
+   "iterations": 5,
+   "residual": 1.1709383462843448e-17,
+   "start": "given"
+  },
+  "coarse_SH_exact": {
+   "u": 0.033502228069209966,
+   "p": 0.009250184874736757,
+   "d": 0.25260395247813583,
+   "H1": 0.7745062058938286
+  },
+  "coarse_floors_exact": {
+   "u": 0.020635318065555665,
+   "p": 0.0014317363148649781,
+   "norm_u": 0.1935634944839027,
+   "norm_p": 0.03544934273358907
+  },
+  "composite_q2_vs_q3_rel": 4.0351559681493195e-15,
+  "coarse_floors": {
+   "u": 0.02063140185842344,
+   "p": 0.001421852051901271,
+   "norm_u": 0.19355357286798489,
+   "norm_p": 0.03545311273153035
+  },
+  "coarse_wall_share": {
+   "p": {
+    "x0": 0.32028567796827895,
+    "x1": 0.5080594153557384,
+    "y0": 0.0027005055008385644,
+    "y1": 0.914759828302798,
+    "all": 0.9847364067907317
+   },
+   "u": {
+    "x0": 0.13290309067382602,
+    "x1": 0.3182553888889897,
+    "y0": 0.002190723934498127,
+    "y1": 0.8319870226824658,
+    "all": 0.9521688063084794
+   },
+   "cells_fraction": 0.75
+  },
+  "lid_force_formula": 0.045649027575975255,
+  "lid_force_quadrature": 0.04564902757597526,
+  "observable_self_errors_max": 0.0,
+  "coarse_SH_observable_errors": {
+   "lid_force": 0.030604131776959555,
+   "lid_force_ref": 0.045649027575975255,
+   "lid_force_rel": -0.3295775747681801,
+   "profile_a_rms_diff": 0.03602741852026655,
+   "profile_a_rel": 0.15815623411707752,
+   "profile_b_rms_diff": 0.007254416542302039,
+   "profile_b_rel": 0.06171594355554591,
+   "wall_p_rms_diff": 0.0008153457224471959,
+   "wall_p_rel": 0.22406343618481525,
+   "profiles_rel": 0.14336865548363986
+  },
+  "injection_vs_reference_nodes_max_abs": 0.0
+ },
+ "3d": {
+  "newton_vs_fem_solve_max_abs": 0.0,
+  "newton_iterations": 4,
+  "newton_nd_vs_fem_rel": 7.494005416219807e-16,
+  "cavity_lid_max_abs": 0.0,
+  "cavity_other_boundary_max_abs": 0.0,
+  "cavity_force_max_abs": 0.0,
+  "fine_nodes_u_max_abs": 0.0,
+  "fine_nodes_p_max_abs": 0.0,
+  "coarse_z0_vs_cavity_z0_max_abs": 0.0,
+  "coarse_force_max_abs": 0.0,
+  "nested_nodes_u_max_abs": 0.0,
+  "nested_nodes_p_max_abs": 0.0,
+  "grad_vs_fd_rel": 1.8814060574305897e-10,
+  "upper_face_values_finite": true,
+  "lid_value_at_top_mid": 1.0,
+  "self_scores": {
+   "u": 2.867582447610802e-17,
+   "p": 3.5479835322817786e-18,
+   "d": 0.16388398771697693,
+   "H1": 2.6575891024693383e-16
+  },
+  "self_floors": {
+   "u": 2.2812650937430355e-09,
+   "p": 4.656612873077393e-10,
+   "norm_u": 0.11233141917462523,
+   "norm_p": 0.017949387672893148
+  },
+  "coarse_SH": {
+   "u": 0.03890762413933761,
+   "p": 0.008777711549624893,
+   "d": 0.26201768550195564,
+   "H1": 0.6618476840784234,
+   "F": -8.249973258238654,
+   "iterations": 5,
+   "residual": 3.0357660829594124e-18,
+   "start": "given"
+  },
+  "coarse_SH_exact": {
+   "u": 0.039662289991385775,
+   "p": 0.008798102534141341,
+   "d": 0.2620176855019554,
+   "H1": 0.664411264970388
+  },
+  "coarse_floors_exact": {
+   "u": 0.032221917488251886,
+   "p": 0.0022303969487623616,
+   "norm_u": 0.11233141917462523,
+   "norm_p": 0.017949387672893148
+  },
+  "composite_q2_vs_q3_rel": 5.44435121226996e-15,
+  "coarse_floors": {
+   "u": 0.031455420856849776,
+   "p": 0.0021697956508458733,
+   "norm_u": 0.11215458740320793,
+   "norm_p": 0.017930107725254933
+  },
+  "coarse_wall_share": {
+   "p": {
+    "x0": 0.3233330380328434,
+    "x1": 0.6766669619671565,
+    "y0": 0.5,
+    "y1": 0.5,
+    "z0": 0.004000712051675279,
+    "z1": 0.9959992879483247,
+    "all": 1.0
+   },
+   "u": {
+    "x0": 0.4889794889246514,
+    "x1": 0.5110205110753487,
+    "y0": 0.5,
+    "y1": 0.5,
+    "z0": 0.02252579373063937,
+    "z1": 0.9774742062693605,
+    "all": 1.0
+   },
+   "cells_fraction": 1.0
+  },
+  "lid_force_formula": 0.017926224604181397,
+  "lid_force_quadrature": 0.017926224604181397,
+  "observable_self_errors_max": 0.0,
+  "coarse_SH_observable_errors": {
+   "lid_force": 0.011536064266959484,
+   "lid_force_ref": 0.017926224604181397,
+   "lid_force_rel": -0.35646994714834546,
+   "profile_a_rms_diff": 0.08870763370038096,
+   "profile_a_rel": 0.38592249288195507,
+   "profile_b_rms_diff": 0.01974490980679407,
+   "profile_b_rel": 0.2760670415727418,
+   "wall_p_rms_diff": 0.0007547423269483503,
+   "wall_p_rel": 0.2768481142894733,
+   "profiles_rel": 0.37751387898165584
+  },
+  "injection_vs_reference_nodes_max_abs": 0.0
+ },
+ "line_norm_linear": {
+  "value": 0.5773502691896258,
+  "exact": 0.5773502691896257
+ },
+ "all_pass": true,
+ "checks": [
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true
+ ]
+}

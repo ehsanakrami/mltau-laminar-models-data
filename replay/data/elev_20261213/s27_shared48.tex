@@ -1,0 +1,19 @@
+% Controller record of the 48-viscosity Oseen study; values as archived.
+\begin{table}[htbp]
+\centering
+\caption{Only the main fit, fixed before scoring, meets every pre-specified condition at all 48 new viscosities, while every learned fit has a profile pressure ratio of 0.8253--0.8297 to Galerkin~0.25. Earlier shared response model at 48 pre-specified viscosities ($0.00103\le\nu\le0.0290$; eight prescribed profiles per viscosity, 384 cases). Pressure ratio: geometric mean of the profile mean-free pressure errors divided by that of Galerkin~0.25 (below 1 favours the method). Wins: cases whose pressure error is below those of both controls, C4 GLS and Galerkin~0.25. The gradient and divergence checks bound the worst unit combination of the 53 load directions: the pressure-gradient error may not exceed that of C4 GLS (met by C4 GLS by definition) and the divergence may not exceed 1.02 times that of either control. Last column: viscosities at which a learned fit meets every pre-specified condition (also the velocity and divergence safeguards of each profile and the response-norm and energy bounds); these apply to learned fits only.}
+\label{tab:supp-shared48}
+{\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrr}\toprule
+Method & \begin{tabular}[b]{@{}r@{}}Pressure\\ratio\end{tabular} & \begin{tabular}[b]{@{}r@{}}Wins\\/384\end{tabular} & \begin{tabular}[b]{@{}r@{}}Gradient\\check /48\end{tabular} & \begin{tabular}[b]{@{}r@{}}Divergence\\check /48\end{tabular} & \begin{tabular}[b]{@{}r@{}}All\\conditions /48\end{tabular}\\\midrule
+Main fit & 0.8277 & 384 & 48 & 48 & 48\\
+Initialization control & 0.8297 & 384 & 46 & 48 & 46\\
+Gradient-margin control & 0.8253 & 382 & 48 & 48 & 44\\
+Capacity control (five features) & 0.8267 & 384 & 46 & 48 & 39\\
+Starting fit (earlier study) & 0.8264 & 384 & 48 & 0 & 0\\
+C4 GLS & 1.0588 & 0 & 48 & 0 & ---\\
+Galerkin $0.25$ & 1 & 0 & 0 & 8 & ---\\
+Galerkin $0.5$ & 0.9983 & 212 & 0 & 0 & ---\\
+Galerkin $1.0$ & 0.9986 & 193 & 0 & 0 & ---\\
+\bottomrule\end{tabular}}
+\end{table}

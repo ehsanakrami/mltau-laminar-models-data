@@ -1,0 +1,931 @@
+{
+  "source_sha256": {
+    "RESULTS.json": "c939a2450103907a63bc0f6fc1cca87d2784fc21e2300f25f1689b6739c9ba28",
+    "heldout_accuracy/ROWS.json": "e49ae02c5a313697804af4b759508270d79cc4d4a596e1775a52a610a9b71d45",
+    "MODELS.json": "07ad426d51aa38d56ebea9967eff3a4bc184d16bb6a01a96a94c51ea2d82bf03"
+  },
+  "matched_constant": 0.2493953614721795,
+  "ridge_vs_SH": 27,
+  "constant_vs_SH": 28,
+  "denominator": 32,
+  "conditional_pressure_gm": {
+    "geometry_test": {
+      "n": 14,
+      "ratio": 0.9001063411778574
+    },
+    "pressure_test": {
+      "n": 8,
+      "ratio": 0.8737668087771201
+    },
+    "family_test": {
+      "n": 8,
+      "ratio": 1.0017021763728218
+    }
+  },
+  "rows": [
+    {
+      "case": "fresh_geometry_test_mms_n20x12_nu0p014_k1",
+      "group": "geometry_test",
+      "family": "mms",
+      "viscosity": 0.014,
+      "nx": 20,
+      "ny": 12,
+      "k": 1.0,
+      "ridge_complete": true,
+      "constant_complete": true,
+      "ridge_strict_vs_sh": true,
+      "constant_strict_vs_sh": true,
+      "ridge_errors": [
+        0.012490415448177188,
+        0.008375222192604202,
+        0.27713032610354865
+      ],
+      "constant_errors": [
+        0.016578156489101943,
+        0.013547070214854084,
+        0.2746720044889343
+      ],
+      "SH_errors": [
+        0.026778130037804958,
+        0.019384409136615956,
+        0.26746931024552834
+      ],
+      "pressure_to_matched_constant": 0.6182312529406501
+    },
+    {
+      "case": "fresh_geometry_test_mms_n12x20_nu0p014_k1",
+      "group": "geometry_test",
+      "family": "mms",
+      "viscosity": 0.014,
+      "nx": 12,
+      "ny": 20,
+      "k": 1.0,
+      "ridge_complete": true,
+      "constant_complete": true,
+      "ridge_strict_vs_sh": true,
+      "constant_strict_vs_sh": true,
+      "ridge_errors": [
+        0.012490415448176981,
+        0.008375222192603933,
+        0.27713032610354876
+      ],
+      "constant_errors": [
+        0.016578156489101614,
+        0.013547070214853683,
+        0.2746720044889345
+      ],
+      "SH_errors": [
+        0.02677813003780466,
+        0.01938440913661565,
+        0.26746931024552856
+      ],
+      "pressure_to_matched_constant": 0.6182312529406485
+    },
+    {
+      "case": "fresh_geometry_test_mms_n20x12_nu0p028_k1",
+      "group": "geometry_test",
+      "family": "mms",
+      "viscosity": 0.028,
+      "nx": 20,
+      "ny": 12,
+      "k": 1.0,
+      "ridge_complete": true,
+      "constant_complete": true,
+      "ridge_strict_vs_sh": true,
+      "constant_strict_vs_sh": true,
+      "ridge_errors": [
+        0.015515618700066586,
+        0.009509274327305063,
+        0.2753029049383808
+      ],
+      "constant_errors": [
+        0.015459792075136584,
+        0.011635161952397442,
+        0.2749650233953999
+      ],
+      "SH_errors": [
+        0.022846206993742194,
+        0.012933619125398456,
+        0.26990807416472445
+      ],
+      "pressure_to_matched_constant": 0.817287663567559
+    },
+    {
+      "case": "fresh_geometry_test_mms_n12x20_nu0p028_k1",
+      "group": "geometry_test",
+      "family": "mms",
+      "viscosity": 0.028,
+      "nx": 12,
+      "ny": 20,
+      "k": 1.0,
+      "ridge_complete": true,
+      "constant_complete": true,
+      "ridge_strict_vs_sh": true,
+      "constant_strict_vs_sh": true,
+      "ridge_errors": [
+        0.015515618700066411,
+        0.009509274327304912,
+        0.2753029049383809
+      ],
+      "constant_errors": [
+        0.015459792075136314,
+        0.011635161952397163,
+        0.27496502339540024
+      ],
+      "SH_errors": [
+        0.02284620699374194,
+        0.01293361912539819,
+        0.2699080741647246
+      ],
+      "pressure_to_matched_constant": 0.8172876635675657
+    },
+    {
+      "case": "fresh_geometry_test_kov_n20x12_nu0p014_k1",
+      "group": "geometry_test",
+      "family": "kov",
+      "viscosity": 0.014,
+      "nx": 20,
+      "ny": 12,
+      "k": 1.0,
+      "ridge_complete": true,
+      "constant_complete": true,
+      "ridge_strict_vs_sh": true,
+      "constant_strict_vs_sh": true,
+      "ridge_errors": [
+        0.13898977216724134,
+        0.0662683165801152,
+        0.21873233800009081
+      ],
+      "constant_errors": [
+        0.14350411564573093,
+        0.06965502507290687,
+        0.21876210849995642
+      ],
+      "SH_errors": [
+        0.15430610245239926,
+        0.08628667004096965,
+        0.2489596023801008
+      ],
+      "pressure_to_matched_constant": 0.951378834631861
+    },
+    {
+      "case": "fresh_geometry_test_kov_n12x20_nu0p014_k1",
+      "group": "geometry_test",
+      "family": "kov",
+      "viscosity": 0.014,
+      "nx": 12,
+      "ny": 20,
+      "k": 1.0,
+      "ridge_complete": true,
+      "constant_complete": true,
+      "ridge_strict_vs_sh": true,
+      "constant_strict_vs_sh": true,
+      "ridge_errors": [
+        0.058599285923425275,
+        0.02958706886540997,
+        0.16015400440060512
+      ],
+      "constant_errors": [
+        0.060898192193657524,
+        0.030601521452218013,
+        0.14858855051415407
+      ],
+      "SH_errors": [
+        0.07815827143742066,
+        0.05001857940654889,
+        0.20472570623848801
+      ],
+      "pressure_to_matched_constant": 0.9668496029391207
+    },
+    {
+      "case": "fresh_geometry_test_kov_n20x12_nu0p028_k1",
+      "group": "geometry_test",
+      "family": "kov",
+      "viscosity": 0.028,
+      "nx": 20,
+      "ny": 12,
+      "k": 1.0,
+      "ridge_complete": true,
+      "constant_complete": true,
+      "ridge_strict_vs_sh": true,
+      "constant_strict_vs_sh": true,
+      "ridge_errors": [
+        0.1399983813492546,
+        0.12671175502919568,
+        0.40038612402070495
+      ],
+      "constant_errors": [
+        0.1441283469628332,
+        0.13187386220171668,
+        0.3962380532764253
+      ],
+      "SH_errors": [
+        0.1542833284205503,
+        0.16096894473356252,
+        0.4160418804202058
+      ],
+      "pressure_to_matched_constant": 0.9608557216241612
+    },
+    {
+      "case": "fresh_geometry_test_kov_n12x20_nu0p028_k1",
+      "group": "geometry_test",
+      "family": "kov",
+      "viscosity": 0.028,
+      "nx": 12,
+      "ny": 20,
+      "k": 1.0,
+      "ridge_complete": true,
+      "constant_complete": true,
+      "ridge_strict_vs_sh": true,
+      "constant_strict_vs_sh": true,
+      "ridge_errors": [
+        0.0619781159575306,
+        0.06045324264518475,
+        0.274200202064366
+      ],
+      "constant_errors": [
+        0.06306867902757285,
+        0.0619244841466817,
+        0.2600668039173561
+      ],
+      "SH_errors": [
+        0.07862734875779236,
+        0.09508714850727594,
+        0.301761683969208
+      ],
+      "pressure_to_matched_constant": 0.9762413603961239
+    },
+    {
+      "case": "fresh_geometry_test_poly_n20x12_nu0p014_k1",
+      "group": "geometry_test",
+      "family": "poly",
+      "viscosity": 0.014,
+      "nx": 20,
+      "ny": 12,
+      "k": 1.0,
+      "ridge_complete": true,
+      "constant_complete": true,
+      "ridge_strict_vs_sh": true,
+      "constant_strict_vs_sh": true,
+      "ridge_errors": [
+        0.00021915232413463275,
+        0.00011188962003824966,
+        0.0034386229304794423
+      ],
+      "constant_errors": [
+        0.00022237034425266292,
+        0.00011151177235578483,
+        0.003428533403199615
+      ],
+      "SH_errors": [
+        0.0002776180303231739,
+        0.0001305207237828683,
+        0.00345704149958406
+      ],
+      "pressure_to_matched_constant": 1.003388410698552
+    },
+    {
+      "case": "fresh_geometry_test_poly_n12x20_nu0p014_k1",
+      "group": "geometry_test",
+      "family": "poly",
+      "viscosity": 0.014,
+      "nx": 12,
+      "ny": 20,
+      "k": 1.0,
+      "ridge_complete": true,
+      "constant_complete": true,
+      "ridge_strict_vs_sh": true,
+      "constant_strict_vs_sh": true,
+      "ridge_errors": [
+        0.00021990972147208673,
+        0.0003004015937418845,
+        0.003435467616076017
+      ],
+      "constant_errors": [
+        0.00022269865063875383,
+        0.00030027566987028746,
+        0.00342830755704716
+      ],
+      "SH_errors": [
+        0.0002789182588247244,
+        0.0003078202779091821,
+        0.0034564188142372954
+      ],
+      "pressure_to_matched_constant": 1.000419360888118
+    },
+    {
+      "case": "fresh_geometry_test_poly_n20x12_nu0p028_k1",
+      "group": "geometry_test",
+      "family": "poly",
+      "viscosity": 0.028,
+      "nx": 20,
+      "ny": 12,
+      "k": 1.0,
+      "ridge_complete": true,
+      "constant_complete": true,
+      "ridge_strict_vs_sh": true,
+      "constant_strict_vs_sh": true,
+      "ridge_errors": [
+        0.00022163137899745895,
+        0.00012175742537454637,
+        0.0034330756893561232
+      ],
+      "constant_errors": [
+        0.00022223072950163864,
+        0.0001225169152109879,
+        0.003428612071305047
+      ],
+      "SH_errors": [
+        0.00027706883053597013,
+        0.0001828301007702259,
+        0.0034572912656093166
+      ],
+      "pressure_to_matched_constant": 0.9938009389549713
+    },
+    {
+      "case": "fresh_geometry_test_poly_n12x20_nu0p028_k1",
+      "group": "geometry_test",
+      "family": "poly",
+      "viscosity": 0.028,
+      "nx": 12,
+      "ny": 20,
+      "k": 1.0,
+      "ridge_complete": true,
+      "constant_complete": true,
+      "ridge_strict_vs_sh": true,
+      "constant_strict_vs_sh": true,
+      "ridge_errors": [
+        0.00022289060673268962,
+        0.00030582899213338875,
+        0.0034359491637384358
+      ],
+      "constant_errors": [
+        0.00022231278336436872,
+        0.0003045340329734152,
+        0.0034285555718949947
+      ],
+      "SH_errors": [
+        0.0002773933013556328,
+        0.00033338319729699935,
+        0.003457135371417262
+      ],
+      "pressure_to_matched_constant": 1.0042522641799008
+    },
+    {
+      "case": "fresh_geometry_test_gaussian_n20x12_nu0p045_k1",
+      "group": "geometry_test",
+      "family": "gaussian",
+      "viscosity": 0.045,
+      "nx": 20,
+      "ny": 12,
+      "k": 1.0,
+      "ridge_complete": false,
+      "constant_complete": false,
+      "ridge_strict_vs_sh": false,
+      "constant_strict_vs_sh": false,
+      "ridge_errors": null,
+      "constant_errors": null,
+      "SH_errors": null,
+      "pressure_to_matched_constant": null
+    },
+    {
+      "case": "fresh_geometry_test_gaussian_n12x20_nu0p045_k1",
+      "group": "geometry_test",
+      "family": "gaussian",
+      "viscosity": 0.045,
+      "nx": 12,
+      "ny": 20,
+      "k": 1.0,
+      "ridge_complete": false,
+      "constant_complete": false,
+      "ridge_strict_vs_sh": false,
+      "constant_strict_vs_sh": false,
+      "ridge_errors": null,
+      "constant_errors": null,
+      "SH_errors": null,
+      "pressure_to_matched_constant": null
+    },
+    {
+      "case": "fresh_geometry_test_gaussian_n20x12_nu0p09_k1",
+      "group": "geometry_test",
+      "family": "gaussian",
+      "viscosity": 0.09,
+      "nx": 20,
+      "ny": 12,
+      "k": 1.0,
+      "ridge_complete": true,
+      "constant_complete": true,
+      "ridge_strict_vs_sh": false,
+      "constant_strict_vs_sh": false,
+      "ridge_errors": [
+        0.7323692632344119,
+        5.570739036471498,
+        5.628454687917307
+      ],
+      "constant_errors": [
+        0.6900899513009874,
+        5.466917956666149,
+        6.531912241308758
+      ],
+      "SH_errors": [
+        0.8003236467530046,
+        5.125772269339833,
+        5.034944429838859
+      ],
+      "pressure_to_matched_constant": 1.0189907879774844
+    },
+    {
+      "case": "fresh_geometry_test_gaussian_n12x20_nu0p09_k1",
+      "group": "geometry_test",
+      "family": "gaussian",
+      "viscosity": 0.09,
+      "nx": 12,
+      "ny": 20,
+      "k": 1.0,
+      "ridge_complete": true,
+      "constant_complete": true,
+      "ridge_strict_vs_sh": false,
+      "constant_strict_vs_sh": false,
+      "ridge_errors": [
+        0.7323692632344116,
+        5.570739036471497,
+        5.628454687917309
+      ],
+      "constant_errors": [
+        0.6900899513009879,
+        5.466917956666149,
+        6.531912241308755
+      ],
+      "SH_errors": [
+        0.8003236467530044,
+        5.12577226933983,
+        5.034944429838859
+      ],
+      "pressure_to_matched_constant": 1.018990787977484
+    },
+    {
+      "case": "fresh_family_test_linke_n12x12_nu0p006_k1",
+      "group": "family_test",
+      "family": "linke",
+      "viscosity": 0.006,
+      "nx": 12,
+      "ny": 12,
+      "k": 1.0,
+      "ridge_complete": true,
+      "constant_complete": true,
+      "ridge_strict_vs_sh": true,
+      "constant_strict_vs_sh": true,
+      "ridge_errors": [
+        0.00022254079187091367,
+        0.0018196351077496003,
+        0.0033612612509799898
+      ],
+      "constant_errors": [
+        0.0008131423889483778,
+        0.0018216167637299134,
+        0.007528261130675257
+      ],
+      "SH_errors": [
+        0.0021682219177123767,
+        0.0019038862765263398,
+        0.015949011483488464
+      ],
+      "pressure_to_matched_constant": 0.9989121444094226
+    },
+    {
+      "case": "fresh_family_test_linke_n24x6_nu0p006_k1",
+      "group": "family_test",
+      "family": "linke",
+      "viscosity": 0.006,
+      "nx": 24,
+      "ny": 6,
+      "k": 1.0,
+      "ridge_complete": true,
+      "constant_complete": true,
+      "ridge_strict_vs_sh": true,
+      "constant_strict_vs_sh": true,
+      "ridge_errors": [
+        0.0030594376788361777,
+        0.00526939716666703,
+        0.027249425131321805
+      ],
+      "constant_errors": [
+        0.002557362788599456,
+        0.005250362621911316,
+        0.020797891498814124
+      ],
+      "SH_errors": [
+        0.006188691545407322,
+        0.005429866140607321,
+        0.04330881948230266
+      ],
+      "pressure_to_matched_constant": 1.0036253771646702
+    },
+    {
+      "case": "fresh_family_test_linke_n12x12_nu0p02_k1",
+      "group": "family_test",
+      "family": "linke",
+      "viscosity": 0.02,
+      "nx": 12,
+      "ny": 12,
+      "k": 1.0,
+      "ridge_complete": true,
+      "constant_complete": true,
+      "ridge_strict_vs_sh": true,
+      "constant_strict_vs_sh": true,
+      "ridge_errors": [
+        2.686737373545602e-05,
+        0.0018200086776537895,
+        0.0004799404683201809
+      ],
+      "constant_errors": [
+        0.00024404715907429858,
+        0.0018215877871808018,
+        0.002259050332862433
+      ],
+      "SH_errors": [
+        0.0006537546088047339,
+        0.0019022016275053873,
+        0.004798728102071024
+      ],
+      "pressure_to_matched_constant": 0.9991331136834991
+    },
+    {
+      "case": "fresh_family_test_linke_n24x6_nu0p02_k1",
+      "group": "family_test",
+      "family": "linke",
+      "viscosity": 0.02,
+      "nx": 24,
+      "ny": 6,
+      "k": 1.0,
+      "ridge_complete": true,
+      "constant_complete": true,
+      "ridge_strict_vs_sh": true,
+      "constant_strict_vs_sh": true,
+      "ridge_errors": [
+        0.00046049929049778084,
+        0.0052694638161799225,
+        0.00422183541542668
+      ],
+      "constant_errors": [
+        0.0007711068195605004,
+        0.0052505409677185205,
+        0.0062711410125777444
+      ],
+      "SH_errors": [
+        0.0019178023023236441,
+        0.005412454253863895,
+        0.013276267863687524
+      ],
+      "pressure_to_matched_constant": 1.0036039807284134
+    },
+    {
+      "case": "fresh_family_test_linke_n12x12_nu0p06_k1",
+      "group": "family_test",
+      "family": "linke",
+      "viscosity": 0.06,
+      "nx": 12,
+      "ny": 12,
+      "k": 1.0,
+      "ridge_complete": true,
+      "constant_complete": true,
+      "ridge_strict_vs_sh": true,
+      "constant_strict_vs_sh": true,
+      "ridge_errors": [
+        4.459573187123687e-06,
+        0.0018203614332850972,
+        8.63591116941611e-05
+      ],
+      "constant_errors": [
+        8.13520540038401e-05,
+        0.0018215852437929853,
+        0.000753032396620405
+      ],
+      "SH_errors": [
+        0.00021801413634880843,
+        0.0019020522731322705,
+        0.0015999745530283554
+      ],
+      "pressure_to_matched_constant": 0.999328161823852
+    },
+    {
+      "case": "fresh_family_test_linke_n24x6_nu0p06_k1",
+      "group": "family_test",
+      "family": "linke",
+      "viscosity": 0.06,
+      "nx": 24,
+      "ny": 6,
+      "k": 1.0,
+      "ridge_complete": true,
+      "constant_complete": true,
+      "ridge_strict_vs_sh": true,
+      "constant_strict_vs_sh": true,
+      "ridge_errors": [
+        6.733088542588294e-05,
+        0.005276177858050095,
+        0.0005573944847188432
+      ],
+      "constant_errors": [
+        0.0002571504823122975,
+        0.005250557128811319,
+        0.002091261498276359
+      ],
+      "SH_errors": [
+        0.0006412430398355409,
+        0.005410907034810587,
+        0.004433897400451342
+      ],
+      "pressure_to_matched_constant": 1.0048796210783402
+    },
+    {
+      "case": "fresh_family_test_linke_n12x12_nu0p18_k1",
+      "group": "family_test",
+      "family": "linke",
+      "viscosity": 0.18,
+      "nx": 12,
+      "ny": 12,
+      "k": 1.0,
+      "ridge_complete": true,
+      "constant_complete": true,
+      "ridge_strict_vs_sh": true,
+      "constant_strict_vs_sh": true,
+      "ridge_errors": [
+        1.3300174940415638e-06,
+        0.0018204054682763638,
+        2.6047169037923504e-05
+      ],
+      "constant_errors": [
+        2.711746228289548e-05,
+        0.001821584961235284,
+        0.00025101137354539973
+      ],
+      "SH_errors": [
+        7.267493035233968e-05,
+        0.0019020356656479502,
+        0.0005333395683652716
+      ],
+      "pressure_to_matched_constant": 0.99935249083407
+    },
+    {
+      "case": "fresh_family_test_linke_n24x6_nu0p18_k1",
+      "group": "family_test",
+      "family": "linke",
+      "viscosity": 0.18,
+      "nx": 24,
+      "ny": 6,
+      "k": 1.0,
+      "ridge_complete": true,
+      "constant_complete": true,
+      "ridge_strict_vs_sh": true,
+      "constant_strict_vs_sh": true,
+      "ridge_errors": [
+        1.8363649271693704e-05,
+        0.005275807686427917,
+        0.0001486718821274867
+      ],
+      "constant_errors": [
+        8.572108399568796e-05,
+        0.005250558929914859,
+        0.00069711962232287
+      ],
+      "SH_errors": [
+        0.00021382151163897402,
+        0.005410734902845078,
+        0.0014782800269358995
+      ],
+      "pressure_to_matched_constant": 1.0048087749990202
+    },
+    {
+      "case": "fresh_pressure_test_mms_n12x12_nu0p01_k1p5",
+      "group": "pressure_test",
+      "family": "mms",
+      "viscosity": 0.01,
+      "nx": 12,
+      "ny": 12,
+      "k": 1.5,
+      "ridge_complete": true,
+      "constant_complete": true,
+      "ridge_strict_vs_sh": true,
+      "constant_strict_vs_sh": true,
+      "ridge_errors": [
+        0.017787407674926085,
+        0.014464403162527532,
+        0.3354579928161383
+      ],
+      "constant_errors": [
+        0.0260312217960974,
+        0.02289675995950643,
+        0.3276322255766734
+      ],
+      "SH_errors": [
+        0.042916542207517616,
+        0.034644354544434236,
+        0.31547834201530306
+      ],
+      "pressure_to_matched_constant": 0.6317227060993887
+    },
+    {
+      "case": "fresh_pressure_test_mms_n24x6_nu0p01_k1p5",
+      "group": "pressure_test",
+      "family": "mms",
+      "viscosity": 0.01,
+      "nx": 24,
+      "ny": 6,
+      "k": 1.5,
+      "ridge_complete": true,
+      "constant_complete": true,
+      "ridge_strict_vs_sh": true,
+      "constant_strict_vs_sh": true,
+      "ridge_errors": [
+        0.042190034283802726,
+        0.033008905035238796,
+        0.5097314319825084
+      ],
+      "constant_errors": [
+        0.06190538402280038,
+        0.05467805529025259,
+        0.4938419335103116
+      ],
+      "SH_errors": [
+        0.08279117620886886,
+        0.06783422777505224,
+        0.44893153245513573
+      ],
+      "pressure_to_matched_constant": 0.6036956665707031
+    },
+    {
+      "case": "fresh_pressure_test_mms_n12x12_nu0p03_k1p5",
+      "group": "pressure_test",
+      "family": "mms",
+      "viscosity": 0.03,
+      "nx": 12,
+      "ny": 12,
+      "k": 1.5,
+      "ridge_complete": true,
+      "constant_complete": true,
+      "ridge_strict_vs_sh": true,
+      "constant_strict_vs_sh": true,
+      "ridge_errors": [
+        0.021006062440861947,
+        0.014661144094660091,
+        0.3317400698460387
+      ],
+      "constant_errors": [
+        0.022214619671850056,
+        0.016505534966047404,
+        0.32864336837704694
+      ],
+      "SH_errors": [
+        0.03266227610531405,
+        0.018906166565200458,
+        0.3220062785151496
+      ],
+      "pressure_to_matched_constant": 0.8882562197964923
+    },
+    {
+      "case": "fresh_pressure_test_mms_n24x6_nu0p03_k1p5",
+      "group": "pressure_test",
+      "family": "mms",
+      "viscosity": 0.03,
+      "nx": 24,
+      "ny": 6,
+      "k": 1.5,
+      "ridge_complete": true,
+      "constant_complete": true,
+      "ridge_strict_vs_sh": true,
+      "constant_strict_vs_sh": true,
+      "ridge_errors": [
+        0.05724648541264368,
+        0.041611406921985485,
+        0.48846137903263637
+      ],
+      "constant_errors": [
+        0.05585765073274263,
+        0.05220720709123392,
+        0.501943561293187
+      ],
+      "SH_errors": [
+        0.07157229088507885,
+        0.05228941816011711,
+        0.4563094432531678
+      ],
+      "pressure_to_matched_constant": 0.7970433440208379
+    },
+    {
+      "case": "fresh_pressure_test_mms_n12x12_nu0p01_k3p5",
+      "group": "pressure_test",
+      "family": "mms",
+      "viscosity": 0.01,
+      "nx": 12,
+      "ny": 12,
+      "k": 3.5,
+      "ridge_complete": true,
+      "constant_complete": true,
+      "ridge_strict_vs_sh": true,
+      "constant_strict_vs_sh": true,
+      "ridge_errors": [
+        0.015136195073293909,
+        0.027220240923403864,
+        0.36838523618195096
+      ],
+      "constant_errors": [
+        0.019270387109346317,
+        0.027387914671436267,
+        0.37786164803533856
+      ],
+      "SH_errors": [
+        0.03360673134096668,
+        0.038534736065126675,
+        0.4000568626271702
+      ],
+      "pressure_to_matched_constant": 0.993877819832436
+    },
+    {
+      "case": "fresh_pressure_test_mms_n24x6_nu0p01_k3p5",
+      "group": "pressure_test",
+      "family": "mms",
+      "viscosity": 0.01,
+      "nx": 24,
+      "ny": 6,
+      "k": 3.5,
+      "ridge_complete": true,
+      "constant_complete": true,
+      "ridge_strict_vs_sh": false,
+      "constant_strict_vs_sh": true,
+      "ridge_errors": [
+        0.0805764252734317,
+        0.11049091171542058,
+        0.9075918951807077
+      ],
+      "constant_errors": [
+        0.07342979348979468,
+        0.09413195681037842,
+        0.7783072055227368
+      ],
+      "SH_errors": [
+        0.07517677663961213,
+        0.10865127100511743,
+        0.7776124302689607
+      ],
+      "pressure_to_matched_constant": 1.173787473025723
+    },
+    {
+      "case": "fresh_pressure_test_mms_n12x12_nu0p03_k3p5",
+      "group": "pressure_test",
+      "family": "mms",
+      "viscosity": 0.03,
+      "nx": 12,
+      "ny": 12,
+      "k": 3.5,
+      "ridge_complete": true,
+      "constant_complete": true,
+      "ridge_strict_vs_sh": true,
+      "constant_strict_vs_sh": true,
+      "ridge_errors": [
+        0.01679416445545898,
+        0.028559295585203457,
+        0.3473501337627061
+      ],
+      "constant_errors": [
+        0.020458028601923712,
+        0.028569318554926337,
+        0.33995590849201257
+      ],
+      "SH_errors": [
+        0.029313432573328236,
+        0.037283392196517794,
+        0.343430054991214
+      ],
+      "pressure_to_matched_constant": 0.9996491701507122
+    },
+    {
+      "case": "fresh_pressure_test_mms_n24x6_nu0p03_k3p5",
+      "group": "pressure_test",
+      "family": "mms",
+      "viscosity": 0.03,
+      "nx": 24,
+      "ny": 6,
+      "k": 3.5,
+      "ridge_complete": true,
+      "constant_complete": true,
+      "ridge_strict_vs_sh": true,
+      "constant_strict_vs_sh": true,
+      "ridge_errors": [
+        0.05218213026499904,
+        0.1039076609602139,
+        0.6349121012727146
+      ],
+      "constant_errors": [
+        0.05537894971320333,
+        0.0962981717871593,
+        0.5828867473020037
+      ],
+      "SH_errors": [
+        0.06492759400586273,
+        0.10540941439971284,
+        0.5538715415678966
+      ],
+      "pressure_to_matched_constant": 1.0790200793206468
+    }
+  ]
+}

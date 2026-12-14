@@ -1,0 +1,25 @@
+SH                     e_u 3.1389268965e-02 ratio 1.000000; e_p 6.8241878905e-02 ratio 1.000000; sample max |e_u| 9.183267e-02, |e_p| 3.378055e-01
+same-target constant   e_u 1.4957856113e-02 ratio 0.476528; e_p 6.3892320366e-03 ratio 0.093626; sample max |e_u| 7.321813e-02, |e_p| 7.289770e-02
+pressure ridge         e_u 2.1503549492e-02 ratio 0.685061; e_p 2.4622595171e-02 ratio 0.360814; sample max |e_u| 8.016606e-02, |e_p| 1.404989e-01
+reference speed max 1.000000; |p_ref - pbar_ref| max 0.8540671448
+sh: fraction of velocity samples below 1e-4 0.0238; pressure 0.0050
+constant: fraction of velocity samples below 1e-4 0.0252; pressure 0.0370
+ridge: fraction of velocity samples below 1e-4 0.0237; pressure 0.0094
+streamlines: 8 seeds at x = 0.5, 377 segments drawn
+[supp_cavity_transfer_fields.pdf] compacted: fonts subset (CFF), 8 field rasters JPEG q90, metadata removed
+[supp_cavity_transfer_fields] file figures/elev_20261213/supp_cavity_transfer_fields.pdf size 152.3 kB sha256 d37ff8c620898032c5ba0640df3948e4f7e1ca88c4e529e48e68424ac72a8161
+[supp_cavity_transfer_fields] pdffonts:
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+WSDPHK+LMRoman8-Regular              Type 1C           WinAnsi          yes yes no      10  0
+LBCTSM+LMMathItalic9-Regular         Type 1C           WinAnsi          yes yes no      12  0
+BIECDM+LMRoman9-Regular              Type 1C           WinAnsi          yes yes no      14  0
+FAECPS+LMMathItalic8-Regular         Type 1C           Custom           yes yes no      17  0
+IQZLLW+LMRoman7-Regular              Type 1C           WinAnsi          yes yes no      19  0
+SQRPFD+LMMathItalic7-Regular         Type 1C           WinAnsi          yes yes no      21  0
+HRSDJP+LMRoman8-Regular              Type 1C           WinAnsi          yes yes no      23  0
+VQUKIL+LMMathSymbols9-Regular        Type 1C           Custom           yes yes no      28  0
+BHDLCM+LMMathItalic10-Bold           Type 1C           WinAnsi          yes yes no      30  0
+VQCGCZ+LMMathSymbols7-Regular        Type 1C           Custom           yes yes no      32  0
+DUMYIS+LMRoman9-Regular              Type 1C           Custom           yes yes no      37  0
+

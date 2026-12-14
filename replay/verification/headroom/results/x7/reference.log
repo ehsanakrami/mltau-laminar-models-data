@@ -1,0 +1,8 @@
+probe 2 128 ok 0.3162879943847656 0.9010522410000001
+probe 2 256 ok 1.1855010986328125 7.132525039999999
+estimate {"unknowns": 785410, "maxrss_gb": 5.530520392438934, "step_s": 56.351339991698744, "cpu_h_estimate": 0.7422256925870692, "admitted": true}
+reference chains: 1 at a time
+reference chain {'law': 'coth', 'records': 3, 'cpu_s': 1078.724205992, 'maxrss_gb': 7.486515045166016}
+reference chain {'law': 'ST', 'records': 3, 'cpu_s': 1022.9395201589999, 'maxrss_gb': 7.387500762939453}
+2d references complete: True
+X7_REFERENCE_EXIT 0

@@ -1,0 +1,16 @@
+% Predictions of the wall-graded test with their thresholds and outcomes; every count is a generated macro
+% (scripts/make_calibration_tex.py, from the analysis of the wall-graded records).
+\begin{tabular}{@{}llccl@{}}
+\toprule
+ & Statement fixed before the runs & Required & Observed & Outcome\\
+\midrule
+P1 & pressure order of WN between $n=64$ and $128$ at least $1.8$ & \CalGrPOneNeed{} of \CalGrPOneOf & \CalGrPOneWN & holds\\
+   & pressure order of SH between $n=64$ and $128$ below $1.8$ & \CalGrPOneNeed{} of \CalGrPOneOf & \CalGrPOneSH & fails\\
+P2 & $e_p(\mathrm{ST})/e_p(\mathrm{WN})$ at $n=64$ larger at $\beta=2$ than at $\beta=1.5$ & \CalGrPTwoNeedLarger{} of \CalGrPTwoOf & \CalGrPTwoLarger & fails\\
+   & $e_p(\mathrm{ST})/e_p(\mathrm{WN})$ at $n=64$ above one at $\beta=2$ & \CalGrPTwoNeedAbove{} of \CalGrPTwoOf & \CalGrPTwoAbove & fails\\
+P3 & WN has the smallest pressure error of the six laws ($n\ge64$) & \CalGrPThreeNeed{} of \CalGrPThreeOf & \CalGrPThreeWN & fails\\
+   & SH has the largest pressure error of the six laws ($n\ge64$) & \CalGrPThreeNeed{} of \CalGrPThreeOf & \CalGrPThreeSH & fails\\
+P4 & per-case $c_M$ on ST below $0.5$ ($\beta=2$, $n=32,64$) & \CalGrPFourNeed{} of \CalGrPFourOf & \CalGrPFourST & fails\\
+   & per-case $c_M$ on WN within $[0.5,2]$ ($\beta=2$, $n=32,64$) & \CalGrPFourNeed{} of \CalGrPFourOf & \CalGrPFourWN & fails\\
+\bottomrule
+\end{tabular}

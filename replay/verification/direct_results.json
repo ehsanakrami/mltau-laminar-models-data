@@ -1,0 +1,186 @@
+{
+  "pressure": {
+    "strict": {
+      "learned": 16,
+      "control": 5,
+      "neither": 9,
+      "missing": 2
+    },
+    "margin": {
+      "learned": 5,
+      "control": 1,
+      "neither": 24,
+      "missing": 2
+    }
+  },
+  "gradient_pressure_reductions": [
+    0.0010878555905774467,
+    0.0008668863165008922,
+    0.0006718381761480208,
+    0.000647509165930038
+  ],
+  "similarity": [
+    {
+      "U": 1,
+      "L": 1,
+      "model": "ridge",
+      "control": "constant",
+      "strict": {
+        "learned": 2,
+        "control": 0,
+        "neither": 6,
+        "missing": 0
+      },
+      "margin": {
+        "learned": 2,
+        "control": 0,
+        "neither": 6,
+        "missing": 0
+      }
+    },
+    {
+      "U": 1,
+      "L": 1,
+      "model": "ridge",
+      "control": "uniform",
+      "strict": {
+        "learned": 2,
+        "control": 0,
+        "neither": 6,
+        "missing": 0
+      },
+      "margin": {
+        "learned": 2,
+        "control": 0,
+        "neither": 6,
+        "missing": 0
+      }
+    },
+    {
+      "U": 1,
+      "L": 1,
+      "model": "reduced",
+      "control": "constant",
+      "strict": {
+        "learned": 2,
+        "control": 0,
+        "neither": 6,
+        "missing": 0
+      },
+      "margin": {
+        "learned": 0,
+        "control": 0,
+        "neither": 8,
+        "missing": 0
+      }
+    },
+    {
+      "U": 2,
+      "L": 1,
+      "model": "ridge",
+      "control": "constant",
+      "strict": {
+        "learned": 2,
+        "control": 3,
+        "neither": 3,
+        "missing": 0
+      },
+      "margin": {
+        "learned": 2,
+        "control": 2,
+        "neither": 4,
+        "missing": 0
+      }
+    },
+    {
+      "U": 2,
+      "L": 1,
+      "model": "ridge",
+      "control": "uniform",
+      "strict": {
+        "learned": 2,
+        "control": 0,
+        "neither": 6,
+        "missing": 0
+      },
+      "margin": {
+        "learned": 2,
+        "control": 0,
+        "neither": 6,
+        "missing": 0
+      }
+    },
+    {
+      "U": 2,
+      "L": 1,
+      "model": "reduced",
+      "control": "constant",
+      "strict": {
+        "learned": 2,
+        "control": 0,
+        "neither": 6,
+        "missing": 0
+      },
+      "margin": {
+        "learned": 0,
+        "control": 0,
+        "neither": 8,
+        "missing": 0
+      }
+    },
+    {
+      "U": 1,
+      "L": 2,
+      "model": "ridge",
+      "control": "constant",
+      "strict": {
+        "learned": 4,
+        "control": 0,
+        "neither": 4,
+        "missing": 0
+      },
+      "margin": {
+        "learned": 4,
+        "control": 0,
+        "neither": 4,
+        "missing": 0
+      }
+    },
+    {
+      "U": 1,
+      "L": 2,
+      "model": "ridge",
+      "control": "uniform",
+      "strict": {
+        "learned": 4,
+        "control": 2,
+        "neither": 2,
+        "missing": 0
+      },
+      "margin": {
+        "learned": 4,
+        "control": 0,
+        "neither": 4,
+        "missing": 0
+      }
+    },
+    {
+      "U": 1,
+      "L": 2,
+      "model": "reduced",
+      "control": "constant",
+      "strict": {
+        "learned": 2,
+        "control": 0,
+        "neither": 6,
+        "missing": 0
+      },
+      "margin": {
+        "learned": 0,
+        "control": 0,
+        "neither": 8,
+        "missing": 0
+      }
+    }
+  ]
+}

@@ -13,3 +13,13 @@
 - [x] Citation metadata and manuscript data statement refer to that exact version.
 
 The underlying research qualification limits remain unchanged. No core solver or training implementation belongs in this release. The accompanying manuscript retains separate author-review and submission requirements.
+
+## Release 0.2.0
+
+- [x] Replay tree taken from the package verified with the manuscript (checksums in `replay/SHA256SUMS`).
+- [x] Machine paths and the user name in archived logs replaced by placeholders; no other change.
+- [x] No working notes, private solver source or training code in the tree.
+- [x] Solver tests, scoring tests and byte-for-byte regeneration of the generated files pass.
+- [x] `MANIFEST.json` rebuilt with `scripts/build_inventory.py`; `scripts/verify_inventory.py` passes.
+- [ ] Archive deposit with a DOI for version 0.2.0.
+

@@ -1,0 +1,30 @@
+[cylinder] reference  speed    min +1.355523e-04 max +4.072424e-01
+[cylinder] reference  pressure min -1.164668e-02 max +1.294971e-01
+[cylinder] sh         speed    min +1.481368e-04 max +4.063463e-01
+[cylinder] sh         pressure min -1.110934e-02 max +1.292246e-01
+[cylinder] mrss       speed    min +1.500438e-04 max +4.069687e-01
+[cylinder] mrss       pressure min -1.178367e-02 max +1.309447e-01
+[cylinder] fixed      speed    min +1.495632e-04 max +4.068970e-01
+[cylinder] fixed      pressure min -1.152300e-02 max +1.302776e-01
+[cylinder] blind8_0   speed    min +1.497906e-04 max +4.069687e-01
+[cylinder] blind8_0   pressure min -1.161301e-02 max +1.304973e-01
+[cylinder] rdeploy_0  speed    min +1.498423e-04 max +4.070542e-01
+[cylinder] rdeploy_0  pressure min -1.158738e-02 max +1.304054e-01
+[cylinder] rsecant_0  speed    min +1.498457e-04 max +4.070558e-01
+[cylinder] rsecant_0  pressure min -1.161800e-02 max +1.304821e-01
+[cylinder] colour scales: speed [0, 4.072288532081745e-01] (archived max 4.072288532081745e-01); pressure +-1.341637581897558e-01 (archived range [-0.01248878879333522, 0.1341637581897558])
+[supp_cylinder_fields.pdf] compacted: fonts subset, 14 field rasters JPEG q84, metadata removed
+[supp_cylinder_fields] figures/elev_20261213/supp_cylinder_fields.pdf 373.2 kB (before compaction 1195.0 kB) Page size:       453.54 x 342.41 pts sha256 06bc61870c5bda03fa47272f07c8ada169d10ceedf09a8bd154632fb33e8e6ca
+[supp_cylinder_fields] pdffonts:
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+BVOCCE+LMRoman7-Regular              Type 1C           WinAnsi          yes yes no      10  0
+GGLYPV+LMRoman8-Regular              Type 1C           WinAnsi          yes yes no      13  0
+TOUOUW+LMMathSymbols8-Regular        Type 1C           Custom           yes yes no      15  0
+BHDLCM+LMMathItalic10-Bold           Type 1C           WinAnsi          yes yes no      17  0
+ANZDMM+LMMathItalic8-Regular         Type 1C           WinAnsi          yes yes no      19  0
+LWNKUO+LMMathSymbols5-Regular        Type 1C           Custom           yes yes no      22  0
+ADDBUK+LMRoman5-Regular              Type 1C           WinAnsi          yes yes no      24  0
+INEOFR+LMRoman6-Regular              Type 1C           WinAnsi          yes yes no      26  0
+LIRPTR+LMMathItalic6-Regular         Type 1C           WinAnsi          yes yes no      28  0
+

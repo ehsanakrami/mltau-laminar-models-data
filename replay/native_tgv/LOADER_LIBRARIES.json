@@ -1,0 +1,554 @@
+[
+  {
+    "soname": "libmpi_cxx.so.40",
+    "path": "<DATA>/CMAME_ALE_SCHUR_2026/research/native_pressure_auxiliary_control_20261118_v1/toolchain/usr/lib/x86_64-linux-gnu/libmpi_cxx.so.40",
+    "bytes": 102080,
+    "sha256": "bf970d3b7ffdd471e5d073ff3bd689f2ef26a0b318eec5cfcef6acab802fe24b"
+  },
+  {
+    "soname": "libmpi.so.40",
+    "path": "<DATA>/CMAME_ALE_SCHUR_2026/research/native_pressure_auxiliary_control_20261118_v1/toolchain/usr/lib/x86_64-linux-gnu/libmpi.so.40",
+    "bytes": 1182056,
+    "sha256": "9055018b12757e830591aa0283e485e471f1f2a06d3bc0dd5fb35ab00386c172"
+  },
+  {
+    "soname": "libadept.so.0",
+    "path": "<SOURCE>/adept/lib/libadept.so.0",
+    "bytes": 547840,
+    "sha256": "80d9073dab1ea4c3f39f04dcf6f8e36c0e0fc870ad1a22a113e9821af808fd71"
+  },
+  {
+    "soname": "libmesh_opt.so.0",
+    "path": "<SOURCE>/libmesh/install-opt/lib/libmesh_opt.so.0",
+    "bytes": 34729280,
+    "sha256": "ba0cebc401e98d25ca376c0364df3ad86800ec172e62ce073e0ea52f6022615b"
+  },
+  {
+    "soname": "libtimpi_opt.so.11",
+    "path": "<SOURCE>/libmesh/install-opt/lib/libtimpi_opt.so.11",
+    "bytes": 180592,
+    "sha256": "4d292121301fa2e66b407780bbb4f5c851a6f401bdb912fee555c552b78aef20"
+  },
+  {
+    "soname": "libpetsc.so.3.24",
+    "path": "<SOURCE>/petsc/arch-opt/lib/libpetsc.so.3.24",
+    "bytes": 34463616,
+    "sha256": "97bf43fbcc15f1824b37b752c3eb34e9c1b0f3b14e2228d88b0550d289d835d1"
+  },
+  {
+    "soname": "libm.so.6",
+    "path": "/usr/lib/x86_64-linux-gnu/libm.so.6",
+    "bytes": 1198376,
+    "sha256": "5b6e6e88a31ee02d3b4587bdfe7a116a4cb21b941b1b3af09d03ff59b2212cb0"
+  },
+  {
+    "soname": "libgfortran.so.5",
+    "path": "/usr/lib/x86_64-linux-gnu/libgfortran.so.5",
+    "bytes": 3669992,
+    "sha256": "67faab0feef3cc4b20d98daffda4de59f6816ab565b044da096487f4075fccdf"
+  },
+  {
+    "soname": "libgcc_s.so.1",
+    "path": "/usr/lib/x86_64-linux-gnu/libgcc_s.so.1",
+    "bytes": 187120,
+    "sha256": "9d339ecb409578d6a5d587e6c537a8f9589b8a13fefba30d167433a4b5758bee"
+  },
+  {
+    "soname": "libstdc++.so.6",
+    "path": "/usr/lib/x86_64-linux-gnu/libstdc++.so.6",
+    "bytes": 2735712,
+    "sha256": "5bb0d21308f123b6ad46c6f35b42cedfcb8d6d439a53aa3dae04d880aaffdde3"
+  },
+  {
+    "soname": "libc.so.6",
+    "path": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+    "bytes": 2190608,
+    "sha256": "84039e504775f21108120293af37094656c586ae974c9b9b13aae26463e4a476"
+  },
+  {
+    "soname": "libopen-pal.so.40",
+    "path": "<DATA>/CMAME_ALE_SCHUR_2026/research/native_pressure_auxiliary_control_20261118_v1/toolchain/usr/lib/x86_64-linux-gnu/libopen-pal.so.40",
+    "bytes": 704192,
+    "sha256": "59c4d9b111cd3ec326a4df475a338daae050496087c67e86956187056fdc3051"
+  },
+  {
+    "soname": "libopen-rte.so.40",
+    "path": "<DATA>/CMAME_ALE_SCHUR_2026/research/native_pressure_auxiliary_control_20261118_v1/toolchain/usr/lib/x86_64-linux-gnu/libopen-rte.so.40",
+    "bytes": 757352,
+    "sha256": "26467e1da428d31dab924ddbc50bc6ade75da47dbb82c77498a5f127a5466ba7"
+  },
+  {
+    "soname": "libhwloc.so.15",
+    "path": "/usr/lib/x86_64-linux-gnu/libhwloc.so.15",
+    "bytes": 409040,
+    "sha256": "cfd75dcb8bdc371974de69ae545d031ed9c5521eff670ebf32b0cbb3f4eaa92c"
+  },
+  {
+    "soname": "liblapack.so.3",
+    "path": "/usr/lib/x86_64-linux-gnu/liblapack.so.3",
+    "bytes": 7440480,
+    "sha256": "3037aa528bd93990919f3f1b3d2a42e56bd1ff24ff7fb837ffe4eb604c25e1f0"
+  },
+  {
+    "soname": "libblas.so.3",
+    "path": "/usr/lib/x86_64-linux-gnu/libblas.so.3",
+    "bytes": 735304,
+    "sha256": "4be5ab222fc4061b5d7ceac873a91b2b7e7d6a8e5506b30f45f8196082aae340"
+  },
+  {
+    "soname": "libgomp.so.1",
+    "path": "/usr/lib/x86_64-linux-gnu/libgomp.so.1",
+    "bytes": 385208,
+    "sha256": "645478cbe100d1465b9d45f7047bca3965358f4d399937e544f55ac7a924d5a3"
+  },
+  {
+    "soname": "libnlopt.so.0",
+    "path": "/usr/lib/x86_64-linux-gnu/libnlopt.so.0",
+    "bytes": 428312,
+    "sha256": "28d141abed68a36debd213d9147c31d4cc652ca1f8c26cd4a5308ed59e74379f"
+  },
+  {
+    "soname": "libglpk.so.40",
+    "path": "/usr/lib/x86_64-linux-gnu/libglpk.so.40",
+    "bytes": 871424,
+    "sha256": "0ce29eac5f803d2b55a5360a043afe504c8387634887127d34cfc03680b16045"
+  },
+  {
+    "soname": "libvtkCommonCore-9.1.so.1",
+    "path": "<DATA>/FSI_PRESSURE_RESPONSE_2026/continuation_20261029_storage_v1/runs/native_runtime_recovery_bundle_v1/lib/libvtkCommonCore-9.1.so.1",
+    "bytes": 10143040,
+    "sha256": "0dbca5e5b692998a7eeaf60114d36795774d9524842c8bccc0c1c6411389479f"
+  },
+  {
+    "soname": "libvtkCommonDataModel-9.1.so.1",
+    "path": "<DATA>/FSI_PRESSURE_RESPONSE_2026/continuation_20261029_storage_v1/runs/native_runtime_recovery_bundle_v1/lib/libvtkCommonDataModel-9.1.so.1",
+    "bytes": 4970344,
+    "sha256": "3e18a0b1cb43cc79b6663484e8059ec8d23d43d1c47a7e0cae35661497f8c4b8"
+  },
+  {
+    "soname": "libvtkIOXML-9.1.so.1",
+    "path": "<DATA>/FSI_PRESSURE_RESPONSE_2026/continuation_20261029_storage_v1/runs/native_runtime_recovery_bundle_v1/lib/libvtkIOXML-9.1.so.1",
+    "bytes": 1043368,
+    "sha256": "fedf62b1e3df7683818e76e27bf0aebd14a2f3b55c17e47b13e11dadbe20ac0e"
+  },
+  {
+    "soname": "libvtkIOParallelXML-9.1.so.1",
+    "path": "<DATA>/FSI_PRESSURE_RESPONSE_2026/continuation_20261029_storage_v1/runs/native_runtime_recovery_bundle_v1/lib/libvtkIOParallelXML-9.1.so.1",
+    "bytes": 287776,
+    "sha256": "b2a7b53424baa771b74a413bfe1bf6c19d58a85b2eaddc7428149d8183a21b91"
+  },
+  {
+    "soname": "libvtkParallelMPI-9.1.so.1",
+    "path": "<DATA>/FSI_PRESSURE_RESPONSE_2026/continuation_20261029_storage_v1/runs/native_runtime_recovery_bundle_v1/lib/libvtkParallelMPI-9.1.so.1",
+    "bytes": 93688,
+    "sha256": "ba89414b7eaa185d026f906729bb26e63ddba93e1fe3f364a0ab8253045148ce"
+  },
+  {
+    "soname": "libvtkParallelCore-9.1.so.1",
+    "path": "<DATA>/FSI_PRESSURE_RESPONSE_2026/continuation_20261029_storage_v1/runs/native_runtime_recovery_bundle_v1/lib/libvtkParallelCore-9.1.so.1",
+    "bytes": 304056,
+    "sha256": "30012d353e6874cc56042c4e4300f19f3c8fb989d6098240a4dc0c19c905dc15"
+  },
+  {
+    "soname": "libnglib.so",
+    "path": "<SOURCE>/libmesh/install-opt/lib/libnglib.so",
+    "bytes": 98566600,
+    "sha256": "fd846dc228b5b388fcbe19ace0d095a5348dc7864163b2632056d44e5de7f8b9"
+  },
+  {
+    "soname": "libslepc.so.3.24",
+    "path": "<SOURCE>/petsc/arch-opt/lib/libslepc.so.3.24",
+    "bytes": 5127480,
+    "sha256": "d8bf7baa2b2ec69edabaa3c4b7e6eb2741c36b4379bbbcb97695164392f6fe6b"
+  },
+  {
+    "soname": "libHYPRE-3.0.0.so",
+    "path": "<SOURCE>/petsc/arch-opt/lib/libHYPRE-3.0.0.so",
+    "bytes": 7796392,
+    "sha256": "a0fe0573beaa621a57d8d7c41edc09206dd21655de63b02d09ef69773cfa096e"
+  },
+  {
+    "soname": "libnetcdf.so.13",
+    "path": "<SOURCE>/libmesh/install-opt/lib/libnetcdf.so.13",
+    "bytes": 976824,
+    "sha256": "c706a191713ee6a651cc08a8b587936215d591166956dc1862bb4870a4ed944a"
+  },
+  {
+    "soname": "libparmetis.so",
+    "path": "<SOURCE>/petsc/arch-opt/lib/libparmetis.so",
+    "bytes": 356160,
+    "sha256": "ae685335b3307e7d79169c560226a4a30de07c089e2107226e073450d5e3f0d5"
+  },
+  {
+    "soname": "libmetis.so",
+    "path": "<SOURCE>/petsc/arch-opt/lib/libmetis.so",
+    "bytes": 527808,
+    "sha256": "d03773f770bcb3f94797e877064429a9a8c8eef52deb1cb2c45f8919d55aa56e"
+  },
+  {
+    "soname": "libz.so.1",
+    "path": "<SOURCE>/petsc/arch-opt/lib/libz.so.1",
+    "bytes": 129720,
+    "sha256": "3d54e3a0a1793daca888ff501fd7106bc853ad052d780ed4f771218c9630901d"
+  },
+  {
+    "soname": "libtirpc.so.3",
+    "path": "/usr/lib/x86_64-linux-gnu/libtirpc.so.3",
+    "bytes": 182984,
+    "sha256": "50788619fab1e3d27b8c316aea5281dd8fa8c66b574dab3f4dd0032f8f49ab12"
+  },
+  {
+    "soname": "libmvec.so.1",
+    "path": "/usr/lib/x86_64-linux-gnu/libmvec.so.1",
+    "bytes": 1022240,
+    "sha256": "56fe78235bcea3fc33079f7efc496840a878488a58d1d572834d3dfc0956daea"
+  },
+  {
+    "soname": "libspqr.so.4",
+    "path": "<SOURCE>/petsc/arch-opt/lib/libspqr.so.4",
+    "bytes": 558744,
+    "sha256": "88cd372029dfd68a1b078ae94628960fffecc48cddb927f6dffbf053e7996ac8"
+  },
+  {
+    "soname": "libumfpack.so.6",
+    "path": "<SOURCE>/petsc/arch-opt/lib/libumfpack.so.6",
+    "bytes": 979128,
+    "sha256": "cce0b7b34afb96ed074a14cd24f1d5efe297962fedcaa0583b271ad747f92b3a"
+  },
+  {
+    "soname": "libklu.so.2",
+    "path": "<SOURCE>/petsc/arch-opt/lib/libklu.so.2",
+    "bytes": 235560,
+    "sha256": "9837facb4f0694b075a668a8ca759a18b900d24d42d6e08a5b60c8775125d57b"
+  },
+  {
+    "soname": "libcholmod.so.5",
+    "path": "<SOURCE>/petsc/arch-opt/lib/libcholmod.so.5",
+    "bytes": 2636032,
+    "sha256": "a1be41bc372c77bbbee9d8da55d9bf106f2bfea63b01bf8d861e33555e9c7980"
+  },
+  {
+    "soname": "libamd.so.3",
+    "path": "<SOURCE>/petsc/arch-opt/lib/libamd.so.3",
+    "bytes": 66736,
+    "sha256": "858fd7c0add6cfafe860bec7e9c87e26b4cd14334f448c5f4ecdd2db29083fe0"
+  },
+  {
+    "soname": "libscalapack.so.2.2",
+    "path": "<SOURCE>/petsc/arch-opt/lib/libscalapack.so.2.2",
+    "bytes": 7232208,
+    "sha256": "d619166b475319dc15612b35deacd5834a6514753f467a08869d70ff8a6dd0a8"
+  },
+  {
+    "soname": "libsuperlu_dist.so.9",
+    "path": "<SOURCE>/petsc/arch-opt/lib/libsuperlu_dist.so.9",
+    "bytes": 2237120,
+    "sha256": "e5987c9a25d559c23cc5c58b57d034773e3b7928e671da53a88eef37449adf68"
+  },
+  {
+    "soname": "libsuperlu.so.6",
+    "path": "<SOURCE>/petsc/arch-opt/lib/libsuperlu.so.6",
+    "bytes": 785808,
+    "sha256": "467a914b06e4520cd50bd12412ac9a6cf6620c0608afda492760e89820733793"
+  },
+  {
+    "soname": "libptesmumps.so.7.0",
+    "path": "<SOURCE>/petsc/arch-opt/lib/libptesmumps.so.7.0",
+    "bytes": 39176,
+    "sha256": "189952161f5b6a15bf7ca3e243c2e96426a45222c1d53cf7e7cf1d974aadd9a6"
+  },
+  {
+    "soname": "libptscotchparmetisv3.so.7.0",
+    "path": "<SOURCE>/petsc/arch-opt/lib/libptscotchparmetisv3.so.7.0",
+    "bytes": 28136,
+    "sha256": "5c880e2b387755b3fa70fdbfe81867c1fd38f57d81f27dbdee6d44b198bb76d2"
+  },
+  {
+    "soname": "libptscotch.so.7.0",
+    "path": "<SOURCE>/petsc/arch-opt/lib/libptscotch.so.7.0",
+    "bytes": 395192,
+    "sha256": "4f4bf92010d70733194f111e32c8a67f9ddd7aa3c2a25314a53b5147193d0a91"
+  },
+  {
+    "soname": "libptscotcherr.so.7.0",
+    "path": "<SOURCE>/petsc/arch-opt/lib/libptscotcherr.so.7.0",
+    "bytes": 16104,
+    "sha256": "be5425db03509d71e61a1ff75e0098b5d44278444205a2ea0fb92be5dab913fd"
+  },
+  {
+    "soname": "libscotch.so.7.0",
+    "path": "<SOURCE>/petsc/arch-opt/lib/libscotch.so.7.0",
+    "bytes": 793824,
+    "sha256": "9a9ce643452bf8a9cb4dd739d53a82a4a6a01a05181dd3f0402485283762c8b5"
+  },
+  {
+    "soname": "libhdf5.so.310",
+    "path": "<SOURCE>/petsc/arch-opt/lib/libhdf5.so.310",
+    "bytes": 6693224,
+    "sha256": "76210515ff9e5ef144626008304d9ba9be896cf6a8e4cfbc24cd11fcbb577ceb"
+  },
+  {
+    "soname": "libX11.so.6",
+    "path": "/usr/lib/x86_64-linux-gnu/libX11.so.6",
+    "bytes": 1318648,
+    "sha256": "badd43566333da97d916ab365c61227751d49cd5c0df5d49dabdbd67b8c6fd19"
+  },
+  {
+    "soname": "libmpi_mpifh.so.40",
+    "path": "<DATA>/CMAME_ALE_SCHUR_2026/research/native_pressure_auxiliary_control_20261118_v1/toolchain/usr/lib/x86_64-linux-gnu/libmpi_mpifh.so.40",
+    "bytes": 415160,
+    "sha256": "54eb60df3150c299e7c0bb4e4b502399b221544856d489fa480dce166734098d"
+  },
+  {
+    "soname": "libevent_core-2.1.so.7",
+    "path": "/usr/lib/x86_64-linux-gnu/libevent_core-2.1.so.7",
+    "bytes": 215296,
+    "sha256": "c98a262689b67e522703a5098af3a5329c17cea7a45562df547ff6ff943ff4a1"
+  },
+  {
+    "soname": "libevent_pthreads-2.1.so.7",
+    "path": "/usr/lib/x86_64-linux-gnu/libevent_pthreads-2.1.so.7",
+    "bytes": 14416,
+    "sha256": "a711da3e444a4846a25288553de185714c20a25f8e4a48948eb6e0b00dfe4600"
+  },
+  {
+    "soname": "libudev.so.1",
+    "path": "/usr/lib/x86_64-linux-gnu/libudev.so.1",
+    "bytes": 289280,
+    "sha256": "f1e45a4aff33dcd3bfd2f9903eb5858d9702c247653b6f4f6acdfaf19f62d157"
+  },
+  {
+    "soname": "libcolamd.so.3",
+    "path": "/usr/lib/x86_64-linux-gnu/libcolamd.so.3",
+    "bytes": 30896,
+    "sha256": "f0e836aaf8bb5d3be7c20acd3bdd1745f780264aec020d5f31eb427c13ff5213"
+  },
+  {
+    "soname": "libltdl.so.7",
+    "path": "/usr/lib/x86_64-linux-gnu/libltdl.so.7",
+    "bytes": 43544,
+    "sha256": "38cb2e4cc0047e5228cb8727c9c8b6e9265424bc71b20d64dd898a14f4e31176"
+  },
+  {
+    "soname": "libgmp.so.10",
+    "path": "/usr/lib/x86_64-linux-gnu/libgmp.so.10",
+    "bytes": 543168,
+    "sha256": "fda9699eef15deda5f1c626e9140377a7f5d88c41516a54278ac02429cb20fa5"
+  },
+  {
+    "soname": "libvtksys-9.1.so.1",
+    "path": "<DATA>/FSI_PRESSURE_RESPONSE_2026/continuation_20261029_storage_v1/runs/native_runtime_recovery_bundle_v1/lib/libvtksys-9.1.so.1",
+    "bytes": 328776,
+    "sha256": "eccc8ae93a9d26f6e7f5be15ea30e4d7c1ba9c504c325a75daf187e22aaed4d0"
+  },
+  {
+    "soname": "libvtkloguru-9.1.so.1",
+    "path": "<DATA>/FSI_PRESSURE_RESPONSE_2026/continuation_20261029_storage_v1/runs/native_runtime_recovery_bundle_v1/lib/libvtkloguru-9.1.so.1",
+    "bytes": 210024,
+    "sha256": "8d75071af2e3aae0367b7a82003a1ed93aee6eb950d88cff59d1608c5e5e2c85"
+  },
+  {
+    "soname": "libtbb.so.12",
+    "path": "/usr/lib/x86_64-linux-gnu/libtbb.so.12",
+    "bytes": 273184,
+    "sha256": "1b96c48f29216399bc4f093c5992454c66c3c0e2c19dbf4b353771c4306bf970"
+  },
+  {
+    "soname": "libvtkCommonTransforms-9.1.so.1",
+    "path": "<DATA>/FSI_PRESSURE_RESPONSE_2026/continuation_20261029_storage_v1/runs/native_runtime_recovery_bundle_v1/lib/libvtkCommonTransforms-9.1.so.1",
+    "bytes": 262008,
+    "sha256": "33a57a997f1702b67d26230b4bf9e81a9c24c751f4b1e5085cf404cc8bdd0bb8"
+  },
+  {
+    "soname": "libvtkCommonMisc-9.1.so.1",
+    "path": "<DATA>/FSI_PRESSURE_RESPONSE_2026/continuation_20261029_storage_v1/runs/native_runtime_recovery_bundle_v1/lib/libvtkCommonMisc-9.1.so.1",
+    "bytes": 4190976,
+    "sha256": "b7786dccdb69923c4f8343c08e3ba516447bce4f82ab6b4fc3b06935da0a3abb"
+  },
+  {
+    "soname": "libvtkCommonSystem-9.1.so.1",
+    "path": "<DATA>/FSI_PRESSURE_RESPONSE_2026/continuation_20261029_storage_v1/runs/native_runtime_recovery_bundle_v1/lib/libvtkCommonSystem-9.1.so.1",
+    "bytes": 230944,
+    "sha256": "b43d6187eb8abf9b3232fbc8e9d2b0edea7c0a86edd82b01e2e4db6a00cdac3c"
+  },
+  {
+    "soname": "libvtkpugixml-9.1.so.1",
+    "path": "<DATA>/FSI_PRESSURE_RESPONSE_2026/continuation_20261029_storage_v1/runs/native_runtime_recovery_bundle_v1/lib/libvtkpugixml-9.1.so.1",
+    "bytes": 225096,
+    "sha256": "830d436d31eaa498777121240ca24e92059088e2a7493ed472844eb7c678d8f9"
+  },
+  {
+    "soname": "libvtkCommonMath-9.1.so.1",
+    "path": "<DATA>/FSI_PRESSURE_RESPONSE_2026/continuation_20261029_storage_v1/runs/native_runtime_recovery_bundle_v1/lib/libvtkCommonMath-9.1.so.1",
+    "bytes": 130816,
+    "sha256": "fa4ee1c442ae578d4397ec11340bd2ed59de1e8d3bf2cbaa477a9f77c41f5054"
+  },
+  {
+    "soname": "libvtkIOXMLParser-9.1.so.1",
+    "path": "<DATA>/FSI_PRESSURE_RESPONSE_2026/continuation_20261029_storage_v1/runs/native_runtime_recovery_bundle_v1/lib/libvtkIOXMLParser-9.1.so.1",
+    "bytes": 98120,
+    "sha256": "fd8b9a46322491903f1e7cabcad4d2f463c7e268467791daea591975291e2a74"
+  },
+  {
+    "soname": "libvtkIOCore-9.1.so.1",
+    "path": "<DATA>/FSI_PRESSURE_RESPONSE_2026/continuation_20261029_storage_v1/runs/native_runtime_recovery_bundle_v1/lib/libvtkIOCore-9.1.so.1",
+    "bytes": 443800,
+    "sha256": "f7f50ab4a021436c4d9bc7038e9535c25eafbebfbed40224c49854d9c90eeab0"
+  },
+  {
+    "soname": "libvtkCommonExecutionModel-9.1.so.1",
+    "path": "<DATA>/FSI_PRESSURE_RESPONSE_2026/continuation_20261029_storage_v1/runs/native_runtime_recovery_bundle_v1/lib/libvtkCommonExecutionModel-9.1.so.1",
+    "bytes": 1307824,
+    "sha256": "52fd202d5c1dc117c82da863b75b46531ea6a81e74ede4b30ad1f73e8b244c6b"
+  },
+  {
+    "soname": "libvtkIOLegacy-9.1.so.1",
+    "path": "<DATA>/FSI_PRESSURE_RESPONSE_2026/continuation_20261029_storage_v1/runs/native_runtime_recovery_bundle_v1/lib/libvtkIOLegacy-9.1.so.1",
+    "bytes": 630160,
+    "sha256": "0bfa46015d0729e7d20c0ac536ed1a37c8f19ca6a3081e82e462b7eb51efd7cb"
+  },
+  {
+    "soname": "libngcore.so",
+    "path": "<SOURCE>/libmesh/build/contrib/netgen/build/netgen/libsrc/core/libngcore.so",
+    "bytes": 8388056,
+    "sha256": "17172dcf2698cfde76de02639c3fff6d4ef793f4ed46ec2a14eacb57a96a6a3b"
+  },
+  {
+    "soname": "libesmumps.so.7.0",
+    "path": "<SOURCE>/petsc/arch-opt/lib/libesmumps.so.7.0",
+    "bytes": 39176,
+    "sha256": "96111af020095434e29fd6493d15949f35abb84e0d859a359bdefd0dd8610866"
+  },
+  {
+    "soname": "libscotcherr.so.7.0",
+    "path": "<SOURCE>/petsc/arch-opt/lib/libscotcherr.so.7.0",
+    "bytes": 16104,
+    "sha256": "2950ef2a9db0f779835ac8b89baa6d16eefb24302274475302c70af049fa0984"
+  },
+  {
+    "soname": "libgssapi_krb5.so.2",
+    "path": "/usr/lib/x86_64-linux-gnu/libgssapi_krb5.so.2",
+    "bytes": 355160,
+    "sha256": "4f782d07b48017ac292de3b71ddb10ce9b78b8569c7e2d9b1acf7ce3e7184408"
+  },
+  {
+    "soname": "libsuitesparseconfig.so.7",
+    "path": "<SOURCE>/petsc/arch-opt/lib/libsuitesparseconfig.so.7",
+    "bytes": 17736,
+    "sha256": "ed0f6b6f94fb75493a103677933340120a13d70e5879d38529d11f6971252ee2"
+  },
+  {
+    "soname": "libbtf.so.2",
+    "path": "<SOURCE>/petsc/arch-opt/lib/libbtf.so.2",
+    "bytes": 20152,
+    "sha256": "9d4fd17d2cbb738e173ac95486a0b35fcb25aa8fe9bf6866ee2b1208884b27e9"
+  },
+  {
+    "soname": "libcamd.so.3",
+    "path": "<SOURCE>/petsc/arch-opt/lib/libcamd.so.3",
+    "bytes": 58560,
+    "sha256": "0806415a9a7c8a7b1f66fcfc9ad24120184fa13c862a2d121411c306bd4c92f0"
+  },
+  {
+    "soname": "libccolamd.so.3",
+    "path": "<SOURCE>/petsc/arch-opt/lib/libccolamd.so.3",
+    "bytes": 53792,
+    "sha256": "dc66b86edaa555c88b74e2aad3d6b4e1d60d8cb8f3d42093d680c48a5ac3c5ee"
+  },
+  {
+    "soname": "libbz2.so.1.0",
+    "path": "/usr/lib/x86_64-linux-gnu/libbz2.so.1.0",
+    "bytes": 83120,
+    "sha256": "7138aeb748f73c150b1d34d67de69139a441910cd7b269076ba3c8b986dea9a7"
+  },
+  {
+    "soname": "liblzma.so.5",
+    "path": "/usr/lib/x86_64-linux-gnu/liblzma.so.5",
+    "bytes": 215448,
+    "sha256": "515749273a91ca5e3b273b4025dc2c1f8827f90005baea0ab85ffb594e74f72f"
+  },
+  {
+    "soname": "libxcb.so.1",
+    "path": "/usr/lib/x86_64-linux-gnu/libxcb.so.1",
+    "bytes": 170680,
+    "sha256": "6af94be329e17e57f1cc0f5e4afb5bdfe669a5168accdc31b03274110b937b41"
+  },
+  {
+    "soname": "libvtkkissfft-9.1.so.1",
+    "path": "<DATA>/FSI_PRESSURE_RESPONSE_2026/continuation_20261029_storage_v1/runs/native_runtime_recovery_bundle_v1/lib/libvtkkissfft-9.1.so.1",
+    "bytes": 22888,
+    "sha256": "6b789253f116ff087c21298a9a59a17b5776e8e75c2396f2cf018fbba5a3a97e"
+  },
+  {
+    "soname": "libexpat.so.1",
+    "path": "/usr/lib/x86_64-linux-gnu/libexpat.so.1",
+    "bytes": 190808,
+    "sha256": "0bd45d6c5148372bb7b2ec1aa859f53f230937dfd90edc8bc1b82e4ce17bd3c6"
+  },
+  {
+    "soname": "libdouble-conversion.so.3",
+    "path": "/usr/lib/x86_64-linux-gnu/libdouble-conversion.so.3",
+    "bytes": 84208,
+    "sha256": "0d5fd9f9e8cfab900ef62a1aa2b0598de9b4f8992f2a339586a8f4ab143f05c6"
+  },
+  {
+    "soname": "liblz4.so.1",
+    "path": "/usr/lib/x86_64-linux-gnu/liblz4.so.1",
+    "bytes": 166224,
+    "sha256": "45729d07db6c43e524c2e69d0c4aef81148a66e272c4f4e0e64b787e17fe1731"
+  },
+  {
+    "soname": "libkrb5.so.3",
+    "path": "/usr/lib/x86_64-linux-gnu/libkrb5.so.3",
+    "bytes": 831744,
+    "sha256": "5d3e9d95819a337afd253e677d895f3dcf350344b91f472966beacd3b3bb1829"
+  },
+  {
+    "soname": "libk5crypto.so.3",
+    "path": "/usr/lib/x86_64-linux-gnu/libk5crypto.so.3",
+    "bytes": 178728,
+    "sha256": "c1c9f0c28f023ea2a2ab1f1ca2eb746e2de46e26e699900e6c90ed3f44960ad6"
+  },
+  {
+    "soname": "libcom_err.so.2",
+    "path": "/usr/lib/x86_64-linux-gnu/libcom_err.so.2",
+    "bytes": 18584,
+    "sha256": "6fb3115b11fe7e14c26f3e086c4dc1fb41061130869a66c976e0ea69fdb912d6"
+  },
+  {
+    "soname": "libkrb5support.so.0",
+    "path": "/usr/lib/x86_64-linux-gnu/libkrb5support.so.0",
+    "bytes": 52080,
+    "sha256": "c2cfe8901bda4f152d7df3ed0d89931e76fed316c1b7bcc3060e47ba91df3ab6"
+  },
+  {
+    "soname": "libXau.so.6",
+    "path": "/usr/lib/x86_64-linux-gnu/libXau.so.6",
+    "bytes": 18776,
+    "sha256": "2b742de65acd00f154ed156720af66c0c0af9a58360ba041f25a41e2f775fab5"
+  },
+  {
+    "soname": "libXdmcp.so.6",
+    "path": "/usr/lib/x86_64-linux-gnu/libXdmcp.so.6",
+    "bytes": 26856,
+    "sha256": "24beecbb0faf600d1a646b5edfc8c144da6f2965cb427598f4e17edc1285a733"
+  },
+  {
+    "soname": "libxxhash.so.0",
+    "path": "/usr/lib/x86_64-linux-gnu/libxxhash.so.0",
+    "bytes": 71832,
+    "sha256": "eae56344ba81fd5d25c6976028b33a53d3303848c382b04f3d5746549fb25228"
+  },
+  {
+    "soname": "libkeyutils.so.1",
+    "path": "/usr/lib/x86_64-linux-gnu/libkeyutils.so.1",
+    "bytes": 22680,
+    "sha256": "c0c8f8d5adec4abe76fa462d8ad7c010f50c61e2b67b9feaa6f44e462c12cf41"
+  },
+  {
+    "soname": "libresolv.so.2",
+    "path": "/usr/lib/x86_64-linux-gnu/libresolv.so.2",
+    "bytes": 68104,
+    "sha256": "c6c501bc7eb34ea47a178ad5e12554b65c6e06920caad49e83e8ed519448d916"
+  }
+]

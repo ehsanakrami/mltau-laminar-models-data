@@ -1,0 +1,56 @@
+% Schematic of the attribution ladder (Section 4, Fig. att-ladder). Positions on the axis are schematic, not data.
+% Grey-scale safe: filled circles mark methods that can be deployed, open circles ceilings that use the exact
+% solution of the case; the floor is an open square, as in the measured ladder. Rung indices L0-L8 are those of the text and of the measured ladder.
+% Libraries used: arrows.meta, positioning, calc (loaded in main.tex).
+\begingroup\linespread{1}\selectfont
+\begin{tikzpicture}[
+  x=1cm, y=1cm, font=\footnotesize,
+  dep/.style={circle, draw=black, fill=black, inner sep=0pt, minimum size=5pt},
+  ceil/.style={circle, draw=black, fill=white, line width=0.6pt, inner sep=0pt, minimum size=5pt},
+  flr/.style={rectangle, draw=black, fill=white, line width=0.6pt, inner sep=0pt, minimum size=5pt},
+  rung/.style={align=center, anchor=north, inner sep=1pt, text width=1.62cm, execute at begin node=\strut},
+  idx/.style={anchor=north, inner sep=1pt, font=\scriptsize\bfseries},
+  info/.style={align=center, inner sep=1pt, font=\scriptsize\itshape},
+  ctrl/.style={draw=black!70, rounded corners=1pt, align=center, inner sep=3pt, font=\scriptsize},
+]
+% deployable rungs (L0-L3), ceilings (L4-L7) and floor (L8): light backdrop behind the ceilings only
+\fill[black!6] (6.68,-1.42) rectangle (13.3,0.16);
+% log-error axis
+\draw[-{Latex[length=2.2mm]}, line width=0.6pt] (0,0) -- (15.85,0);
+\node[anchor=north east, align=right, font=\scriptsize, inner sep=1pt] at (15.85,-0.15) {$\log e$\\decreasing};
+% rungs: x position, style, name, index, label
+\foreach \x/\s/\n/\k/\l in {
+  0.4/dep/def/0/{default\\(SH)},
+  2.15/dep/law/1/{untuned\\law},
+  3.9/dep/fam/2/{family\\pair},
+  5.65/dep/rule/3/{rule},
+  7.4/ceil/pcp/4/{per-case\\pair},
+  9.15/ceil/rco/5/{best rule\\of its class},
+  10.9/ceil/mif/6/{best mesh-\\independent\\field},
+  12.65/ceil/pcf/7/{best\\per-cell\\field},
+  13.95/flr/flo/8/{floor}}
+{
+  \node[\s] (\n) at (\x,0) {};
+  \node[idx] (i\n) at (\x,-0.13) {L\k};
+  \node[rung] at (i\n.south) {\l};
+}
+% classes of information, as brackets above the axis
+\def\yb{0.42}
+\foreach \a/\b/\t in {
+  0.0/0.8/{none},
+  1.75/2.55/{literature},
+  3.3/4.5/{two numbers\\fitted on\\other flows},
+  5.05/6.25/{a rule\\fitted on\\other flows},
+  6.8/14.4/{the exact solution of the case}}
+{
+  \draw[black!60, line width=0.5pt] (\a,\yb-0.1) -- (\a,\yb) -- (\b,\yb) -- (\b,\yb-0.1);
+  \node[info, anchor=south] at ({(\a+\b)/2},\yb+0.03) {\t};
+}
+\node[font=\scriptsize, anchor=south west, inner sep=1pt] at (0,1.0) {information used:};
+% controls branching from the rule
+\node[ctrl] (gm) at (3.0,-2.05) {geometric-mean replacement:\\same magnitude, no placement};
+\node[ctrl] (pm) at (8.3,-2.05) {random permutations:\\same values, random places};
+\draw[-{Latex[length=1.8mm]}, black!70] ($(rule)+(-0.12,-1.0)$) -- (gm.north east);
+\draw[-{Latex[length=1.8mm]}, black!70] ($(rule)+(0.12,-1.0)$) -- (pm.north west);
+\end{tikzpicture}
+\endgroup

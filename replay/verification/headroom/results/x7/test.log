@@ -1,0 +1,14 @@
+test 2d: 12 to run, 0 done
+test 1 12 ["refdiff", 2, 0.001] ok 15.5
+test 2 12 ["refdiff", 2, 0.01] ok 14.1
+test 3 12 ["refdiff", 2, 0.0025] ok 13.6
+test 4 12 ["case", 2, 0.01, 64] ok 258.7
+test 5 12 ["case", 2, 0.0025, 64] ok 257.0
+test 6 12 ["case", 2, 0.01, 32] ok 72.2
+test 7 12 ["case", 2, 0.001, 64] ok 331.9
+test 8 12 ["case", 2, 0.0025, 32] ok 75.0
+test 9 12 ["case", 2, 0.0025, 16] ok 37.3
+test 10 12 ["case", 2, 0.01, 16] ok 38.8
+test 11 12 ["case", 2, 0.001, 32] ok 70.7
+test 12 12 ["case", 2, 0.001, 16] ok 40.8
+X7_TEST_EXIT 0

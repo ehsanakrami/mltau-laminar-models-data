@@ -1,0 +1,257 @@
+{
+ "cases": {
+  "bfs_Re100_n8": {
+   "case": {
+    "Re": 100,
+    "T": 6000000000.0,
+    "dt": 100000000.0,
+    "family": "physical",
+    "geometry": "step",
+    "kind": "bfs",
+    "n": 8,
+    "name": "bfs_Re100_n8",
+    "nu": 0.01,
+    "nx": 256,
+    "ny": 16,
+    "timeout": 300
+   },
+   "scores": {
+    "physical_mrss": {
+     "accepted": true,
+     "arm": "physical_mrss",
+     "case": "bfs_Re100_n8",
+     "divergence_L2": 0.11152520712436419,
+     "gate_exception": null,
+     "kind": "bfs",
+     "native_steps": 60,
+     "near_wall_reattachment": 4.719251103622063,
+     "pressure_span": 0.33046287999423635,
+     "returncode": 0,
+     "wall_seconds": 30.508969987975433
+    },
+    "rdeploy_0": {
+     "accepted": false,
+     "arm": "rdeploy_0",
+     "case": "bfs_Re100_n8",
+     "diagnosis": "native failure with insufficient saved tail for the stationary check",
+     "gate_exception": "ValueError('zero-size array to reduction operation maximum which has no identity')",
+     "kind": "bfs",
+     "native_failure_marker": false,
+     "native_steps": null,
+     "returncode": 1,
+     "wall_seconds": 227.37476540589705
+    },
+    "rdeploy_1": {
+     "accepted": false,
+     "arm": "rdeploy_1",
+     "case": "bfs_Re100_n8",
+     "diagnosis": "native failure with insufficient saved tail for the stationary check",
+     "gate_exception": "ValueError('zero-size array to reduction operation maximum which has no identity')",
+     "kind": "bfs",
+     "native_failure_marker": false,
+     "native_steps": null,
+     "returncode": 1,
+     "wall_seconds": 67.88408437790349
+    },
+    "rdeploy_2": {
+     "accepted": false,
+     "arm": "rdeploy_2",
+     "case": "bfs_Re100_n8",
+     "diagnosis": "native failure with insufficient saved tail for the stationary check",
+     "gate_exception": "ValueError('zero-size array to reduction operation maximum which has no identity')",
+     "kind": "bfs",
+     "native_failure_marker": false,
+     "native_steps": null,
+     "returncode": 1,
+     "wall_seconds": 149.4493731650291
+    },
+    "rsecant_0": {
+     "accepted": true,
+     "arm": "rsecant_0",
+     "case": "bfs_Re100_n8",
+     "divergence_L2": 0.1158356059785321,
+     "gate_exception": null,
+     "kind": "bfs",
+     "native_steps": 60,
+     "near_wall_reattachment": 4.7226511190807665,
+     "pressure_span": 0.33832850057882036,
+     "returncode": 0,
+     "wall_seconds": 35.65537498309277
+    },
+    "rsecant_1": {
+     "accepted": false,
+     "arm": "rsecant_1",
+     "case": "bfs_Re100_n8",
+     "diagnosis": "native failure with insufficient saved tail for the stationary check",
+     "gate_exception": "ValueError('zero-size array to reduction operation maximum which has no identity')",
+     "kind": "bfs",
+     "native_failure_marker": false,
+     "native_steps": null,
+     "returncode": 1,
+     "wall_seconds": 147.63074519101065
+    },
+    "rsecant_2": {
+     "accepted": false,
+     "arm": "rsecant_2",
+     "case": "bfs_Re100_n8",
+     "diagnosis": "native failure with insufficient saved tail for the stationary check",
+     "gate_exception": "ValueError('zero-size array to reduction operation maximum which has no identity')",
+     "kind": "bfs",
+     "native_failure_marker": false,
+     "native_steps": null,
+     "returncode": 1,
+     "wall_seconds": 253.7982252779184
+    },
+    "sh": {
+     "accepted": true,
+     "arm": "sh",
+     "case": "bfs_Re100_n8",
+     "divergence_L2": 0.12619434221328105,
+     "gate_exception": null,
+     "kind": "bfs",
+     "native_steps": 60,
+     "near_wall_reattachment": 4.666271326080884,
+     "pressure_span": 0.316637161209159,
+     "returncode": 0,
+     "wall_seconds": 26.403067901032045
+    },
+    "tuned_metric": {
+     "accepted": true,
+     "arm": "tuned_metric",
+     "case": "bfs_Re100_n8",
+     "divergence_L2": 0.12485849251512054,
+     "gate_exception": null,
+     "kind": "bfs",
+     "native_steps": 60,
+     "near_wall_reattachment": 4.693825374300444,
+     "pressure_span": 0.32803814618021243,
+     "returncode": 0,
+     "wall_seconds": 30.480252042994834
+    }
+   }
+  },
+  "cavity_Re100_n32": {
+   "case": {
+    "Re": 100,
+    "T": 6000000000.0,
+    "dt": 100000000.0,
+    "family": "physical",
+    "geometry": "smooth_cavity",
+    "kind": "cavity",
+    "n": 32,
+    "name": "cavity_Re100_n32",
+    "nu": 0.01,
+    "nx": 32,
+    "ny": 32,
+    "timeout": 300
+   },
+   "scores": {
+    "physical_mrss": {
+     "accepted": true,
+     "arm": "physical_mrss",
+     "case": "cavity_Re100_n32",
+     "divergence_L2": 0.6538518921824649,
+     "gate_exception": null,
+     "ghia_rms": 0.021769099028211975,
+     "kind": "cavity",
+     "native_steps": 60,
+     "pressure_span": 9.7906541882684,
+     "returncode": 0,
+     "wall_seconds": 16.644079774036072
+    },
+    "rdeploy_0": {
+     "accepted": true,
+     "arm": "rdeploy_0",
+     "case": "cavity_Re100_n32",
+     "divergence_L2": 0.8139430531351659,
+     "gate_exception": null,
+     "ghia_rms": 0.021385223196223276,
+     "kind": "cavity",
+     "native_steps": 60,
+     "pressure_span": 17.39549465028499,
+     "returncode": 0,
+     "wall_seconds": 19.271268622018397
+    },
+    "rdeploy_1": {
+     "accepted": false,
+     "arm": "rdeploy_1",
+     "case": "cavity_Re100_n32",
+     "gate_exception": null,
+     "kind": "cavity",
+     "native_steps": 60,
+     "returncode": 0,
+     "wall_seconds": 25.63848314702045
+    },
+    "rdeploy_2": {
+     "accepted": false,
+     "arm": "rdeploy_2",
+     "case": "cavity_Re100_n32",
+     "gate_exception": null,
+     "kind": "cavity",
+     "native_steps": 60,
+     "returncode": 0,
+     "wall_seconds": 30.48291943408549
+    },
+    "rsecant_0": {
+     "accepted": false,
+     "arm": "rsecant_0",
+     "case": "cavity_Re100_n32",
+     "gate_exception": null,
+     "kind": "cavity",
+     "native_steps": 60,
+     "returncode": 0,
+     "wall_seconds": 24.99928603495937
+    },
+    "rsecant_1": {
+     "accepted": true,
+     "arm": "rsecant_1",
+     "case": "cavity_Re100_n32",
+     "divergence_L2": 0.7401690495580973,
+     "gate_exception": null,
+     "ghia_rms": 0.02134080491112331,
+     "kind": "cavity",
+     "native_steps": 60,
+     "pressure_span": 11.489978998756582,
+     "returncode": 0,
+     "wall_seconds": 20.306989929871634
+    },
+    "rsecant_2": {
+     "accepted": false,
+     "arm": "rsecant_2",
+     "case": "cavity_Re100_n32",
+     "gate_exception": null,
+     "kind": "cavity",
+     "native_steps": 60,
+     "returncode": 0,
+     "wall_seconds": 30.4827428010758
+    },
+    "sh": {
+     "accepted": true,
+     "arm": "sh",
+     "case": "cavity_Re100_n32",
+     "divergence_L2": 0.5543744864796566,
+     "gate_exception": null,
+     "ghia_rms": 0.024233593241564783,
+     "kind": "cavity",
+     "native_steps": 60,
+     "pressure_span": 1.6131309566974992,
+     "returncode": 0,
+     "wall_seconds": 15.875717942952178
+    },
+    "tuned_metric": {
+     "accepted": true,
+     "arm": "tuned_metric",
+     "case": "cavity_Re100_n32",
+     "divergence_L2": 0.622432069704373,
+     "gate_exception": null,
+     "ghia_rms": 0.022169346173068226,
+     "kind": "cavity",
+     "native_steps": 60,
+     "pressure_span": 5.27333718286386,
+     "returncode": 0,
+     "wall_seconds": 16.6441553538898
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,193 @@
+{
+  "qualification_complete": true,
+  "rows": [
+    {
+      "index": 0,
+      "viscosity": 0.001,
+      "H1_norm": 0.9999416358749141,
+      "D_normalized": 0.9981255930481973,
+      "named_RMS_normalized": 0.997195428209656,
+      "P_mixture_norm": 1.5268344733735182,
+      "U_mixture_normalized": 1.2216262422922834
+    },
+    {
+      "index": 7,
+      "viscosity": 0.0013160740129524926,
+      "H1_norm": 0.9999660835942669,
+      "D_normalized": 0.9914795714190318,
+      "named_RMS_normalized": 0.9979506505911004,
+      "P_mixture_norm": 1.4797151695438637,
+      "U_mixture_normalized": 1.1846901875107319
+    },
+    {
+      "index": 1,
+      "viscosity": 0.0017320508075688774,
+      "H1_norm": 0.9999609964619133,
+      "D_normalized": 0.995539423403197,
+      "named_RMS_normalized": 0.9988887500746622,
+      "P_mixture_norm": 1.4488708402329058,
+      "U_mixture_normalized": 1.1722693547421303
+    },
+    {
+      "index": 8,
+      "viscosity": 0.0022795070569547778,
+      "H1_norm": 0.9999485217339507,
+      "D_normalized": 0.9973385284915774,
+      "named_RMS_normalized": 0.9980101162412942,
+      "P_mixture_norm": 1.4044626400558673,
+      "U_mixture_normalized": 1.1608658296176264
+    },
+    {
+      "index": 2,
+      "viscosity": 0.003,
+      "H1_norm": 0.9999528003799024,
+      "D_normalized": 0.9958364465518119,
+      "named_RMS_normalized": 0.9938862870335324,
+      "P_mixture_norm": 1.342471692694526,
+      "U_mixture_normalized": 1.1381381408973192
+    },
+    {
+      "index": 9,
+      "viscosity": 0.004053600464421103,
+      "H1_norm": 0.9999589269026369,
+      "D_normalized": 0.9945859190941758,
+      "named_RMS_normalized": 0.9848410876461414,
+      "P_mixture_norm": 1.2637969999096037,
+      "U_mixture_normalized": 1.1178253187740588
+    },
+    {
+      "index": 3,
+      "viscosity": 0.005477225575051661,
+      "H1_norm": 0.9999563202015165,
+      "D_normalized": 0.9961701926815815,
+      "named_RMS_normalized": 0.9702494619271995,
+      "P_mixture_norm": 1.2002594201610561,
+      "U_mixture_normalized": 1.1085749884295497
+    },
+    {
+      "index": 10,
+      "viscosity": 0.007400828044922853,
+      "H1_norm": 0.9999696532573471,
+      "D_normalized": 0.99702081788884,
+      "named_RMS_normalized": 0.9502143943496759,
+      "P_mixture_norm": 1.2150519799011772,
+      "U_mixture_normalized": 1.1098191969430597
+    },
+    {
+      "index": 4,
+      "viscosity": 0.01,
+      "H1_norm": 0.9999794092630118,
+      "D_normalized": 0.9968250021909029,
+      "named_RMS_normalized": 0.9259962858857513,
+      "P_mixture_norm": 1.268993747053701,
+      "U_mixture_normalized": 1.1148920598455248
+    },
+    {
+      "index": 11,
+      "viscosity": 0.013160740129524924,
+      "H1_norm": 0.9999989415643036,
+      "D_normalized": 0.9969167086448282,
+      "named_RMS_normalized": 0.9014604629044507,
+      "P_mixture_norm": 1.3030824322595298,
+      "U_mixture_normalized": 1.111287049258595
+    },
+    {
+      "index": 5,
+      "viscosity": 0.017320508075688773,
+      "H1_norm": 0.9999817141980157,
+      "D_normalized": 0.9964885787652028,
+      "named_RMS_normalized": 0.8739214789262423,
+      "P_mixture_norm": 1.294638580928362,
+      "U_mixture_normalized": 1.0944617085917536
+    },
+    {
+      "index": 12,
+      "viscosity": 0.022795070569547774,
+      "H1_norm": 0.9999854261089076,
+      "D_normalized": 0.9962939482720224,
+      "named_RMS_normalized": 0.8401344753900731,
+      "P_mixture_norm": 1.2718788318303724,
+      "U_mixture_normalized": 1.0970874031143178
+    },
+    {
+      "index": 6,
+      "viscosity": 0.03,
+      "H1_norm": 0.9999854062006012,
+      "D_normalized": 0.9987081125223775,
+      "named_RMS_normalized": 0.8009719902494958,
+      "P_mixture_norm": 1.3080713819810397,
+      "U_mixture_normalized": 1.1395403171029759
+    }
+  ],
+  "source_pins": {
+    "authors-archive:/research/2026-10-30_pressure_directed_v280/SHARED_EXTENDED_PHYSICAL_V3121_R2/case0/RESULT.json": {
+      "bytes": 9598,
+      "sha256": "1d52d570f73f12af4cae7af5499644539a320e4f7f4ff78a035441316860b4f3"
+    },
+    "authors-archive:/research/2026-10-30_pressure_directed_v280/SHARED_EXTENDED_PHYSICAL_V3121_R2/case1/RESULT.json": {
+      "bytes": 9589,
+      "sha256": "f152df113e82a3a261e6d0f6c30a963c8031a01b72803a660beb17cb18e51a94"
+    },
+    "authors-archive:/research/2026-10-30_pressure_directed_v280/SHARED_EXTENDED_PHYSICAL_V3121_R2/case2/RESULT.json": {
+      "bytes": 9602,
+      "sha256": "5fdf1690f5f2801731a18323237107c4e6b7f84d58e61ccec071e64a2d90ae5d"
+    },
+    "authors-archive:/research/2026-10-30_pressure_directed_v280/SHARED_EXTENDED_PHYSICAL_V3121_R2/case3/RESULT.json": {
+      "bytes": 9606,
+      "sha256": "443113c22782519ad2b16c1b4ee46281366e59855ebbce299772b9af693e5576"
+    },
+    "authors-archive:/research/2026-10-30_pressure_directed_v280/SHARED_EXTENDED_PHYSICAL_V3121_R2/case4/RESULT.json": {
+      "bytes": 9601,
+      "sha256": "7e70efacee731f5f0a2a4067257301cafbb9739c3becc4f39b857e520dc80763"
+    },
+    "authors-archive:/research/2026-10-30_pressure_directed_v280/SHARED_EXTENDED_PHYSICAL_V3121_R2/case5/RESULT.json": {
+      "bytes": 9600,
+      "sha256": "90fbf7cea0ce468f40a9d2ebd1a247e3f83e3f5a57ac1328514f85dd9b69ffc7"
+    },
+    "authors-archive:/research/2026-10-30_pressure_directed_v280/SHARED_EXTENDED_PHYSICAL_V3121_R2/case6/RESULT.json": {
+      "bytes": 9602,
+      "sha256": "78455f4a11441ad5f0d8b1a861ecf88c797c1709dbad9ab9de29efc8bdbbf938"
+    },
+    "authors-archive:/research/2026-10-30_pressure_directed_v280/SHARED_EXTENDED_PHYSICAL_V3121_R2/case7/RESULT.json": {
+      "bytes": 7638,
+      "sha256": "ed04fa4f2ee740eed5e38f13960cf912a8934a15a2cd66e5546a4a314731d940"
+    },
+    "authors-archive:/research/2026-10-30_pressure_directed_v280/SHARED_EXTENDED_PHYSICAL_V3121_R2/case8/RESULT.json": {
+      "bytes": 7642,
+      "sha256": "7a97fbd446ba95e6fd64c9476af0e6d67cf37e8d3537cc41ec3bf797e25cb45d"
+    },
+    "authors-archive:/research/2026-10-30_pressure_directed_v280/SHARED_EXTENDED_PHYSICAL_V3121_R2/case9/RESULT.json": {
+      "bytes": 7633,
+      "sha256": "1c618d6164629fe2bf889937cc3caf32b8dccf70f0608fd45a13c305da2ad98a"
+    },
+    "authors-archive:/research/2026-10-30_pressure_directed_v280/SHARED_EXTENDED_PHYSICAL_V3121_R2/case10/RESULT.json": {
+      "bytes": 7633,
+      "sha256": "222227362508a3d38525770dae2d74d60365f1d878b8b7f99553310f571a18c8"
+    },
+    "authors-archive:/research/2026-10-30_pressure_directed_v280/SHARED_EXTENDED_PHYSICAL_V3121_R2/case11/RESULT.json": {
+      "bytes": 7640,
+      "sha256": "b0d61b6f4c6658a7b36c4252c3e1d49a0270d643bcf9982c282df00ef9b07a5e"
+    },
+    "authors-archive:/research/2026-10-30_pressure_directed_v280/SHARED_EXTENDED_PHYSICAL_V3121_R2/case12/RESULT.json": {
+      "bytes": 7642,
+      "sha256": "630aefc616460082fe9f55a296e06814d0cf979e0088ac34ad0a3c99e07efdfd"
+    }
+  },
+  "new_FEM_RHS": 0,
+  "all_registered_pass": 13,
+  "all_added_PU_pass": 0,
+  "outputs": {
+    "pdf": {
+      "bytes": 21693,
+      "sha256": "32b6c7f50edb661436ae64f7c988fcd87bfe0f11afad325bd340ffdb7c437646"
+    },
+    "png": {
+      "bytes": 177971,
+      "sha256": "a1d990453d19455e9b363ae726c7809d366dd906d0fea5f12d4eaad955d70425"
+    }
+  },
+  "visual_review_complete": false,
+  "scientific_release": false,
+  "submission_ready": false,
+  "UTC": "2026-11-07T05:13:18.406064+00:00"
+}

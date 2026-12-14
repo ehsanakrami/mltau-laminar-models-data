@@ -1,0 +1,6 @@
+# Versions with which the records of the open study and the generated files were produced (Python 3.14).
+numpy==2.3.5
+scipy==1.16.3
+sympy==1.14.0
+# figures only
+matplotlib==3.10.7

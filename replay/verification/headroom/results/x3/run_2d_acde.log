@@ -1,0 +1,85 @@
+--- 80 units in a pool of 6
+    1 ["pair", ["planar", "S", 1.1, 1.75], 0.05, [16, 16]] ok 10.3s
+    2 ["pair", ["planar", "S", 1.1, 1.75], 0.05, [24, 24]] ok 12.9s
+    3 ["pair", ["planar", "S", 1.1, 1.75], 0.05, [12, 12]] ok 2.7s
+    4 ["pair", ["planar", "S", 1.1, 1.75], 0.05, [8, 8]] ok 4.3s
+    5 ["pair", ["planar", "S", 1.1, 1.75], 0.05, [32, 32]] ok 21.7s
+    6 ["pair", ["planar", "S", 1.1, 1.75], 0.05, [48, 48]] ok 72.3s
+    7 ["pair", ["planar", "S", 1.1, 1.75], 0.0125, [32, 32]] ok 21.7s
+    8 ["pair", ["planar", "S", 1.1, 1.75], 0.0125, [24, 24]] ok 12.8s
+    9 ["pair", ["planar", "S", 1.1, 1.75], 0.0125, [48, 48]] ok 92.1s
+   10 ["pair", ["planar", "S", 1.1, 1.75], 0.0125, [16, 16]] ok 5.7s
+   11 ["pair", ["planar", "S", 1.1, 1.75], 0.0125, [12, 12]] ok 4.4s
+   12 ["pair", ["planar", "S", 1.1, 1.75], 0.0125, [8, 8]] ok 1.9s
+   13 ["pair", ["planar", "S", 1.1, 1.75], 0.05, [64, 64]] ok 162.0s
+   14 ["pair", ["planar", "S", 1.1, 1.75], 0.0125, [64, 64]] ok 184.7s
+   15 ["pair", ["planar", "S", 1.6, 2.25], 0.05, [32, 32]] ok 17.9s
+   16 ["pair", ["planar", "S", 1.6, 2.25], 0.05, [48, 48]] ok 63.4s
+   17 ["pair", ["planar", "S", 1.6, 2.25], 0.05, [16, 16]] ok 7.8s
+   18 ["pair", ["planar", "S", 1.6, 2.25], 0.05, [24, 24]] ok 16.7s
+   19 ["pair", ["planar", "S", 1.6, 2.25], 0.05, [12, 12]] ok 6.7s
+   20 ["pair", ["planar", "S", 1.6, 2.25], 0.05, [8, 8]] ok 3.0s
+   21 ["pair", ["planar", "S", 1.6, 2.25], 0.05, [64, 64]] ok 143.3s
+   22 ["pair", ["planar", "S", 1.6, 2.25], 0.0125, [48, 48]] ok 111.6s
+   23 ["pair", ["planar", "S", 1.6, 2.25], 0.0125, [32, 32]] ok 24.3s
+   24 ["pair", ["planar", "S", 1.6, 2.25], 0.0125, [24, 24]] ok 11.7s
+   25 ["pair", ["planar", "S", 1.6, 2.25], 0.0125, [64, 64]] ok 173.5s
+   26 ["pair", ["planar", "S", 1.6, 2.25], 0.0125, [16, 16]] ok 4.4s
+   27 ["pair", ["planar", "S", 1.6, 2.25], 0.0125, [8, 8]] ok 1.9s
+   28 ["pair", ["planar", "S", 1.6, 2.25], 0.0125, [12, 12]] ok 2.9s
+   29 ["pair", ["planar", "P", 1.1, 1.75], 0.05, [64, 64]] ok 170.9s
+/usr/lib/python3.14/multiprocessing/resource_tracker.py:396: UserWarning: resource_tracker: There appear to be 5 leaked semaphore objects to clean up at shutdown: {'/mp-qe8qdcmp', '/mp-f_m0goek', '/mp-n_wxwvaj', '/mp-7hhoe637', '/mp-wgjqh9bw'}
+  warnings.warn(
+--- 51 units in a pool of 4
+   30 ["pair", ["planar", "S", 1.6, 2.25], 0.0125, [128, 128]] ok 561.1s
+   31 ["pair", ["planar", "S", 1.6, 2.25], 0.05, [128, 128]] ok 561.8s
+   32 ["pair", ["planar", "S", 1.1, 1.75], 0.05, [128, 128]] ok 578.8s
+   33 ["pair", ["planar", "P", 1.1, 1.75], 0.05, [32, 32]] ok 16.5s
+   34 ["pair", ["planar", "S", 1.1, 1.75], 0.0125, [128, 128]] ok 601.4s
+   35 ["pair", ["planar", "P", 1.1, 1.75], 0.05, [48, 48]] ok 40.9s
+   36 ["pair", ["planar", "P", 1.1, 1.75], 0.05, [24, 24]] ok 8.7s
+   37 ["pair", ["planar", "P", 1.1, 1.75], 0.05, [16, 16]] ok 3.2s
+   38 ["pair", ["planar", "P", 1.1, 1.75], 0.05, [12, 12]] ok 2.9s
+   39 ["pair", ["planar", "P", 1.1, 1.75], 0.05, [8, 8]] ok 1.5s
+   40 ["pair", ["planar", "P", 1.1, 1.75], 0.0125, [48, 48]] ok 44.2s
+   41 ["pair", ["planar", "P", 1.1, 1.75], 0.0125, [32, 32]] ok 18.3s
+   42 ["pair", ["planar", "P", 1.1, 1.75], 0.0125, [24, 24]] ok 10.8s
+   43 ["pair", ["planar", "P", 1.1, 1.75], 0.0125, [16, 16]] ok 3.9s
+   44 ["pair", ["planar", "P", 1.1, 1.75], 0.0125, [12, 12]] ok 2.2s
+   45 ["pair", ["planar", "P", 1.1, 1.75], 0.0125, [8, 8]] ok 1.8s
+   46 ["pair", ["planar", "P", 1.1, 1.75], 0.0125, [64, 64]] ok 92.5s
+   47 ["pair", ["planar", "P", 1.6, 2.25], 0.05, [64, 64]] ok 109.0s
+   48 ["pair", ["planar", "P", 1.6, 2.25], 0.05, [48, 48]] ok 40.9s
+   49 ["pair", ["planar", "P", 1.6, 2.25], 0.05, [32, 32]] ok 15.9s
+   50 ["pair", ["planar", "P", 1.6, 2.25], 0.05, [24, 24]] ok 10.0s
+   51 ["pair", ["planar", "P", 1.6, 2.25], 0.05, [16, 16]] ok 4.2s
+   52 ["pair", ["planar", "P", 1.6, 2.25], 0.05, [12, 12]] ok 1.7s
+   53 ["pair", ["planar", "P", 1.6, 2.25], 0.05, [8, 8]] ok 1.6s
+   54 ["pair", ["planar", "P", 1.1, 1.75], 0.05, [128, 128]] ok 532.9s
+   55 ["pair", ["planar", "P", 1.1, 1.75], 0.0125, [128, 128]] ok 551.7s
+   56 ["pair", ["planar", "P", 1.6, 2.25], 0.05, [128, 128]] ok 466.2s
+   57 ["pair", ["planar", "P", 1.6, 2.25], 0.0125, [64, 64]] ok 68.8s
+   58 ["pair", ["planar", "P", 1.6, 2.25], 0.0125, [32, 32]] ok 9.7s
+   59 ["pair", ["planar", "P", 1.6, 2.25], 0.0125, [24, 24]] ok 6.9s
+   60 ["pair", ["planar", "P", 1.6, 2.25], 0.0125, [16, 16]] ok 4.2s
+   61 ["pair", ["planar", "P", 1.6, 2.25], 0.0125, [12, 12]] ok 1.8s
+   62 ["pair", ["planar", "P", 1.6, 2.25], 0.0125, [8, 8]] ok 0.9s
+   63 ["pair", ["planar", "P", 1.6, 2.25], 0.0125, [48, 48]] ok 26.7s
+   64 ["pair", ["layer", 4.0, 1.5], 0.05, [48, 48]] ok 25.6s
+   65 ["pair", ["layer", 4.0, 1.5], 0.05, [32, 32]] ok 14.0s
+   66 ["pair", ["layer", 4.0, 1.5], 0.05, [24, 24]] ok 4.7s
+   67 ["pair", ["layer", 4.0, 1.5], 0.05, [16, 16]] ok 2.5s
+   68 ["pair", ["layer", 4.0, 1.5], 0.05, [12, 12]] ok 1.4s
+   69 ["pair", ["layer", 4.0, 1.5], 0.05, [8, 8]] ok 0.8s
+   70 ["pair", ["layer", 4.0, 1.5], 0.05, [64, 64]] ok 69.8s
+   71 ["pair", ["layer", 4.0, 1.5], 0.0125, [64, 64]] ok 77.0s
+   72 ["pair", ["layer", 4.0, 1.5], 0.0125, [48, 48]] ok 42.1s
+   73 ["pair", ["layer", 4.0, 1.5], 0.0125, [32, 32]] ok 16.6s
+   74 ["pair", ["layer", 4.0, 1.5], 0.0125, [24, 24]] ok 8.9s
+   75 ["pair", ["layer", 4.0, 1.5], 0.0125, [16, 16]] ok 4.1s
+   76 ["pair", ["layer", 4.0, 1.5], 0.0125, [12, 12]] ok 3.4s
+   77 ["pair", ["layer", 4.0, 1.5], 0.0125, [8, 8]] ok 1.0s
+   78 ["pair", ["planar", "P", 1.6, 2.25], 0.0125, [128, 128]] ok 521.9s
+   79 ["pair", ["layer", 4.0, 1.5], 0.05, [128, 128]] ok 390.7s
+/usr/lib/python3.14/multiprocessing/resource_tracker.py:396: UserWarning: resource_tracker: There appear to be 5 leaked semaphore objects to clean up at shutdown: {'/mp-heu3us2h', '/mp-uxef9yxq', '/mp-atz5op1y', '/mp-1emdra42', '/mp-ajnwnun1'}
+  warnings.warn(

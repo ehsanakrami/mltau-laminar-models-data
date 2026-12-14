@@ -1,0 +1,228 @@
+[server:130113] mca_base_component_repository_open: unable to open mca_mtl_psm: libpsm_infinipath.so.1: cannot open shared object file: No such file or directory (ignored)
+============================================
+  MTFSI Simulation Driver
+============================================
+  Config: config.conf
+  Processes: 1
+  Mode: LINS
+  Viscous form: symmetric_gradient
+============================================
+
+
+=== INSSolver ===
+Turbulence model: No turbulence model (laminar)
+Number of turbulence DOFs: 0
+Requires wall distance: no
+Coupling mode: monolithic
+Jacobian method: hand_coded
+Viscous form: symmetric_gradient
+
+--- Setting up INSSolver ---
+Periodic BCs active: ghost DOF send_list size = 0, n_constrained_dofs = 147
+Taylor-Green Vortex IC set: u=sin(2*pi*x)cos(2*pi*y), v=-cos(2*pi*x)sin(2*pi*y)
+[OSS-PATH] method=supg_pspg_lsic use_oss=no refresh=per_step omega=0.5 divfree=YES R_mom_eff=YES ncdo_jac=no (jac_supg=Y jac_pspg=n jac_gls=n)
+Setup complete.
+
+=== Starting transient simulation ===
+
+--- Step 1, t = 0.01, dt = 0.01 ---
+  Newton iter 0: ||R|| = 0.0234796
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.97927e-05 < 0.0234796 (accepted)
+Newton 0: ||R|| = 0.0234796, ||delta|| = 1.08528, alpha = 1
+  Newton iter 1: ||R|| = 1.97927e-05
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.32229e-10 < 1.97927e-05 (accepted)
+Newton 1: ||R|| = 1.97927e-05, ||delta|| = 0.00335273, alpha = 1
+  Newton iter 2: ||R|| = 1.32229e-10
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=3.08319e-16 < 1.32229e-10 (accepted)
+Newton 2: ||R|| = 1.32229e-10, ||delta|| = 1.7259e-08, alpha = 1
+  Newton iter 3: ||R|| = 3.08319e-16
+  Newton converged in 4 iterations, ||R|| = 3.08319e-16
+[nonlinear-stop] step=1 time=1.00000000000000002e-02 dt=1.00000000000000002e-02 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=2.34795780837896463e-02 final-residual=3.08318942651126759e-16 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 2, t = 0.02, dt = 0.01 ---
+  Newton iter 0: ||R|| = 0.0258873
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.85404e-05 < 0.0258873 (accepted)
+Newton 0: ||R|| = 0.0258873, ||delta|| = 0.714846, alpha = 1
+  Newton iter 1: ||R|| = 1.85404e-05
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.68217e-10 < 1.85404e-05 (accepted)
+Newton 1: ||R|| = 1.85404e-05, ||delta|| = 0.00882619, alpha = 1
+  Newton iter 2: ||R|| = 2.68217e-10
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.9755e-16 < 2.68217e-10 (accepted)
+Newton 2: ||R|| = 2.68217e-10, ||delta|| = 5.03487e-09, alpha = 1
+  Newton iter 3: ||R|| = 2.9755e-16
+  Newton converged in 4 iterations, ||R|| = 2.9755e-16
+[nonlinear-stop] step=2 time=2.00000000000000004e-02 dt=1.00000000000000002e-02 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=2.58872600170432371e-02 final-residual=2.97549942230026095e-16 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 3, t = 0.03, dt = 0.01 ---
+  Newton iter 0: ||R|| = 0.0352748
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.04903e-05 < 0.0352748 (accepted)
+Newton 0: ||R|| = 0.0352748, ||delta|| = 0.199833, alpha = 1
+  Newton iter 1: ||R|| = 1.04903e-05
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.17309e-11 < 1.04903e-05 (accepted)
+Newton 1: ||R|| = 1.04903e-05, ||delta|| = 0.00155074, alpha = 1
+  Newton iter 2: ||R|| = 1.17309e-11
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=3.59848e-16 < 1.17309e-11 (accepted)
+Newton 2: ||R|| = 1.17309e-11, ||delta|| = 5.96063e-10, alpha = 1
+  Newton iter 3: ||R|| = 3.59848e-16
+  Newton converged in 4 iterations, ||R|| = 3.59848e-16
+[nonlinear-stop] step=3 time=2.99999999999999989e-02 dt=1.00000000000000002e-02 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=3.52748294759495234e-02 final-residual=3.59847573000503316e-16 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 4, t = 0.04, dt = 0.01 ---
+  Newton iter 0: ||R|| = 0.0349819
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.05276e-05 < 0.0349819 (accepted)
+Newton 0: ||R|| = 0.0349819, ||delta|| = 0.267574, alpha = 1
+  Newton iter 1: ||R|| = 1.05276e-05
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.71079e-11 < 1.05276e-05 (accepted)
+Newton 1: ||R|| = 1.05276e-05, ||delta|| = 0.00291732, alpha = 1
+  Newton iter 2: ||R|| = 1.71079e-11
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=3.45881e-16 < 1.71079e-11 (accepted)
+Newton 2: ||R|| = 1.71079e-11, ||delta|| = 6.58831e-10, alpha = 1
+  Newton iter 3: ||R|| = 3.45881e-16
+  Newton converged in 4 iterations, ||R|| = 3.45881e-16
+[nonlinear-stop] step=4 time=4.00000000000000008e-02 dt=1.00000000000000002e-02 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=3.49819100114124940e-02 final-residual=3.45880980647777602e-16 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 5, t = 0.05, dt = 0.01 ---
+  Newton iter 0: ||R|| = 0.0346953
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.04113e-05 < 0.0346953 (accepted)
+Newton 0: ||R|| = 0.0346953, ||delta|| = 0.255142, alpha = 1
+  Newton iter 1: ||R|| = 1.04113e-05
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.58828e-11 < 1.04113e-05 (accepted)
+Newton 1: ||R|| = 1.04113e-05, ||delta|| = 0.00274057, alpha = 1
+  Newton iter 2: ||R|| = 1.58828e-11
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=3.38214e-16 < 1.58828e-11 (accepted)
+Newton 2: ||R|| = 1.58828e-11, ||delta|| = 6.11342e-10, alpha = 1
+  Newton iter 3: ||R|| = 3.38214e-16
+  Newton converged in 4 iterations, ||R|| = 3.38214e-16
+[nonlinear-stop] step=5 time=5.00000000000000028e-02 dt=1.00000000000000019e-02 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=3.46952524933774875e-02 final-residual=3.38214198627662771e-16 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+[work-summary] attempted-steps=5 accepted-steps=5 rejected-attempts=0 unrecovered-failed-steps=0 newton-iterations=20 linear-solve-attempts=15 ksp-iterations=15 line-search-calls=15 line-search-trials=15 line-search-reductions=0 accepted-damped-updates=0
+Profile written to ./solution_profile.dat (25 points)
+ERROR_INDICATOR eta_zz = 9.113299e-01  eta_res = 2.325497e-02
+POST_SOLVE  ||u_h||_inf = 9.606632e-01  ||u_h||_rms = 6.781216e-01  ||div u_h||_inf = 6.269635e-01  ||div u_h||_L2 = 3.220736e-01
+
+ ------------------------------------------------------------------------------
+| Time:           Fri Dec 11 22:05:17 2026                                     |
+| OS:             Linux                                                        |
+| HostName:       server                                                       |
+| OS Release:     7.0.0-48-generic                                             |
+| OS Version:     #48-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec  2 13:12:37 UTC 2026  |
+| Machine:        x86_64                                                       |
+| Username:       user                                                         |
+| Configuration:  ../configure  '--prefix=<SOURCE>/libmesh/install-opt/'|
+|  '--enable-petsc'                                                            |
+|  '--enable-vtk'                                                              |
+|  '--with-cxx=mpicxx'                                                         |
+|  '--with-cc=mpicc'                                                           |
+|  '--with-parmetis=internal'                                                  |
+|  '--enable-parmesh'                                                          |
+|  '--enable-everything'                                                       |
+|  'PETSC_DIR=<SOURCE>/petsc'                                       |
+|  'PETSC_ARCH=arch-opt'                                                       |
+|  '--with-methods=opt'                                                        |
+|  '--with-trilinos=/usr/lib/x86_64-linux-gnu'                                 |
+|  '--with-vtk-include=/usr/include/vtk-9.1'                                   |
+|  '--with-vtk-lib=/usr/lib/x86_64-linux-gnu'                                  |
+|  '--enable-triangle=yes'                                                     |
+|  '--enable-tetgen=yes'                                                       |
+|  '--with-metis=/usr/lib/x86_64-linux-gnu'                                    |
+|  '--with-metis-include=/usr/include'                                         |
+|  '--with-eigen-include=/usr/include'                                         |
+|  '--with-glpk-include=/usr/include'                                          |
+|  '--with-glpk-lib=/usr/lib/x86_64-linux-gnu'                                 |
+|  '--with-nlopt-include=/usr/include'                                         |
+|  '--with-nlopt-lib=/usr/lib/x86_64-linux-gnu'                                |
+|  'SLEPC_DIR=<SOURCE>/petsc/arch-opt/externalpackages/git.slepc'   |
+|  '--enable-tecplot'                                                          |
+ ------------------------------------------------------------------------------
+ -----------------------------------------------------------------------------------------------------------------
+| libMesh Performance: Alive time=0.86447, Active time=0.096821                                                   |
+ -----------------------------------------------------------------------------------------------------------------
+| Event                              nCalls     Total Time  Avg Time    Total Time  Avg Time    % of Active Time  |
+|                                               w/o Sub     w/o Sub     With Sub    With Sub    w/o S    With S   |
+|-----------------------------------------------------------------------------------------------------------------|
+|                                                                                                                 |
+|                                                                                                                 |
+| DefaultCoupling                                                                                                 |
+|   operator()                       576        0.0004      0.000001    0.0004      0.000001    0.37     0.37     |
+|                                                                                                                 |
+| DofMap                                                                                                          |
+|   add_neighbors_to_send_list()     1          0.0000      0.000000    0.0000      0.000000    0.00     0.00     |
+|   build_constraint_matrix()        20160      0.0060      0.000000    0.0060      0.000000    6.18     6.18     |
+|   build_sparsity()                 1          0.0022      0.002232    0.0028      0.002801    2.31     2.89     |
+|   cnstrn_elem_mat_vec()            11520      0.0024      0.000000    0.0024      0.000000    2.50     2.50     |
+|   constrain_elem_vector()          8640       0.0006      0.000000    0.0006      0.000000    0.58     0.58     |
+|   create_dof_constraints()         1          0.0030      0.003002    0.0076      0.007563    3.10     7.81     |
+|   distribute_dofs()                1          0.0001      0.000071    0.0003      0.000262    0.07     0.27     |
+|   dof_indices()                    104962     0.0121      0.000000    0.0121      0.000000    12.54    12.54    |
+|   enforce_constraints_exactly()    30         0.0005      0.000016    0.0005      0.000016    0.50     0.50     |
+|   prepare_send_list()              1          0.0000      0.000000    0.0000      0.000000    0.00     0.00     |
+|   reinit()                         1          0.0002      0.000191    0.0002      0.000191    0.20     0.20     |
+|                                                                                                                 |
+| EquationSystems                                                                                                 |
+|   build_parallel_solution_vector() 5          0.0027      0.000541    0.0035      0.000709    2.79     3.66     |
+|   build_solution_vector()          5          0.0000      0.000002    0.0036      0.000711    0.01     3.67     |
+|                                                                                                                 |
+| ExodusII_IO                                                                                                     |
+|   write_nodal_data()               5          0.0009      0.000182    0.0014      0.000280    0.94     1.45     |
+|                                                                                                                 |
+| ExodusII_IO_Helper                                                                                              |
+|   write_elements()                 1          0.0003      0.000259    0.0003      0.000259    0.27     0.27     |
+|   write_elemsets()                 1          0.0000      0.000000    0.0000      0.000000    0.00     0.00     |
+|   write_nodesets()                 1          0.0001      0.000099    0.0001      0.000099    0.10     0.10     |
+|   write_sidesets()                 1          0.0001      0.000131    0.0001      0.000131    0.14     0.14     |
+|                                                                                                                 |
+| FE                                                                                                              |
+|   compute_shape_functions()        47362      0.0283      0.000001    0.0283      0.000001    29.23    29.23    |
+|   init_shape_functions()           774        0.0007      0.000001    0.0007      0.000001    0.70     0.70     |
+|                                                                                                                 |
+| FEMap                                                                                                           |
+|   compute_affine_map()             47362      0.0265      0.000001    0.0265      0.000001    27.35    27.35    |
+|   compute_face_map()               288        0.0002      0.000001    0.0004      0.000001    0.16     0.44     |
+|   init_face_shape_functions()      276        0.0001      0.000000    0.0001      0.000000    0.07     0.07     |
+|   init_reference_to_physical_map() 774        0.0007      0.000001    0.0007      0.000001    0.69     0.69     |
+|   inverse_map()                    3940       0.0014      0.000000    0.0014      0.000000    1.49     1.49     |
+|                                                                                                                 |
+| Mesh                                                                                                            |
+|   find_neighbors()                 2          0.0003      0.000142    0.0003      0.000142    0.29     0.29     |
+|   renumber_nodes_and_elem()        4          0.0000      0.000004    0.0000      0.000004    0.02     0.02     |
+|                                                                                                                 |
+| MeshBase                                                                                                        |
+|   prepare_for_use()                2          0.0001      0.000046    0.0004      0.000206    0.10     0.43     |
+|                                                                                                                 |
+| MeshOutput                                                                                                      |
+|   write_equation_systems()         5          0.0000      0.000007    0.0050      0.000998    0.04     5.15     |
+|                                                                                                                 |
+| MeshTools::Generation                                                                                           |
+|   build_cube()                     1          0.0002      0.000202    0.0004      0.000449    0.21     0.46     |
+|                                                                                                                 |
+| Partitioner                                                                                                     |
+|   single_partition_range()         2          0.0000      0.000008    0.0000      0.000008    0.02     0.02     |
+|                                                                                                                 |
+| PatchRecoveryErrorEstimator                                                                                     |
+|   estimate_error()                 1          0.0047      0.004721    0.0068      0.006829    4.88     7.05     |
+|                                                                                                                 |
+| PointLocatorTree                                                                                                |
+|   init(no master)                  1          0.0001      0.000120    0.0001      0.000120    0.12     0.12     |
+|   operator() - Version 2           384        0.0020      0.000005    0.0022      0.000006    2.04     2.25     |
+ -----------------------------------------------------------------------------------------------------------------
+| Totals:                            247091     0.0968                                          100.00            |
+ -----------------------------------------------------------------------------------------------------------------
+
+WARNING! There are options you set that were not used!
+WARNING! could be spelling mistake, etc!
+There is one unused database option. It is:
+Option left: name:--config value: config.conf source: command line

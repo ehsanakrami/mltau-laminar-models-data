@@ -1,0 +1,16 @@
+{
+  "case": "time_sh_4",
+  "model": "sh",
+  "n": 24,
+  "dt": 0.0003125,
+  "end": 0.05,
+  "returncode": 0,
+  "expected_steps": 160,
+  "stop_records": 160,
+  "accepted": 160,
+  "terminal": true,
+  "wall_seconds": 15.4215577129944,
+  "core": 0,
+  "config_sha256": "a91673e0c7c41db58f0dbdd72445f79f2ae74f6e4a2fbae72339024be0ed20f1",
+  "solution_sha256": "6e42827e00e3d6063f016bacd0f8dad3223d5a6bf39353a24e76f25612fe3ccf"
+}

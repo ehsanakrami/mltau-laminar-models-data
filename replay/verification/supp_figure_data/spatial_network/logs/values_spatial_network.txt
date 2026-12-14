@@ -1,0 +1,54 @@
+[mms] row maxima on the archived 513^2 grid [0.0006598630077299106, 0.0006598630077340184, 0.0013838303370013242] = archived colour ranges [0.0006598630077299106, 0.0006598630077340184, 0.0013838303370013242]
+[mms] SH                e_u 3.0587795974e-04 (archived 3.0587795974e-04)  e_p 1.3569512437e-04 (archived 1.3569512437e-04)  e_div 3.152657e-02
+[mms] coth              e_u 1.6414259715e-04 (archived 1.6414259715e-04)  e_p 6.2350603068e-05 (archived 6.2350603068e-05)  e_div 3.147342e-02
+[mms] metric            e_u 2.7810276241e-04 (archived 2.7810276241e-04)  e_p 2.5131496835e-04 (archived 2.5131496835e-04)  e_div 3.148932e-02
+[mms] directional coth  e_u 1.6414259715e-04 (archived 1.6414259715e-04)  e_p 6.2350603068e-05 (archived 6.2350603068e-05)  e_div 3.147342e-02
+[mms] ML-S              e_u 2.0118886922e-04 (archived 2.0118886922e-04)  e_p 1.4371466036e-04 (archived 1.4371466036e-04)  e_div 3.160752e-02
+[mms] displayed 287^2 pixel-centre raster, row maxima [np.float64(0.0006538154203383773), np.float64(0.0006538154203427071), np.float64(0.001100888776997681)]
+[mms] row 0 ($|u_h-u^\star|$): colour scale 0 .. 6.538154e-04
+[mms] row 1 ($|v_h-v^\star|$): colour scale 0 .. 6.538154e-04
+[mms] row 2 ($|p_h-p^\star-\bar e_p|$): colour scale 0 .. 1.100889e-03
+[supp_mls_mms_fields.pdf] compacted: fonts subset (CFF), 12 field rasters JPEG q90, metadata removed
+[supp_mls_mms_fields] file figures/elev_20261213/supp_mls_mms_fields.pdf size 304.6 kB sha256 6c8a9949232db245e5652a53cfbf5e02d6ed315b9f4de1cade4a8e8d0d636a65
+[supp_mls_mms_fields] pdffonts:
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+TFWLJG+LMRoman8-Regular              Type 1C           WinAnsi          yes yes no      10  0
+NWDBUL+LMMathItalic9-Regular         Type 1C           Custom           yes yes no      12  0
+HTMZVX+LMRoman9-Regular              Type 1C           WinAnsi          yes yes no      14  0
+RKJZTP+LMMathItalic8-Regular         Type 1C           Custom           yes yes no      16  0
+YVQHSM+LMMathItalic7-Regular         Type 1C           Custom           yes yes no      18  0
+XHFRZF+LMRoman8-Regular              Type 1C           WinAnsi          yes yes no      20  0
+TMBZMO+LMMathSymbols8-Regular        Type 1C           Custom           yes yes no      22  0
+VQCGCZ+LMMathSymbols7-Regular        Type 1C           Custom           yes yes no      24  0
+ZQDZJR+LMRoman7-Regular              Type 1C           WinAnsi          yes yes no      26  0
+VQUKIL+LMMathSymbols9-Regular        Type 1C           Custom           yes yes no      32  0
+MXNPNV+LMRoman9-Regular              Type 1C           Custom           yes yes no      34  0
+
+[aniso96] row maxima on the archived 513^2 grid [0.09752319158013922, 0.0922456290488809, 0.15779623912305368] = archived colour ranges [0.09752319158013922, 0.0922456290488809, 0.15779623912305368]
+[aniso96] SH                e_u 4.4954311052e-02 (archived 4.4954311052e-02)  e_p 4.3336878353e-02 (archived 4.3336878353e-02)  e_div 2.279664e-01
+[aniso96] coth              e_u 3.1044356409e-02 (archived 3.1044356409e-02)  e_p 3.0181160952e-02 (archived 3.0181160952e-02)  e_div 2.372168e-01
+[aniso96] metric            e_u 2.5942802436e-02 (archived 2.5942802436e-02)  e_p 2.3488487591e-02 (archived 2.3488487591e-02)  e_div 2.549353e-01
+[aniso96] directional coth  e_u 2.1235240121e-02 (archived 2.1235240121e-02)  e_p 1.9850481841e-02 (archived 1.9850481841e-02)  e_div 2.538722e-01
+[aniso96] ML-S              e_u 9.4625782689e-03 (archived 9.4625782689e-03)  e_p 5.1362572152e-03 (archived 5.1362572152e-03)  e_div 2.489634e-01
+[aniso96] displayed 287^2 pixel-centre raster, row maxima [np.float64(0.09751040972693348), np.float64(0.09223459945058832), np.float64(0.15779623912305368)]
+[aniso96] row 0 ($|u_h-u^\star|$): colour scale 0 .. 9.751041e-02
+[aniso96] row 1 ($|v_h-v^\star|$): colour scale 0 .. 9.223460e-02
+[aniso96] row 2 ($|p_h-p^\star-\bar e_p|$): colour scale 0 .. 1.577962e-01
+[supp_mls_aniso96_fields.pdf] compacted: fonts subset (CFF), 15 field rasters JPEG q90, metadata removed
+[supp_mls_aniso96_fields] file figures/elev_20261213/supp_mls_aniso96_fields.pdf size 179.4 kB sha256 4bbbf00955d191bc193834f2b08554646943926bd31eabf21bfb8b1a8e3e607d
+[supp_mls_aniso96_fields] pdffonts:
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+MLWFWP+LMRoman8-Regular              Type 1C           WinAnsi          yes yes no      10  0
+NWDBUL+LMMathItalic9-Regular         Type 1C           Custom           yes yes no      12  0
+HTMZVX+LMRoman9-Regular              Type 1C           WinAnsi          yes yes no      14  0
+RKJZTP+LMMathItalic8-Regular         Type 1C           Custom           yes yes no      16  0
+YVQHSM+LMMathItalic7-Regular         Type 1C           Custom           yes yes no      18  0
+PNXHTK+LMRoman8-Regular              Type 1C           WinAnsi          yes yes no      20  0
+TMBZMO+LMMathSymbols8-Regular        Type 1C           Custom           yes yes no      22  0
+VQCGCZ+LMMathSymbols7-Regular        Type 1C           Custom           yes yes no      24  0
+SXIQCG+LMRoman7-Regular              Type 1C           WinAnsi          yes yes no      26  0
+VQUKIL+LMMathSymbols9-Regular        Type 1C           Custom           yes yes no      33  0
+MXNPNV+LMRoman9-Regular              Type 1C           Custom           yes yes no      35  0
+

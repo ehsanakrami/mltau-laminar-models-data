@@ -1,0 +1,258 @@
+{
+ "PtCmpTwoFirst": {
+  "value": "150",
+  "definition": "square cells: cases of the superseded first run [x1_compare/2d/agreement.json]"
+ },
+ "PtCmpTwoFinal": {
+  "value": "180",
+  "definition": "square cells: cases of the final-code records [x1_compare/2d/agreement.json]"
+ },
+ "PtCmpTwoCommon": {
+  "value": "150",
+  "definition": "square cells: cases present in both runs [x1_compare/2d/agreement.json]"
+ },
+ "PtCmpTwoUntunedMax": {
+  "value": "0",
+  "definition": "square cells: largest relative difference of an error of SH, ST or metric between the runs [x1_compare/2d/agreement.json]"
+ },
+ "PtCmpTwoCothMax": {
+  "value": "$5.0\\times10^{-12}$",
+  "definition": "square cells: largest relative difference of an error of coth between the runs [x1_compare/2d/agreement.json]"
+ },
+ "PtCmpTwoCalSHMax": {
+  "value": "$2.6\\times10^{-9}$",
+  "definition": "square cells: largest relative difference of an error of the per-case pair on SH [x1_compare/2d/agreement.json]"
+ },
+ "PtCmpTwoCalSHPair": {
+  "value": "$3.5\\times10^{-8}$",
+  "definition": "square cells: largest difference of log c_M of the per-case pair on SH between the runs [x1_compare/2d/agreement.json]"
+ },
+ "PtCmpTwoCalSHN": {
+  "value": "141",
+  "definition": "square cells: cases in which the per-case pair on SH converged in both runs [x1_compare/2d/agreement.json]"
+ },
+ "PtCmpTwoCalCothChanged": {
+  "value": "3",
+  "definition": "square cells: cases in which an error of the per-case pair on coth differs by more than 1e-6 (relative) between the runs [x1_compare/2d/agreement.json]"
+ },
+ "PtCmpTwoCalCothN": {
+  "value": "142",
+  "definition": "square cells: cases in which the per-case pair on coth converged in both runs [x1_compare/2d/agreement.json]"
+ },
+ "PtCmpTwoNewlyConverged": {
+  "value": "63",
+  "definition": "square cells: arm solves that failed in the first run and converged in the final-code records [x1_compare/2d/agreement.json]"
+ },
+ "PtCmpTwoNewlyConvergedCases": {
+  "value": "26",
+  "definition": "square cells: cases with such an arm solve [x1_compare/2d/agreement.json]"
+ },
+ "PtCmpTwoNewlyFailed": {
+  "value": "0",
+  "definition": "square cells: arm solves that converged in the first run and failed in the final-code records [x1_compare/2d/agreement.json]"
+ },
+ "PtCmpTwoNewlyConvergedSH": {
+  "value": "12",
+  "definition": "square cells: of these, solves of SH [x1_compare/2d/agreement.json]"
+ },
+ "PtCmpStrCommon": {
+  "value": "36",
+  "definition": "stretched: cases present in both runs [x1_compare/stretched/agreement.json]"
+ },
+ "PtCmpStrMax": {
+  "value": "$3.2\\times10^{-13}$",
+  "definition": "stretched: largest relative difference of an error of any arm between the runs [x1_compare/stretched/agreement.json]"
+ },
+ "PtCmpStrIdentical": {
+  "value": "4",
+  "definition": "stretched: arms whose errors are identical in both runs (SH, ST, cal_SH, metric) [x1_compare/stretched/agreement.json]"
+ },
+ "PtCmpStrArms": {
+  "value": "6",
+  "definition": "stretched: arms compared [x1_compare/stretched/agreement.json]"
+ },
+ "PtCmpStrStatusChanges": {
+  "value": "0",
+  "definition": "stretched: arm solves that converged in one run only [x1_compare/stretched/agreement.json]"
+ },
+ "PtCmpThreeCommon": {
+  "value": "80",
+  "definition": "3d: cases present in both runs [x1_compare/3d/agreement.json]"
+ },
+ "PtCmpThreeMax": {
+  "value": "$1.0\\times10^{-14}$",
+  "definition": "3d: largest relative difference of an error of any arm between the runs [x1_compare/3d/agreement.json]"
+ },
+ "PtCmpThreeIdentical": {
+  "value": "6",
+  "definition": "3d: arms whose errors are identical in both runs (SH, ST, cal_SH, metric, pair_S53, ridge_S53) [x1_compare/3d/agreement.json]"
+ },
+ "PtCmpThreeArms": {
+  "value": "7",
+  "definition": "3d: arms compared [x1_compare/3d/agreement.json]"
+ },
+ "PtCmpThreeStatusChanges": {
+  "value": "0",
+  "definition": "3d: arm solves that converged in one run only [x1_compare/3d/agreement.json]"
+ },
+ "PtLoadFirstRange": {
+  "value": "17--48",
+  "definition": "one-minute load average during the first timing attempt, which was set aside: smallest and largest reading [x5/first_attempt_load.log]"
+ },
+ "PtLoadFirstN": {
+  "value": "41",
+  "definition": "readings of that log [x5/first_attempt_load.log]"
+ },
+ "PtLoadFirstAboveForty": {
+  "value": "5",
+  "definition": "readings above 40 in that log [x5/first_attempt_load.log]"
+ },
+ "PtLoadKeptRange": {
+  "value": "32--52",
+  "definition": "one-minute load average during the reported timing runs: smallest and largest reading [x5/load.log]"
+ },
+ "PtLoadKeptN": {
+  "value": "112",
+  "definition": "readings of that log [x5/load.log]"
+ },
+ "PtBigDefaultFirstMin": {
+  "value": "14--19",
+  "definition": "minutes per case, level n = 128, default factorisation, first run (6 cases at viscosity 0.2) [x1_first_run/x1_2d*.jsonl]"
+ },
+ "PtBigDefaultFinalMin": {
+  "value": "21--33",
+  "definition": "minutes per case, level n = 128, default factorisation, final records (12 cases at viscosity 0.2 and 0.1, four at a time on a loaded machine) [x1/x1_2d_n128_a.jsonl]"
+ },
+ "PtBigNestedFinalMin": {
+  "value": "7--41",
+  "definition": "minutes per case, level n = 128, nested-dissection order, final records (24 cases at viscosity 0.05 and below) [x1/x1_2d_n128_b.jsonl, _c.jsonl]"
+ },
+ "PtFacFirstLaunch": {
+  "value": "72",
+  "definition": "cases of the first launch of the two-constant factorial (meshes n = 8 and 16), which was started before its design was entered in the checksum log [factorial/run_2d.log, first line]"
+ },
+ "PtNdThree": {
+  "value": "$3.9\\times10^{-16}$",
+  "definition": "three dimensions, n = 8, one flow: largest relative difference of the errors of the six arms between the default and the nested-dissection factorisation [x1/nd_check_3d_n8.log]"
+ },
+ "PtNdTwoUntuned": {
+  "value": "$6.1\\times10^{-14}$",
+  "definition": "two dimensions, n = 32, one flow: the same for the untuned arms [x1/nd_check_2d_n32.log]"
+ },
+ "PtNdTwoCal": {
+  "value": "$5.2\\times10^{-14}$",
+  "definition": "two dimensions, n = 32: the same for the two calibrated arms [x1/nd_check_2d_n32.log]"
+ },
+ "PtNdTwoPair": {
+  "value": "$4.3\\times10^{-14}$",
+  "definition": "two dimensions, n = 32: largest relative difference of a multiplier of the two calibrated pairs between the factorisations [x1/nd_check_2d_n32.log]"
+ },
+ "PtFacTimePairs": {
+  "value": "5",
+  "definition": "uniform pairs timed at viscosity 0.2, n = 128 [x1/factorisation_times_2d_n128.log]"
+ },
+ "PtFacTimeSlowPairs": {
+  "value": "4",
+  "definition": "of these, pairs for which the nested-dissection order was slower [x1/factorisation_times_2d_n128.log]"
+ },
+ "PtFacTimeDefault": {
+  "value": "4.9--5.7",
+  "definition": "seconds of one factorisation in the default order, viscosity 0.2, range over the pairs [x1/factorisation_times_2d_n128.log]"
+ },
+ "PtFacFillDefault": {
+  "value": "28--31",
+  "definition": "million entries of the factors in the default order, viscosity 0.2, range over the pairs [x1/factorisation_times_2d_n128.log]"
+ },
+ "PtFacTimeNested": {
+  "value": "26--54",
+  "definition": "seconds in nested-dissection order (pivot threshold 0.1), viscosity 0.2, the pairs for which it was slower [x1/factorisation_times_2d_n128.log]"
+ },
+ "PtFacFillNested": {
+  "value": "71--86",
+  "definition": "million entries of the factors in nested-dissection order for these pairs [x1/factorisation_times_2d_n128.log]"
+ },
+ "PtFacFastPair": {
+  "value": "$(4,4)$",
+  "definition": "pairs at viscosity 0.2 for which the nested-dissection order was faster [x1/factorisation_times_2d_n128.log]"
+ },
+ "PtFacTimeLowDefault": {
+  "value": "7.2",
+  "definition": "seconds in the default order, viscosity 0.05, unit multipliers [x1/factorisation_times_2d_n128.log]"
+ },
+ "PtFacTimeLowNested": {
+  "value": "1.0",
+  "definition": "seconds in nested-dissection order, same case [x1/factorisation_times_2d_n128.log]"
+ },
+ "PtIndRulesTwoMax": {
+  "value": "0.28",
+  "definition": "two-dimensional rule tests: largest velocity error of an arm solve relative to the norm of the exact velocity [x4/2d/test.jsonl]"
+ },
+ "PtIndGradedMax": {
+  "value": "0.19",
+  "definition": "wall-graded test: the same [x8/x8.jsonl]"
+ },
+ "PtIndCavityMax": {
+  "value": "0.25",
+  "definition": "cavity: largest velocity error of an arm solve relative to the norm of the reference velocity (coth reference, exact integrals) [x7/2d/test.jsonl]"
+ },
+ "PtIndRulesThreeAbove": {
+  "value": "17",
+  "definition": "three-dimensional rule tests: arm solves with velocity error above half the norm of the exact velocity [x4/3d/test.jsonl]"
+ },
+ "PtIndRulesThreeSolves": {
+  "value": "696",
+  "definition": "three-dimensional rule tests: converged arm solves [x4/3d/test.jsonl]"
+ },
+ "PtIndRulesThreeMax": {
+  "value": "0.59",
+  "definition": "three-dimensional rule tests: largest such error [x4/3d/test.jsonl]"
+ },
+ "PtIndRulesThreeCases": {
+  "value": "4",
+  "definition": "three-dimensional rule tests: cases with such a solve [x4/3d/test.jsonl]"
+ },
+ "PtIndRulesThreeArmRange": {
+  "value": "0.38--0.59",
+  "definition": "in these cases: range of the relative velocity error over all arms [x4/3d/test.jsonl]"
+ },
+ "PtIndRulesThreeFloorRange": {
+  "value": "0.32--0.36",
+  "definition": "in these cases: best-approximation error of the velocity relative to its norm [x4/3d/test.jsonl]"
+ },
+ "PtIndRulesThreeMinCells": {
+  "value": "4",
+  "definition": "in these cases: smallest number of cells in a direction [x4/3d/test.jsonl]"
+ },
+ "PtScoreGiiRthreeFamP": {
+  "value": "0.777",
+  "definition": "scoring program, deployable starts: GM e_p(R3)/e_p(family pair) over the 9 converged wall-layer cases [score_deployable/R3/scorecard.json]"
+ },
+ "PtScoreGiiRthreeFamU": {
+  "value": "1.057",
+  "definition": "scoring program, deployable starts: GM e_u(R3)/e_u(family pair) over the 9 converged wall-layer cases [score_deployable/R3/scorecard.json]"
+ },
+ "PtScoreCases": {
+  "value": "42",
+  "definition": "scoring program, deployable starts: test cases with at most 48 cells per side (groups i, ii and cavity) [score_deployable/R4/scorecard.json]"
+ },
+ "PtScoreFailed": {
+  "value": "4",
+  "definition": "scoring program, deployable starts: cases in which the rule could not be applied because the default solve did not converge without the exact solution [score_deployable/R4/scorecard.json]"
+ },
+ "PtScoreGiiN": {
+  "value": "9",
+  "definition": "scoring program, deployable starts: wall-layer cases (group ii) that converged [score_deployable/R4/scorecard.json]"
+ },
+ "PtScoreGiiOf": {
+  "value": "12",
+  "definition": "scoring program: wall-layer cases with at most 48 cells per side [score_deployable/R4/scorecard.json]"
+ },
+ "PtScoreGiiRfourFamP": {
+  "value": "0.552",
+  "definition": "scoring program, deployable starts: GM e_p(R4)/e_p(family pair) over the 9 converged wall-layer cases [score_deployable/R4/scorecard.json]"
+ },
+ "PtScoreGiiRfourFamU": {
+  "value": "0.974",
+  "definition": "scoring program, deployable starts: GM e_u(R4)/e_u(family pair) over the 9 converged wall-layer cases [score_deployable/R4/scorecard.json]"
+ }
+}

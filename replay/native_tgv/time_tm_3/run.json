@@ -1,0 +1,16 @@
+{
+  "case": "time_tm_3",
+  "model": "tm",
+  "n": 24,
+  "dt": 0.00125,
+  "end": 0.05,
+  "returncode": 0,
+  "expected_steps": 40,
+  "stop_records": 40,
+  "accepted": 40,
+  "terminal": true,
+  "wall_seconds": 4.079431491001742,
+  "core": 3,
+  "config_sha256": "340dd406a4f47a16f7a0a652d35eb2abdadcd2bb998156c20dec9d0c456bcb48",
+  "solution_sha256": "4a575878fad45916483c20f2effe75a48c3d49fb3e07bfaa27eca59e0d11ad92"
+}

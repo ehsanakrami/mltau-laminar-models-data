@@ -1,0 +1,10 @@
+3D n 16 nu 0.16 law SH: ND thresh 0.1: 4.0 s nnz 14.2M
+      default 10.4 s nnz 22.6M
+3D n 16 nu 0.16 law coth: ND thresh 0.1: 3.5 s nnz 14.2M
+      default 14.4 s nnz 29.3M
+3D n 16 nu 0.02 law SH: ND thresh 0.1: 4.5 s nnz 14.2M
+      default 10.9 s nnz 22.6M
+3D n 16 nu 0.02 law coth: ND thresh 0.1: 3.7 s nnz 14.2M
+      default 10.9 s nnz 22.6M
+3D n 24 nu 0.16 law SH: ND thresh 0.1: 44.6 s nnz 83.6M
+3D n 24 nu 0.16 law coth: ND thresh 0.1: 44.8 s nnz 83.6M

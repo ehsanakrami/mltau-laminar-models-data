@@ -1,0 +1,62 @@
+[cavity_Re100_n32] sh             pressure span 1.613131 (archived 1.613131); e_div 0.554374 (archived 0.554374); centreline RMS 0.02423
+[cavity_Re100_n32] physical_mrss  pressure span 9.790654 (archived 9.790654); e_div 0.653852 (archived 0.653852); centreline RMS 0.02177
+[cavity_Re100_n32] tuned_metric   pressure span 5.273337 (archived 5.273337); e_div 0.622432 (archived 0.622432); centreline RMS 0.02217
+[cavity_Re100_n32] rdeploy_0      pressure span 17.395495 (archived 17.395495); e_div 0.813943 (archived 0.813943); centreline RMS 0.02139
+[cavity_Re100_n32] rsecant_0: not accepted (not stationary)
+[bfs_Re100_n8] sh             pressure span 0.316637 (archived 0.316637); e_div 0.126194 (archived 0.126194); centreline RMS nan
+[bfs_Re100_n8] physical_mrss  pressure span 0.330463 (archived 0.330463); e_div 0.111525 (archived 0.111525); centreline RMS nan
+[bfs_Re100_n8] tuned_metric   pressure span 0.328038 (archived 0.328038); e_div 0.124858 (archived 0.124858); centreline RMS nan
+[bfs_Re100_n8] rdeploy_0: not accepted (native failure with insufficient saved tail for the stationary check)
+[bfs_Re100_n8] rsecant_0      pressure span 0.338329 (archived 0.338329); e_div 0.115836 (archived 0.115836); centreline RMS nan
+[cavity] nodal ranges: speed 1.000000, |p - pbar| 15.577382, |u - u_SH| 0.507999
+[cavity] sh: sampled p - pbar in [-0.4184, 1.0848]
+[cavity] physical_mrss: sampled p - pbar in [-2.0797, 6.7103]
+[cavity] tuned_metric: sampled p - pbar in [-1.2195, 3.5557]
+[cavity] rdeploy_0: sampled p - pbar in [-1.6845, 13.6598]
+[cavity] physical_mrss: |u - u_SH| sampled median 3.454e-03, max 0.2726, fraction below 1e-3 0.153
+[cavity] tuned_metric: |u - u_SH| sampled median 2.919e-03, max 0.2095, fraction below 1e-3 0.191
+[cavity] rdeploy_0: |u - u_SH| sampled median 4.086e-03, max 0.4760, fraction below 1e-3 0.139
+[supp_canonical_cavity_fields.pdf] compacted: fonts subset (CFF), 11 field rasters JPEG q90, metadata removed
+[supp_canonical_cavity_fields] file figures/elev_20261213/supp_canonical_cavity_fields.pdf size 109.4 kB sha256 9e993b8f542e7a5a1c5a56c3c4454aae8c4bfc3b60a9e8af9f5f5a4fb87cc821
+[supp_canonical_cavity_fields] pdffonts:
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+HGDVAI+LMRoman8-Regular              Type 1C           WinAnsi          yes yes no      10  0
+XINWXY+LMMathItalic9-Regular         Type 1C           WinAnsi          yes yes no      12  0
+JEDECO+LMRoman9-Regular              Type 1C           WinAnsi          yes yes no      14  0
+HFLYRT+LMMathItalic7-Regular         Type 1C           WinAnsi          yes yes no      19  0
+VQUKIL+LMMathSymbols9-Regular        Type 1C           Custom           yes yes no      22  0
+BHDLCM+LMMathItalic10-Bold           Type 1C           WinAnsi          yes yes no      24  0
+DUMYIS+LMRoman9-Regular              Type 1C           Custom           yes yes no      26  0
+MMCPXL+LMRoman8-Regular              Type 1C           WinAnsi          yes yes no      31  0
+VQCGCZ+LMMathSymbols7-Regular        Type 1C           Custom           yes yes no      33  0
+DQJWIN+LMRoman7-Regular              Type 1C           WinAnsi          yes yes no      35  0
+
+[step] nodal ranges: speed 1.500000, p [-0.004234, 0.334095], |u - u_SH| 0.037663; domain x [-2.0, 30.0], y [0.0, 2.0]
+[step] speed sh: sampled range [0.000035, 1.490666]
+[step] speed physical_mrss: sampled range [0.000028, 1.490597]
+[step] speed tuned_metric: sampled range [0.000029, 1.490064]
+[step] speed rsecant_0: sampled range [0.000025, 1.490922]
+[step] pressure sh: sampled range [0.001108, 0.317609]
+[step] pressure physical_mrss: sampled range [-0.001688, 0.328292]
+[step] pressure tuned_metric: sampled range [-0.001436, 0.325822]
+[step] pressure rsecant_0: sampled range [-0.003711, 0.333079]
+[step] difference physical_mrss: sampled range [0.000004, 0.025132]
+[step] difference tuned_metric: sampled range [0.000003, 0.019224]
+[step] difference rsecant_0: sampled range [0.000003, 0.036023]
+[supp_canonical_step_fields.pdf] compacted: fonts subset (CFF), 11 field rasters JPEG q90, metadata removed
+[supp_canonical_step_fields] file figures/elev_20261213/supp_canonical_step_fields.pdf size 136.4 kB sha256 1389df3e2c02a26dc3b789d2f199cf72f27b3df9f5109126a662998c068347e8
+[supp_canonical_step_fields] pdffonts:
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+RHXTBG+LMRoman8-Regular              Type 1C           WinAnsi          yes yes no      10  0
+MIGSUM+LMRoman9-Regular              Type 1C           WinAnsi          yes yes no      12  0
+SWETZE+LMMathItalic8-Regular         Type 1C           Custom           yes yes no      14  0
+HFLYRT+LMMathItalic7-Regular         Type 1C           WinAnsi          yes yes no      16  0
+VQUKIL+LMMathSymbols9-Regular        Type 1C           Custom           yes yes no      19  0
+BHDLCM+LMMathItalic10-Bold           Type 1C           WinAnsi          yes yes no      21  0
+MMMCNQ+LMMathItalic9-Regular         Type 1C           Custom           yes yes no      28  0
+OHQNJR+LMRoman7-Regular              Type 1C           WinAnsi          yes yes no      33  0
+ESEWTB+LMRoman9-Regular              Type 1C           WinAnsi          yes yes no      35  0
+VQCGCZ+LMMathSymbols7-Regular        Type 1C           Custom           yes yes no      37  0
+

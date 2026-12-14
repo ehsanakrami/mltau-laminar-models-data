@@ -1,0 +1,204 @@
+c88041924fc616bf1de38f9e113c19eb7135dcfee4657cd3ef74bd688a0cb764  PROTOCOL.md
+921517a57efffc11e8e69c6b0356d91d7312ac9fd4e9466f6972f0272da41d00  fem.py
+13c9c014f536e4b93a3f8fea0675d5064b8a33081bbc9fdd84521b26c84709c2  flows.py
+6d905e9f7ccedb8ecfe4d6375186520f80939f544a641822afb85fd8fb1dddec  study.py
+d9e8900d2855441f650e149e92be665a3f7e96e2281400627ff2315e843dec92  run_x1.py
+448c9bdb46b925cca018c8bfb5614a389abf46b6a5a2a14151bcfb1b03363d8e  tests.py
+2026-12-13T01:20:28Z
+--- addendum X3/X4/X5 and rule module
+3351726b5f31a9cebf24a615e2c00a0ee31433876e3e4e5ac9fb12a5f04967e4  PROTOCOL.md
+1288d6e71341c879e79b476da5fcf61e4a5ac7e44f288b1c34fe9c994a3f2097  rules.py
+2026-12-13T01:25:17Z
+--- deviation D1 (robust_solve: interpolant start before continuation); run_x1_retry.py added
+ff0246782d292e277261888a106639f5911636830aee77d0addbb5456bd23df4  PROTOCOL.md
+8643f7c224b462629fcec5c8082c55a42017fab27d6dfd971d098a1488916076  fem.py
+389697807ec6faf64917a2b7a72a6d0181478b26ef0cf8a0d3f60f50ab86f217  run_x1_retry.py
+2026-12-13T01:44:26Z
+--- deviation D2 (corrections after independent verification) and runner freeze before the first X3/X4/X5 confirmatory solve
+4eb3a9c4e651049e98fa154928f3ac67017fb42fb55cbc42e180a10ee485580d  PROTOCOL.md
+e676a3ae67ed64e813373462a21c6826d4c0f0de3f9553309e94f4e326cde426  fem.py
+13c9c014f536e4b93a3f8fea0675d5064b8a33081bbc9fdd84521b26c84709c2  flows.py
+36c499c57ee860630c9fda519cdb897599ad65e7040a43482e6232d80013a6ab  study.py
+40e781d3f0e4e2118709801a91de241dd4365811952e66947c3be9108951aca6  rules.py
+1937f6de692744939b48ba59ccf5ab535c6465596339a96de1781355550cd382  fem_split.py
+d9e8900d2855441f650e149e92be665a3f7e96e2281400627ff2315e843dec92  run_x1.py
+389697807ec6faf64917a2b7a72a6d0181478b26ef0cf8a0d3f60f50ab86f217  run_x1_retry.py
+21561f210cfc7d070b3689cf19ce8bad6163fe7d2e980ef577bd30b8fcd1560b  run_x3.py
+baf7c0fe1f918f4b6a7784143525f412e561222f02a08a27b0f82f42f5391f7b  run_x4.py
+f1c439bd6faee4b8a8e1361a6206df892fd6dd380060c4077d78c742fe86656f  run_x5.py
+521451ab1603403a6974d685406927273269f297f4d79d707ea7d2dcbb441e81  analyze_x1.py
+8a59119de15feecabe92a4c34f0f311f9c1dd9db45731bb9a5548117a2e86f21  analyze_x3.py
+0cde42637259442bac049f7b3ae28182eb5c6c8fce9dd643842197bb9d790e19  analyze_x4.py
+a6d1f26f9b38b761f6f502e1bd49010e27f19453679b882485c33f6a3ee4edc2  analyze_x5.py
+448c9bdb46b925cca018c8bfb5614a389abf46b6a5a2a14151bcfb1b03363d8e  tests.py
+6662e9bd620092ca2b60472a808e1f74031fa748509669b25ea8e8139b83f328  tests_d2.py
+2026-12-13T02:06:46Z
+--- addendum X7 (cavity) and E1, E2, E7: design text frozen before any of their solves
+25720b778d31fbeae75982a9e0814015204b798cfb1164850b022f182818c7ca  PROTOCOL.md
+2026-12-13T02:13:59Z
+--- addendum X8 (wall-graded meshes, predictions P1-P4): design text frozen before the graded module exists and before any solve on a graded mesh
+68c38204bff7e149805914d6d1db0658e383e9b73bb554ea4c517f5fca53f36f  PROTOCOL.md
+2026-12-13T02:43:17Z
+--- clarifications for X7 and E7 and freeze of their runners before the first confirmatory solve
+a02cbbcace4583cc257fec38a0cdb0b40222c284b794ade740f45324ebacdd60  PROTOCOL.md
+a18fa9276e38647282f0d26b3b7ad7ae4788ff3c6b546a2ee980656239a99ec5  flows_cavity.py
+e7997fbd94806ea3cbfd3803ef8e7fe55271c3f0d111516503ae34591190fe56  run_x7.py
+4a17193828f81256fc653ca40b84edbb4c69b6c5577b61dc93d4399c73dc7d29  analyze_x7.py
+b906588d5276a8c1678b574cf9a08c4431cc12bac7fc8326aeccd4d490e07de9  run_e.py
+586dbe9107a579a6c0797d7fa3aea83d3fd263160042df04472d7e579047a2d5  analyze_e.py
+2026-12-13T02:47:05Z
+--- X8: graded module, tests, runner and analysis frozen after tests_graded.py passed and before the first confirmatory solve on a graded mesh (PROTOCOL.md unchanged since the X7 clarifications; X8 design text unchanged since its freeze)
+a02cbbcace4583cc257fec38a0cdb0b40222c284b794ade740f45324ebacdd60  PROTOCOL.md
+43f73b53c0034beef39f6507148ea842caca55c9b0027b335bbf3b2e6cda109f  fem_graded.py
+83238747372295ffbf776984d75799589fc58333d824e1d45aa2dd330cfb2c78  tests_graded.py
+05c1362120f401a2a7592de2df1dee09a645b4e2a7dff34129af5cfe333c6dae  run_x8.py
+61d049917950bf66a59a7bc13421755e70611891121774bf8373f846b6090406  analyze_x8.py
+2026-12-13T02:55:56Z
+--- note on the X8 smoke run appended to the pilot observations (no design text changed)
+47ee7a766c3c8a01c4a8f6259632a9bbc781ad87109b024f3f4dfd064df1665c  PROTOCOL.md
+2026-12-13T02:56:21Z
+--- X5: analysis restricted to units whose timed solves converged from their stated start (added before the first confirmatory X5 run); wording of D1 made precise
+d23abc637f015dff61775d3d7d80a4b48a9b0908dbfba50546dd8cb52d5616fc  PROTOCOL.md
+e60f511d7e57854171db3a76e254136076e784f317da1ad679453272d59b9f7e  analyze_x5.py
+f1c439bd6faee4b8a8e1361a6206df892fd6dd380060c4077d78c742fe86656f  run_x5.py
+2026-12-13T03:14:10Z
+--- post hoc controls declared (not pre-specified): two-constant factorial and continuity-parameter control on graded meshes
+33219b00dda7c473caa73c901de3f8ce87537feeef1e9e158a6effe59ed021a0  PROTOCOL.md
+0b63dba364254e898e78dd82fafbd2a3752428b1403d062a496170d26f0f9e7e  run_factorial.py
+22bae4dc8c7e992d3f667874645ca39182b06141c11ca01311dd2b6caa770cbf  run_x8_posthoc.py
+f5663acddc4686f547c3d564468b17ed165d79db66ddb334f967342491a21360  compare_runs.py
+2026-12-13T03:25:04Z
+--- deviation D3 (nested-dissection factorisation for the 3D level n = 24) logged before any n = 24 solve; outcome note of X8
+4e5e1cc004df2c9b7861fb8b12643281742783e29adb224ad4aeaaad9dff76ef  PROTOCOL.md
+7744378f65d955d841b78573b336f766ff03e2d31bdcacb5774f8618c1d6d0a6  run_x1_nd.py
+2026-12-13T03:56:50Z
+--- run_x8_posthoc.py and run_x1_nd.py: pool option removed that the interpreter rejects (no solve had been made with either)
+7ea627b34377004397616dfc146b93467364d33205e00b1150cf088cfcd579ea  run_x8_posthoc.py
+42744fdc05496972b7b89fdda94a55f249d41585e6b7279d4a8b7be1e87e432f  run_x1_nd.py
+2026-12-13T03:57:23Z
+--- D3 extended to the two-dimensional level n = 128 (adjoint systems included); logged before any solve of that level with the nested-dissection factorisation
+32874ec43e2390122156f6ee3b96dd648812dd8af4f96f19be92246c77258bfc  PROTOCOL.md
+dc3e392cb1f46a6ccfe678939e6abcce6712d446a54f86552c3c2252fe1b65ac  run_x1_nd.py
+2026-12-13T04:00:10Z
+--- run_x1_nd.py: option to restrict a level to given viscosities (no change to any computation)
+5388cf35da74ac447e9186746490a1005ec0a5e7ce48bb03f8f7266df4ed42f9  run_x1_nd.py
+2026-12-13T04:00:29Z
+--- deviation D4 (3D timing level n = 24 not run; machine load logged) before any confirmatory X5 run
+e6e5b2e8baa6baf81b973ed08a5a72b02cfdce1f80323519b8b96f13b6a82866  PROTOCOL.md
+f1c439bd6faee4b8a8e1361a6206df892fd6dd380060c4077d78c742fe86656f  run_x5.py
+e60f511d7e57854171db3a76e254136076e784f317da1ad679453272d59b9f7e  analyze_x5.py
+2026-12-13T04:13:59Z
+--- D4 amended: first timing attempt set aside unanalysed; confirmatory timing pinned to one fast core
+638e8d58176051d3fe2b00cd9d299de6d0a3cbf2d164eb6ea51c49b9bb9898d6  PROTOCOL.md
+2026-12-13T04:57:02Z
+--- run_x1_nd.py: option --factor default added (runs run_x1.run unchanged on part of a level); no numerical routine changed
+a30a9c8da79564dfe1147d277fcd312b86db110fcdd218c9bd8e5b87e554fff8  run_x1_nd.py
+2026-12-13T05:39:20Z
+--- D3 amended: n = 128 at viscosity 0.2 and 0.1 with the default factorisation (nested dissection slower there)
+fb5d09f6d0bcf1a4421ef35afea957a22213fc152d6c2b34879f696fe1464c2b  PROTOCOL.md
+2026-12-13T05:39:53Z
+--- run_x3.py: option --max-n added (order of computation only: single-mesh units up to that size, joint units and their transfers first; a later call runs the rest). Keys, settings and results of units unchanged.
+d4eefc5e409eb5d681a73d9bf450f627f758a4bb1dad3866ce9b0c423697982f  run_x3.py
+2026-12-13T05:52:21Z
+--- post hoc control added: frozen-input control of the rule tests (run_x4_posthoc.py), fixed before its run
+0544d6e1e90311a6794680e365063f805630184a417d5d2ddab7bc8c37a3f841  PROTOCOL.md
+23ad0c178f0c88b36c649d194986bd8ebba9bd5970f93981e31e26711135d24e  run_x4_posthoc.py
+2026-12-13T06:07:13Z
+--- run_x4_posthoc.py: docstring corrected after its run (the change of square-cell fields is 1.3e-4, not rounding level); no code changed
+6c34e0af7b488a7bb631e8c09ce1d5184805a8ca751dad63558381dfd4ed2e11  run_x4_posthoc.py
+2026-12-13T06:22:41Z
+--- default paths of analyze_x1.py, analyze_x5.py, analyze_e.py and run_x7.py (ROOT) made relative to the package (results/); no numerical routine changed
+42ee7aaf8fb3612e81086a8bf5beab73e5d0500d6bc574108eed0e75194299e8  analyze_x1.py
+9f83cdff44f80e280919c59206827d5789c5b4d5c3d29e0e3de63156500c9142  analyze_x5.py
+a8cd811a7e7641570746fd5bc683eac96519c197bde59782293306466c265456  analyze_e.py
+b2ecd7ead6d48fcb7921429b1421b211ce79c010ee8de0b117c3810c3aed2ca2  run_x7.py
+2026-12-13T06:32:39Z
+--- new programs of the benchmark entry point (no experiment of the study uses them): score_rule.py, tests_score.py, example_rule.py
+890f56ed88df5568243e280d240901ca9a1339aad4d92d1ff63d759a921ba6dc  score_rule.py
+a698b59aefd880c766c93763e86130b610f3586e7f1f65f5b7013de1a1aca4a2  tests_score.py
+6b47a463b8b728bda63a750a6623a2f2d2771c44aeab5cb2c7dee28755657ff1  example_rule.py
+2026-12-13T07:00:54Z
+--- post hoc control added: start control of the regime map and the factorial (run_x1_start.py), fixed before its run
+95e27d9c23822196ade28a1ddde29d6abb526e55bf74f5bfbd991cec6f829b4e  PROTOCOL.md
+55ce5fe1c4eb2513dec9f16c7c137ea47612219d0c6352ce3f2d8651f9fdc2b0  run_x1_start.py
+2026-12-14T01:22:03Z
+--- analyze_x1_start.py (analysis of the start control; reports the registered criterion and, in addition, how many changed solves differ by more than 1e-2)
+5db38dca7d4c979d19a3af235d825215397c45039b3c0a41eb5e376b94028f88  analyze_x1_start.py
+2026-12-14T01:25:19Z
+--- analyze_x1_start.py: control file pattern widened to x1_2d*.jsonl (the two-dimensional control was split over two instance files to run in parallel; no change of method)
+ab2618c3379f4e2c488703a950f3a42d18d4b53c582f8c58f8a1798f53efac51  analyze_x1_start.py
+2026-12-14T01:44:01Z
+--- correction note added to PROTOCOL.md (post hoc controls: the factorial was started before its entry; amendments of D3 and D4 entered seconds after their relaunches)
+1ebd3cc40934c748720723d2264462062a1a2c99be4bcb3dad760a4385c03f49  PROTOCOL.md
+2026-12-14T02:08:16Z
+--- final entry: programs that produce reported numbers and were not in this log before (lemma checks and tables, checks of the table of limits, factorisation timing, analysis and comparison programs as of this entry, modules of the earlier three-dimensional study that the experiments import)
+212f786639348ed00895a6b1830755930e469f79f41ab0540773615a3455459d  lemma/common.py
+7ae3b2d1265df8fdb7121fb6de86da9c181448828707068c3e08d1ba2d44c156  lemma/convergence.py
+ffa3ac883e175465a1afb9cd7317a9d664eedcc92c643a0135540e6fccb754fd  lemma/fields.py
+6bf055ca3ac90b67c9509fd517f5d4c237034e6fc274b7a88d7164ca14985696  lemma/momentum_rows.py
+cf8466df3aae0139ab985fa76239de55230ffc8ccf570a7c08c992a9fbf3889e  lemma/next_term.py
+5376c6d1ec5b6a71bc512de2a1481aac65403905c8473bc313b882b60ab151e6  lemma/rows.py
+4c6ac2d62663131916c0dac12da29bfc2947bac611e7979c736936af49aac469  lemma/scaling.py
+3b2d1e509bbb04ddef3143c2ddf03cc84b60a78640dd7e4533892d87e6fbbfec  lemma/symbolic.py
+78a59a0386b9f7f8c143ecdd693583d0b6f0fa52cd013a9a4eb2ca9b3187202e  lemma/tables.py
+e5559ca8bc2c60ec09c50fc0ad8bef9da98fafb301ee74e280f8980152662400  lemma/tensor.py
+84de55b5626ecd51325f9cb27dd22e194338222a7331929fa0563ae70e1d757a  lemma/through_flux.py
+9578c500add851a651329f96df62695afdf647fa0c62808f4abd00a65082d9c9  verify_limits.py
+0cc1417dd64de365064ba318e0c155ccc0e4ba9b192dfcea28249f092d0d0e5c  tests_limits.py
+29099911dc656b8112b756829bb6f6b952391142347b7f9e3e8fdaa71297809a  time_factorisation_2d.py
+da5cb2e5be4158e85f3f2966fa80a528fe6da462d8ad6e6bf8a8ade3ebbb1b11  time_factorisation_3d.py
+ab2618c3379f4e2c488703a950f3a42d18d4b53c582f8c58f8a1798f53efac51  analyze_x1_start.py
+f5663acddc4686f547c3d564468b17ed165d79db66ddb334f967342491a21360  compare_runs.py
+e85bcb71b2043c7cae604235a155ec85243cc6e9c825817c2bcb5567c5610d48  ../brick3d/analyze.py
+72a68f00d9c2445c6ebe28143018ef4a0890a0de2bf1056ad1563f8d4d2c238e  ../brick3d/centering.py
+0bb76189b856a36dd1fa13b721a3ba0a03f8594072d5b16c2011b5b543a4b0ea  ../brick3d/checks.py
+a471157effb6e58cb389123d1d5ef46d7bbeb079752fc88943e0a50e6201cae9  ../brick3d/experiment.py
+ae29313ce2566f77c25de135a47c23e6a04f533c6cb468b4c033bf45e9306cfb  ../brick3d/fields.py
+ef269e740047d3ed9b83f2fa5e8ad7cf3a2507aa8cd24f55dd957b7f6c13b431  ../brick3d/gpu_pilot.py
+a745b43429b92b941f54b564bd5ad1389947f4932cbd3dfd384881ba6b7d6118  ../brick3d/independent.py
+d3d88c63adc72040844dd1196a309b23cf34cacae2bc50d5192f8fb39421ea2d  ../brick3d/sensitivity.py
+d198d67e546e5fa7eafc7c8318e798265efca1ef44a2ff9dfa5b739619205fed  ../brick3d/solver.py
+2026-12-14T02:08:16Z
+--- post hoc control added: pressure-pair control of the rule tests (run_x4_ponly.py), fixed before its run
+4f9f24dbb1bb0fb710cb183d4fcbfab77b123c05c7fd6e57c922971f64b14cc2  PROTOCOL.md
+2a5e5a22aa80be7068c121294b1a550c6b09cae72011f4189adb62751815736b  run_x4_ponly.py
+2026-12-14T03:00:47Z
+--- analyze_x4_ponly.py (analysis of the pressure-pair control; written while the control ran, before its records were read)
+8ca6b274252ee40d015cc638089dadb1d71266eefb4bf183591f87980aaad49f  analyze_x4_ponly.py
+2026-12-14T03:03:07Z
+--- scoring program revised: a rule receives a read-only view without the exact solution; rule solves start from zero with continuation unless --study-starts is given; options --list-training and --fresh; README contract. Post hoc pressure-pair control listed in README.md and results/README.md
+ee1a9732a7d4ddb258a5c968b1dfa3268f3e10d12ae120082770c64be112c2b0  score_rule.py
+99d25e2a626e69e0560b55d358893d9cb89c19057fb38aa4eaeab586f1e98ca1  tests_score.py
+abf466a78fd1f9378b87c70991d82d8fbbae64f0bb4d8c95496b69201f53e98d  example_rule.py
+467554fae2fb00ef64e69802414528b898a78264a4025743f7043cf938996e42  README.md
+30219a26bb0f48e1bfd4067a0f981cfe0aa0897bbeec90f67a1f1d880854fbe3  results/README.md
+2026-12-14T03:13:43Z
+--- lemma/tables.py: the fixed parameter is read under the name the records use ("frozen"); with the comparison on the printed name the generator relabelled and reordered the rows of the wall-row table, while the table in the manuscript, corrected by hand at the time, was right; ragged-right columns in the long table of orders
+255a4876e82dcb7a92024caeaa92114dd1c40e2793ca9ae25085f3983eeb9c51  lemma/tables.py
+2026-12-14T03:17:57Z
+--- ../brick3d/held_family_ridge.py added (post hoc ridge refit on the held-family folds; reproduces the table of the supplement)
+07bdc1d6b83c0006c43766ec73ac6fcd3bb0e5a01092d501821ff31db896cb00  ../brick3d/held_family_ridge.py
+1c398444211a07d740b641e1169220a71c686802b320fce7be979cec1d7a37b6  ../brick3d/results/held_family_ridge.json
+2026-12-14T03:23:51Z
+--- PROTOCOL.md: wording of the trigger of the pressure-pair control ("in an independent critical reading of the full draft"; no change of design); results/x4/launch.json added (worker processes of the rule study, transcribed from the run ledger); one hand-written line of results/x1_start/x1_3d_n24_early.log reworded
+7b3a83a80633a314f240b2d39f6f7b439a0c213738ed83465514afcc96f9b537  PROTOCOL.md
+8aec9628d003fc7e47a57d83c60686264e0c811d8aa29688e38c2e9f1c511ac6  results/x4/launch.json
+90baeb512f7cd0a61c72691dc842863f0ecec07e100a042f3fa0a43aa79a9c75  results/x1_start/x1_3d_n24_early.log
+17c1bf3917f7d05e63ded915a61e33c1dd049c3e038158f19f87781c357a3622  ../../scripts/make_price_tex.py
+2026-12-14T03:31:12Z
+--- correction: analyze_x4_ponly.py was first run at 03:02:50Z, 17 s before its entry above (03:03:07Z); the reading it applies had been entered with PROTOCOL.md at 03:00:47Z. The design text of that entry is kept as protocol_versions/PROTOCOL_2026-12-14T03-00-47Z.md (same checksum as logged at 03:00:47Z); the later edit of PROTOCOL.md (03:31:12Z) changed only the wording of the trigger sentence
+4f9f24dbb1bb0fb710cb183d4fcbfab77b123c05c7fd6e57c922971f64b14cc2  protocol_versions/PROTOCOL_2026-12-14T03-00-47Z.md
+b2869bd620553f0c399df77c3c1997fea1ae52bb8196d7cbdd810cc3821432d9  protocol_versions/README.md
+31aa666ea4196916d053f5a6fc2f76178eae9922acb54f3bf3b29bc553ec9c1b  README.md
+2026-12-14T03:44:19Z
+--- corrections after the last reading: generators (make_calibration_tex.py, make_e_tex.py, make_placement_tex.py, make_price_tex.py, make_protocol_tex.py: typeset notation, zero counts, the stretched group in the table of the pressure-pair control, core-time bound rounded up), lemma/tables.py, cost table program
+c1c0be6346a08cd6f4e762c570c3eec390173b0b85d5216530c18d5e22665983  ../../scripts/make_calibration_tex.py
+72b8d384541af7718e7d8168148973dec7447620956e416bc332f0ab09c93314  ../../scripts/make_e_tex.py
+2f3a03427bacb26a4120b9f04364478c457a86ec16d4fd5b2034f9bdd723ddfb  ../../scripts/make_placement_tex.py
+8d9d3f5b6189c3c80fd92d9636604f9f5e4259072a7f43a9b704b712fce82171  ../../scripts/make_price_tex.py
+83569f9f7c26e5fe9be830d1894fd2d5c201e25c3b29088bd434f184a76c54b8  ../../scripts/make_protocol_tex.py
+255a4876e82dcb7a92024caeaa92114dd1c40e2793ca9ae25085f3983eeb9c51  lemma/tables.py
+b78659e582546aa9f1d286084f1e223e471469e25978da8a2e0e4e67655881e5  ../cost_study/programs/deployment_costs_table.py
+31aa666ea4196916d053f5a6fc2f76178eae9922acb54f3bf3b29bc553ec9c1b  README.md
+3b8cd949933cf6ec9951a3d106bd7483cb60504197c0451c5698b8b872f5b773  results/README.md
+2026-12-14T03:50:35Z

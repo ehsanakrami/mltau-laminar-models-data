@@ -1,0 +1,27 @@
+% Case set of ML-S (74 cases grouped by split, family and viscosity).
+{\footnotesize\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{0.95}
+\begin{tabular}{@{}lllr@{\hspace{18pt}}lllr@{}}
+\toprule
+Split & Family & $\nu$ & Meshes $n_x\times n_y$ & Split & Family & $\nu$ & Meshes $n_x\times n_y$\\
+\midrule
+train & MMS & 0.001 & $32\times4$, $48\times6$, $64\times8$ & train & Kov. & 0.015 & $24^2$, $40^2$, $64^2$\\
+train & MMS & 0.0015 & $16\times8$, $32\times8$ & train & Kov. & 0.025 & $16^2$, $24^2$, $32^2$\\
+ & & & $96\times8$, $128\times8$ & train & Kov. & 0.05 & $16^2$, $24^2$, $32^2$\\
+train & MMS & 0.002 & $64\times16$, $96\times24$ & train & Kov. & 0.07 & $24^2$, $40^2$, $64^2$\\
+train & MMS & 0.003 & $16^2$, $24^2$, $32^2$ & valid. & MMS & 0.0025 & $72\times18$, $120\times10$\\
+ & & & $32\times4$, $48\times6$, $64\times8$ & valid. & MMS & 0.012 & $28^2$, $52^2$\\
+train & MMS & 0.004 & $24\times12$, $48\times12$ & valid. & MMS & 0.03 & $28^2$, $52^2$\\
+ & & & $144\times12$, $192\times12$ & valid. & Kov. & 0.018 & $28^2$\\
+train & MMS & 0.01 & $16^2$, $24^2$, $32^2$ & valid. & Kov. & 0.06 & $28^2$\\
+train & MMS & 0.015 & $48^2$ & conf. & MMS & 0.008 & $36^2$, $56^2$\\
+train & MMS & 0.02 & $24^2$, $40^2$, $64^2$ & conf. & MMS & 0.016 & $36^2$, $56^2$\\
+train & MMS & 0.025 & $48^2$ & conf. & MMS & 0.032 & $36^2$, $56^2$\\
+train & MMS & 0.04 & $24^2$, $40^2$, $64^2$ & conf. & Kov. & 0.0175 & $36^2$, $56^2$\\
+ & & & & conf. & Kov. & 0.045 & $36^2$, $56^2$\\
+ & & & & conf. & Kov. & 0.065 & $36^2$, $56^2$\\
+ & & & & conf. & MMS & 0.0018 & $n_x\times10$\\
+ & & & & conf. & MMS & 0.0035 & $n_x\times10$\\
+\bottomrule
+\end{tabular}}
+
+\smallskip{\footnotesize Stretched confirmation meshes: $n_x\in\{20,40,60,80,120,160\}$ at each of the two viscosities. Kov.: Kovasznay flow; valid.: validation; conf.: confirmation.\par}

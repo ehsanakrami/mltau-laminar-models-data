@@ -1,0 +1,1194 @@
+{
+  "accepted_cold_count": 4,
+  "captured_input_pins": {
+    "all_rows.json": "1ce91961502e01789bb1eb1f80454a147b4a674aa53a26cb7692fa3bc942118b",
+    "case_results.json": "c86ebb1717506e5312a31791f987ee32910320100052f4ab4ae5f2bf2d31f67c",
+    "qualification.json": "9b78c2c7ca3b57567daa46a977bdc0b9dd8982cd46e871e3178b5f22a6f9e10b"
+  },
+  "cases": [
+    {
+      "arithmetic": {
+        "V": {
+          "SH_norm_ratios": {
+            "div_L2": 1.0278438339990132,
+            "p_L2": 0.9910166292335775,
+            "velocity_L2": 0.4413666416484784
+          },
+          "objective_fractional_reduction": 0.44443411499657237,
+          "own_scalar_norm_ratios": {
+            "div_L2": 1.0197906872465887,
+            "p_L2": 0.9956173791825709,
+            "velocity_L2": 0.745362921672005
+          }
+        },
+        "VP": {
+          "SH_norm_ratios": {
+            "div_L2": 1.0196605110721406,
+            "p_L2": 0.29782963307508104,
+            "velocity_L2": 0.3747767951749081
+          },
+          "objective_fractional_reduction": 0.8136462001635478,
+          "own_scalar_norm_ratios": {
+            "div_L2": 1.0194948091133726,
+            "p_L2": 0.3359713405407524,
+            "velocity_L2": 0.5625290362474695
+          }
+        }
+      },
+      "case": {
+        "family": "mms",
+        "name": "train2_00_mms",
+        "nu": 0.02,
+        "nx": 24,
+        "ny": 24,
+        "order": 1,
+        "split": "train"
+      },
+      "cold_diagnostics": {
+        "V": {
+          "accepted_norms_computed": true,
+          "arm": "cold_final_spatial_V",
+          "independent_FE": {
+            "analytic_specification_sha256": "48bef4d46574cd1ab1135832b7000a1a0ccd346c78c2f26a825ca7b17af64f0e",
+            "case": "train2_00_mms",
+            "distinct_time_count": 15,
+            "last_original_state_index": 15,
+            "learned_gain_certified": false,
+            "metrics": {
+              "10": {
+                "div_L2": 0.1714531438898209,
+                "p_L2": 0.004151884586774257,
+                "pressure_error_mean": 0.0013121636427643167,
+                "velocity_L2": 0.003801110623827722,
+                "volume": 1.0000000000000127
+              },
+              "20": {
+                "div_L2": 0.17145314388982058,
+                "p_L2": 0.004151884586774252,
+                "pressure_error_mean": 0.001312163642764326,
+                "velocity_L2": 0.003801110623827722,
+                "volume": 1.0000000000000127
+              }
+            },
+            "native_convergence_certified": false,
+            "original_record_count": 16,
+            "quadrature_agreement": {
+              "div_L2": true,
+              "p_L2": true,
+              "velocity_L2": true
+            },
+            "raw_pressure_stationarity_certified": false,
+            "raw_sha256": "461d13942ffc2f6aa5df01711cfaf41b887a041f48dc22432ba57fc0421c4db8",
+            "retained_state_count": 16,
+            "schema": "independent_raw_q1_endpoint_v4",
+            "scientific_admission": false,
+            "selected_state_index": 15,
+            "selected_time": 1500000000,
+            "submission_ready": false,
+            "terminal_duplicate_present": true
+          },
+          "original_norm_absolute_differences": {
+            "div_L2": 4.440892098500626e-16,
+            "p_L2": 4.336808689942018e-18,
+            "velocity_L2": 7.37257477290143e-18
+          },
+          "original_objective_gate": true,
+          "original_raw_pressure_tail": true,
+          "original_returncode": 0,
+          "raw_relative_path": "cases/headroom/train2_00_mms_cold_final_spatial_V_r0/field.e",
+          "raw_sha256": "461d13942ffc2f6aa5df01711cfaf41b887a041f48dc22432ba57fc0421c4db8"
+        },
+        "VP": {
+          "accepted_norms_computed": true,
+          "arm": "cold_final_spatial_VP",
+          "independent_FE": {
+            "analytic_specification_sha256": "48bef4d46574cd1ab1135832b7000a1a0ccd346c78c2f26a825ca7b17af64f0e",
+            "case": "train2_00_mms",
+            "distinct_time_count": 15,
+            "last_original_state_index": 15,
+            "learned_gain_certified": false,
+            "metrics": {
+              "10": {
+                "div_L2": 0.17008809562386093,
+                "p_L2": 0.0012477633841577254,
+                "pressure_error_mean": 0.00038676629476562177,
+                "velocity_L2": 0.0032276296468233398,
+                "volume": 1.0000000000000127
+              },
+              "20": {
+                "div_L2": 0.17008809562386065,
+                "p_L2": 0.0012477633841577237,
+                "pressure_error_mean": 0.0003867662947656302,
+                "velocity_L2": 0.0032276296468233376,
+                "volume": 1.0000000000000127
+              }
+            },
+            "native_convergence_certified": false,
+            "original_record_count": 16,
+            "quadrature_agreement": {
+              "div_L2": true,
+              "p_L2": true,
+              "velocity_L2": true
+            },
+            "raw_pressure_stationarity_certified": false,
+            "raw_sha256": "82d58f8aba7bb23d72f7a73b80676ec07fcd9cce276a7097adc54bc958e11623",
+            "retained_state_count": 16,
+            "schema": "independent_raw_q1_endpoint_v4",
+            "scientific_admission": false,
+            "selected_state_index": 15,
+            "selected_time": 1500000000,
+            "submission_ready": false,
+            "terminal_duplicate_present": true
+          },
+          "original_norm_absolute_differences": {
+            "div_L2": 5.551115123125783e-16,
+            "p_L2": 5.637851296924623e-18,
+            "velocity_L2": 1.474514954580286e-17
+          },
+          "original_objective_gate": true,
+          "original_raw_pressure_tail": true,
+          "original_returncode": 0,
+          "raw_relative_path": "cases/headroom/train2_00_mms_cold_final_spatial_VP_r0/field.e",
+          "raw_sha256": "82d58f8aba7bb23d72f7a73b80676ec07fcd9cce276a7097adc54bc958e11623"
+        }
+      },
+      "original_fixed_scales": {
+        "pressure": 0.004189520603690792,
+        "velocity": 0.008612138447144225
+      },
+      "primary": {
+        "SH": {
+          "accepted_norms_computed": true,
+          "arm": "sh",
+          "independent_FE": {
+            "analytic_specification_sha256": "48bef4d46574cd1ab1135832b7000a1a0ccd346c78c2f26a825ca7b17af64f0e",
+            "case": "train2_00_mms",
+            "distinct_time_count": 15,
+            "last_original_state_index": 15,
+            "learned_gain_certified": false,
+            "metrics": {
+              "10": {
+                "div_L2": 0.1668085541971404,
+                "p_L2": 0.004189520603690789,
+                "pressure_error_mean": 0.0025668104249633914,
+                "velocity_L2": 0.008612138447144198,
+                "volume": 1.0000000000000127
+              },
+              "20": {
+                "div_L2": 0.16680855419714,
+                "p_L2": 0.00418952060369079,
+                "pressure_error_mean": 0.002566810424963397,
+                "velocity_L2": 0.008612138447144204,
+                "volume": 1.0000000000000127
+              }
+            },
+            "native_convergence_certified": false,
+            "original_record_count": 16,
+            "quadrature_agreement": {
+              "div_L2": true,
+              "p_L2": true,
+              "velocity_L2": true
+            },
+            "raw_pressure_stationarity_certified": false,
+            "raw_sha256": "0980bff62ce96f3fb5c05940411c4486616330b2574b01131301e3efd7f63d0b",
+            "retained_state_count": 16,
+            "schema": "independent_raw_q1_endpoint_v4",
+            "scientific_admission": false,
+            "selected_state_index": 15,
+            "selected_time": 1500000000,
+            "submission_ready": false,
+            "terminal_duplicate_present": true
+          },
+          "original_norm_absolute_differences": {
+            "div_L2": 4.440892098500626e-16,
+            "p_L2": 2.6020852139652106e-18,
+            "velocity_L2": 2.0816681711721685e-17
+          },
+          "original_objective_gate": true,
+          "original_raw_pressure_tail": true,
+          "original_returncode": 0,
+          "raw_relative_path": "cases/headroom/train2_00_mms_sh_r0/field.e",
+          "raw_sha256": "0980bff62ce96f3fb5c05940411c4486616330b2574b01131301e3efd7f63d0b"
+        },
+        "scalar_V": {
+          "accepted_norms_computed": true,
+          "arm": "local_scalar_V_i2_b2",
+          "independent_FE": {
+            "analytic_specification_sha256": "48bef4d46574cd1ab1135832b7000a1a0ccd346c78c2f26a825ca7b17af64f0e",
+            "case": "train2_00_mms",
+            "distinct_time_count": 15,
+            "last_original_state_index": 15,
+            "learned_gain_certified": false,
+            "metrics": {
+              "10": {
+                "div_L2": 0.1681258183997938,
+                "p_L2": 0.004170160820397767,
+                "pressure_error_mean": 0.0032012790262484474,
+                "velocity_L2": 0.005099677637976799,
+                "volume": 1.0000000000000127
+              },
+              "20": {
+                "div_L2": 0.16812581839979346,
+                "p_L2": 0.004170160820397771,
+                "pressure_error_mean": 0.003201279026248459,
+                "velocity_L2": 0.005099677637976802,
+                "volume": 1.0000000000000127
+              }
+            },
+            "native_convergence_certified": false,
+            "original_record_count": 16,
+            "quadrature_agreement": {
+              "div_L2": true,
+              "p_L2": true,
+              "velocity_L2": true
+            },
+            "raw_pressure_stationarity_certified": false,
+            "raw_sha256": "b673032c3db6be66c92fee7077836525c069e660b010bd3644880f1e7a313b96",
+            "retained_state_count": 16,
+            "schema": "independent_raw_q1_endpoint_v4",
+            "scientific_admission": false,
+            "selected_state_index": 15,
+            "selected_time": 1500000000,
+            "submission_ready": false,
+            "terminal_duplicate_present": true
+          },
+          "original_norm_absolute_differences": {
+            "div_L2": 4.163336342344337e-16,
+            "p_L2": 2.6020852139652106e-18,
+            "velocity_L2": 2.168404344971009e-17
+          },
+          "original_objective_gate": true,
+          "original_raw_pressure_tail": true,
+          "original_returncode": 0,
+          "raw_relative_path": "cases/headroom/train2_00_mms_local_scalar_V_i2_b2_r0/field.e",
+          "raw_sha256": "b673032c3db6be66c92fee7077836525c069e660b010bd3644880f1e7a313b96"
+        },
+        "scalar_VP": {
+          "accepted_norms_computed": true,
+          "arm": "global_VP_r6",
+          "independent_FE": {
+            "analytic_specification_sha256": "48bef4d46574cd1ab1135832b7000a1a0ccd346c78c2f26a825ca7b17af64f0e",
+            "case": "train2_00_mms",
+            "distinct_time_count": 15,
+            "last_original_state_index": 15,
+            "learned_gain_certified": false,
+            "metrics": {
+              "10": {
+                "div_L2": 0.16683566615879292,
+                "p_L2": 0.003713898281173089,
+                "pressure_error_mean": 0.0031328910213961926,
+                "velocity_L2": 0.005737712080347448,
+                "volume": 1.0000000000000127
+              },
+              "20": {
+                "div_L2": 0.1668356661587926,
+                "p_L2": 0.003713898281173092,
+                "pressure_error_mean": 0.003132891021396206,
+                "velocity_L2": 0.00573771208034745,
+                "volume": 1.0000000000000127
+              }
+            },
+            "native_convergence_certified": false,
+            "original_record_count": 16,
+            "quadrature_agreement": {
+              "div_L2": true,
+              "p_L2": true,
+              "velocity_L2": true
+            },
+            "raw_pressure_stationarity_certified": false,
+            "raw_sha256": "8415160a84c6f5238f0cbb8a41a6e6b950c0724f14b65cd71ffbbddfdf1e8358",
+            "retained_state_count": 16,
+            "schema": "independent_raw_q1_endpoint_v4",
+            "scientific_admission": false,
+            "selected_state_index": 15,
+            "selected_time": 1500000000,
+            "submission_ready": false,
+            "terminal_duplicate_present": true
+          },
+          "original_norm_absolute_differences": {
+            "div_L2": 4.718447854656915e-16,
+            "p_L2": 5.204170427930421e-18,
+            "velocity_L2": 1.9949319973733282e-17
+          },
+          "original_objective_gate": true,
+          "original_raw_pressure_tail": true,
+          "original_returncode": 0,
+          "raw_relative_path": "cases/headroom/train2_00_mms_global_VP_r6_r0/field.e",
+          "raw_sha256": "8415160a84c6f5238f0cbb8a41a6e6b950c0724f14b65cd71ffbbddfdf1e8358"
+        },
+        "spatial_V": {
+          "accepted_norms_computed": true,
+          "arm": "local_spatial_V_i5_b0",
+          "independent_FE": {
+            "analytic_specification_sha256": "48bef4d46574cd1ab1135832b7000a1a0ccd346c78c2f26a825ca7b17af64f0e",
+            "case": "train2_00_mms",
+            "distinct_time_count": 15,
+            "last_original_state_index": 15,
+            "learned_gain_certified": false,
+            "metrics": {
+              "10": {
+                "div_L2": 0.17145314388982097,
+                "p_L2": 0.004151884586774272,
+                "pressure_error_mean": 0.001312163642765125,
+                "velocity_L2": 0.0038011106238277767,
+                "volume": 1.0000000000000127
+              },
+              "20": {
+                "div_L2": 0.17145314388982055,
+                "p_L2": 0.004151884586774269,
+                "pressure_error_mean": 0.0013121636427651342,
+                "velocity_L2": 0.003801110623827779,
+                "volume": 1.0000000000000127
+              }
+            },
+            "native_convergence_certified": false,
+            "original_record_count": 16,
+            "quadrature_agreement": {
+              "div_L2": true,
+              "p_L2": true,
+              "velocity_L2": true
+            },
+            "raw_pressure_stationarity_certified": false,
+            "raw_sha256": "187be33d597a64eedaa043096b76b3b8ccae1b81825f8d03443588f91f9cba68",
+            "retained_state_count": 16,
+            "schema": "independent_raw_q1_endpoint_v4",
+            "scientific_admission": false,
+            "selected_state_index": 15,
+            "selected_time": 1500000000,
+            "submission_ready": false,
+            "terminal_duplicate_present": true
+          },
+          "original_norm_absolute_differences": {
+            "div_L2": 4.440892098500626e-16,
+            "p_L2": 3.469446951953614e-18,
+            "velocity_L2": 6.5052130349130266e-18
+          },
+          "original_objective_gate": true,
+          "original_raw_pressure_tail": true,
+          "original_returncode": 0,
+          "raw_relative_path": "cases/headroom/train2_00_mms_local_spatial_V_i5_b0_r0/field.e",
+          "raw_sha256": "187be33d597a64eedaa043096b76b3b8ccae1b81825f8d03443588f91f9cba68"
+        },
+        "spatial_VP": {
+          "accepted_norms_computed": true,
+          "arm": "local_spatial_VP_i24_b1",
+          "independent_FE": {
+            "analytic_specification_sha256": "48bef4d46574cd1ab1135832b7000a1a0ccd346c78c2f26a825ca7b17af64f0e",
+            "case": "train2_00_mms",
+            "distinct_time_count": 15,
+            "last_original_state_index": 15,
+            "learned_gain_certified": false,
+            "metrics": {
+              "10": {
+                "div_L2": 0.170088095623861,
+                "p_L2": 0.0012477633841577217,
+                "pressure_error_mean": 0.00038676629476783723,
+                "velocity_L2": 0.003227629646823314,
+                "volume": 1.0000000000000127
+              },
+              "20": {
+                "div_L2": 0.17008809562386065,
+                "p_L2": 0.0012477633841577198,
+                "pressure_error_mean": 0.0003867662947678463,
+                "velocity_L2": 0.003227629646823314,
+                "volume": 1.0000000000000127
+              }
+            },
+            "native_convergence_certified": false,
+            "original_record_count": 16,
+            "quadrature_agreement": {
+              "div_L2": true,
+              "p_L2": true,
+              "velocity_L2": true
+            },
+            "raw_pressure_stationarity_certified": false,
+            "raw_sha256": "0fae2e6176944320dc25938c91e26e8d372f12a23e47c3e9aac72bc94149af9e",
+            "retained_state_count": 16,
+            "schema": "independent_raw_q1_endpoint_v4",
+            "scientific_admission": false,
+            "selected_state_index": 15,
+            "selected_time": 1500000000,
+            "submission_ready": false,
+            "terminal_duplicate_present": true
+          },
+          "original_norm_absolute_differences": {
+            "div_L2": 6.106226635438361e-16,
+            "p_L2": 6.288372600415926e-18,
+            "velocity_L2": 1.214306433183765e-17
+          },
+          "original_objective_gate": true,
+          "original_raw_pressure_tail": true,
+          "original_returncode": 0,
+          "raw_relative_path": "cases/headroom/train2_00_mms_local_spatial_VP_i24_b1_r0/field.e",
+          "raw_sha256": "0fae2e6176944320dc25938c91e26e8d372f12a23e47c3e9aac72bc94149af9e"
+        }
+      },
+      "scalar_selection_verified_by_this_script": false
+    },
+    {
+      "arithmetic": {
+        "V": {
+          "SH_norm_ratios": {
+            "div_L2": 0.9720543739230343,
+            "p_L2": 0.882052944046354,
+            "velocity_L2": 0.44039928064902845
+          },
+          "objective_fractional_reduction": 0.5907335359379152,
+          "own_scalar_norm_ratios": {
+            "div_L2": 1.3771209889019702,
+            "p_L2": 1.540030122946812,
+            "velocity_L2": 0.6397393719805626
+          }
+        },
+        "VP": {
+          "SH_norm_ratios": {
+            "div_L2": 0.7339530220666542,
+            "p_L2": 0.5454092204084712,
+            "velocity_L2": 0.5208205874430191
+          },
+          "objective_fractional_reduction": 0.271402058085768,
+          "own_scalar_norm_ratios": {
+            "div_L2": 1.0414125194553885,
+            "p_L2": 0.9901977109693746,
+            "velocity_L2": 0.7539537879075046
+          }
+        }
+      },
+      "case": {
+        "family": "kov",
+        "name": "train2_06_kov",
+        "nu": 0.015,
+        "nx": 24,
+        "ny": 24,
+        "order": 1,
+        "split": "train"
+      },
+      "cold_diagnostics": {
+        "V": {
+          "accepted_norms_computed": true,
+          "arm": "cold_final_spatial_V",
+          "independent_FE": {
+            "analytic_specification_sha256": "48bef4d46574cd1ab1135832b7000a1a0ccd346c78c2f26a825ca7b17af64f0e",
+            "case": "train2_06_kov",
+            "distinct_time_count": 15,
+            "last_original_state_index": 15,
+            "learned_gain_certified": false,
+            "metrics": {
+              "10": {
+                "div_L2": 0.14654311159910874,
+                "p_L2": 0.02984219720735906,
+                "pressure_error_mean": 0.3492553029874375,
+                "velocity_L2": 0.02251290319748876,
+                "volume": 4.0000000000000515
+              },
+              "20": {
+                "div_L2": 0.14654311159910857,
+                "p_L2": 0.029842197207359054,
+                "pressure_error_mean": 0.3492553029874376,
+                "velocity_L2": 0.022512903197488783,
+                "volume": 4.0000000000000515
+              }
+            },
+            "native_convergence_certified": false,
+            "original_record_count": 16,
+            "quadrature_agreement": {
+              "div_L2": true,
+              "p_L2": true,
+              "velocity_L2": true
+            },
+            "raw_pressure_stationarity_certified": false,
+            "raw_sha256": "cdc3935e82e73357274065ee8d34fce6b9ae493ac1f940594571f5147ba4bce1",
+            "retained_state_count": 16,
+            "schema": "independent_raw_q1_endpoint_v4",
+            "scientific_admission": false,
+            "selected_state_index": 15,
+            "selected_time": 1500000000,
+            "submission_ready": false,
+            "terminal_duplicate_present": true
+          },
+          "original_norm_absolute_differences": {
+            "div_L2": 1.942890293094024e-16,
+            "p_L2": 2.42861286636753e-17,
+            "velocity_L2": 3.469446951953614e-18
+          },
+          "original_objective_gate": true,
+          "original_raw_pressure_tail": true,
+          "original_returncode": 0,
+          "raw_relative_path": "cases/headroom/train2_06_kov_cold_final_spatial_V_r0/field.e",
+          "raw_sha256": "cdc3935e82e73357274065ee8d34fce6b9ae493ac1f940594571f5147ba4bce1"
+        },
+        "VP": {
+          "accepted_norms_computed": true,
+          "arm": "cold_final_spatial_VP",
+          "independent_FE": {
+            "analytic_specification_sha256": "48bef4d46574cd1ab1135832b7000a1a0ccd346c78c2f26a825ca7b17af64f0e",
+            "case": "train2_06_kov",
+            "distinct_time_count": 15,
+            "last_original_state_index": 15,
+            "learned_gain_certified": false,
+            "metrics": {
+              "10": {
+                "div_L2": 0.11064788401408249,
+                "p_L2": 0.018452644621847942,
+                "pressure_error_mean": 0.40514065126026955,
+                "velocity_L2": 0.02662398415157313,
+                "volume": 4.0000000000000515
+              },
+              "20": {
+                "div_L2": 0.11064788401408228,
+                "p_L2": 0.018452644621847935,
+                "pressure_error_mean": 0.40514065126026955,
+                "velocity_L2": 0.02662398415157318,
+                "volume": 4.0000000000000515
+              }
+            },
+            "native_convergence_certified": false,
+            "original_record_count": 16,
+            "quadrature_agreement": {
+              "div_L2": true,
+              "p_L2": true,
+              "velocity_L2": true
+            },
+            "raw_pressure_stationarity_certified": false,
+            "raw_sha256": "f33932258ca55391ff0ff29be92dfb1bdc27cfb81ff843d90ca60bc1af681dc3",
+            "retained_state_count": 16,
+            "schema": "independent_raw_q1_endpoint_v4",
+            "scientific_admission": false,
+            "selected_state_index": 15,
+            "selected_time": 1500000000,
+            "submission_ready": false,
+            "terminal_duplicate_present": true
+          },
+          "original_norm_absolute_differences": {
+            "div_L2": 2.7755575615628914e-16,
+            "p_L2": 1.734723475976807e-17,
+            "velocity_L2": 4.85722573273506e-17
+          },
+          "original_objective_gate": true,
+          "original_raw_pressure_tail": true,
+          "original_returncode": 0,
+          "raw_relative_path": "cases/headroom/train2_06_kov_cold_final_spatial_VP_r0/field.e",
+          "raw_sha256": "f33932258ca55391ff0ff29be92dfb1bdc27cfb81ff843d90ca60bc1af681dc3"
+        }
+      },
+      "original_fixed_scales": {
+        "pressure": 0.03383265982930822,
+        "velocity": 0.0511193005681364
+      },
+      "primary": {
+        "SH": {
+          "accepted_norms_computed": true,
+          "arm": "sh",
+          "independent_FE": {
+            "analytic_specification_sha256": "48bef4d46574cd1ab1135832b7000a1a0ccd346c78c2f26a825ca7b17af64f0e",
+            "case": "train2_06_kov",
+            "distinct_time_count": 15,
+            "last_original_state_index": 15,
+            "learned_gain_certified": false,
+            "metrics": {
+              "10": {
+                "div_L2": 0.15075608477300298,
+                "p_L2": 0.03383265982930823,
+                "pressure_error_mean": 0.4331062622141857,
+                "velocity_L2": 0.0511193005681364,
+                "volume": 4.0000000000000515
+              },
+              "20": {
+                "div_L2": 0.1507560847730028,
+                "p_L2": 0.033832659829308234,
+                "pressure_error_mean": 0.4331062622141858,
+                "velocity_L2": 0.05111930056813647,
+                "volume": 4.0000000000000515
+              }
+            },
+            "native_convergence_certified": false,
+            "original_record_count": 16,
+            "quadrature_agreement": {
+              "div_L2": true,
+              "p_L2": true,
+              "velocity_L2": true
+            },
+            "raw_pressure_stationarity_certified": false,
+            "raw_sha256": "54c233a8601982e73daaffb2a908b33ce231c4bce9ae238c87192d3e63a05150",
+            "retained_state_count": 16,
+            "schema": "independent_raw_q1_endpoint_v4",
+            "scientific_admission": false,
+            "selected_state_index": 15,
+            "selected_time": 1500000000,
+            "submission_ready": false,
+            "terminal_duplicate_present": true
+          },
+          "original_norm_absolute_differences": {
+            "div_L2": 2.498001805406602e-16,
+            "p_L2": 1.3877787807814457e-17,
+            "velocity_L2": 6.938893903907228e-17
+          },
+          "original_objective_gate": true,
+          "original_raw_pressure_tail": true,
+          "original_returncode": 0,
+          "raw_relative_path": "cases/headroom/train2_06_kov_sh_r0/field.e",
+          "raw_sha256": "54c233a8601982e73daaffb2a908b33ce231c4bce9ae238c87192d3e63a05150"
+        },
+        "scalar_V": {
+          "accepted_norms_computed": true,
+          "arm": "global_V_g0",
+          "independent_FE": {
+            "analytic_specification_sha256": "48bef4d46574cd1ab1135832b7000a1a0ccd346c78c2f26a825ca7b17af64f0e",
+            "case": "train2_06_kov",
+            "distinct_time_count": 15,
+            "last_original_state_index": 15,
+            "learned_gain_certified": false,
+            "metrics": {
+              "10": {
+                "div_L2": 0.10641266292510271,
+                "p_L2": 0.019377671100522232,
+                "pressure_error_mean": 0.5640611033983305,
+                "velocity_L2": 0.03519074201700492,
+                "volume": 4.0000000000000515
+              },
+              "20": {
+                "div_L2": 0.10641266292510246,
+                "p_L2": 0.019377671100522235,
+                "pressure_error_mean": 0.5640611033983306,
+                "velocity_L2": 0.03519074201700499,
+                "volume": 4.0000000000000515
+              }
+            },
+            "native_convergence_certified": false,
+            "original_record_count": 16,
+            "quadrature_agreement": {
+              "div_L2": true,
+              "p_L2": true,
+              "velocity_L2": true
+            },
+            "raw_pressure_stationarity_certified": false,
+            "raw_sha256": "012c66c809fffd46f092bf79d94b8997cbbce6385449f581262cd63015ef8393",
+            "retained_state_count": 16,
+            "schema": "independent_raw_q1_endpoint_v4",
+            "scientific_admission": false,
+            "selected_state_index": 15,
+            "selected_time": 1500000000,
+            "submission_ready": false,
+            "terminal_duplicate_present": true
+          },
+          "original_norm_absolute_differences": {
+            "div_L2": 3.7470027081099033e-16,
+            "p_L2": 3.469446951953614e-18,
+            "velocity_L2": 6.245004513516506e-17
+          },
+          "original_objective_gate": true,
+          "original_raw_pressure_tail": true,
+          "original_returncode": 0,
+          "raw_relative_path": "cases/headroom/train2_06_kov_global_V_g0_r0/field.e",
+          "raw_sha256": "012c66c809fffd46f092bf79d94b8997cbbce6385449f581262cd63015ef8393"
+        },
+        "scalar_VP": {
+          "accepted_norms_computed": true,
+          "arm": "global_VP_r7",
+          "independent_FE": {
+            "analytic_specification_sha256": "48bef4d46574cd1ab1135832b7000a1a0ccd346c78c2f26a825ca7b17af64f0e",
+            "case": "train2_06_kov",
+            "distinct_time_count": 15,
+            "last_original_state_index": 15,
+            "learned_gain_certified": false,
+            "metrics": {
+              "10": {
+                "div_L2": 0.10624789115455059,
+                "p_L2": 0.018635313349475817,
+                "pressure_error_mean": 0.4539735583825263,
+                "velocity_L2": 0.035312488084268755,
+                "volume": 4.0000000000000515
+              },
+              "20": {
+                "div_L2": 0.10624789115455033,
+                "p_L2": 0.018635313349475838,
+                "pressure_error_mean": 0.45397355838252634,
+                "velocity_L2": 0.03531248808426882,
+                "volume": 4.0000000000000515
+              }
+            },
+            "native_convergence_certified": false,
+            "original_record_count": 16,
+            "quadrature_agreement": {
+              "div_L2": true,
+              "p_L2": true,
+              "velocity_L2": true
+            },
+            "raw_pressure_stationarity_certified": false,
+            "raw_sha256": "cff4b7355253630e338b08817658b078ad7c7b8811bbcec5ae992e572c65db90",
+            "retained_state_count": 16,
+            "schema": "independent_raw_q1_endpoint_v4",
+            "scientific_admission": false,
+            "selected_state_index": 15,
+            "selected_time": 1500000000,
+            "submission_ready": false,
+            "terminal_duplicate_present": true
+          },
+          "original_norm_absolute_differences": {
+            "div_L2": 3.469446951953614e-16,
+            "p_L2": 1.734723475976807e-17,
+            "velocity_L2": 8.326672684688674e-17
+          },
+          "original_objective_gate": true,
+          "original_raw_pressure_tail": true,
+          "original_returncode": 0,
+          "raw_relative_path": "cases/headroom/train2_06_kov_global_VP_r7_r0/field.e",
+          "raw_sha256": "cff4b7355253630e338b08817658b078ad7c7b8811bbcec5ae992e572c65db90"
+        },
+        "spatial_V": {
+          "accepted_norms_computed": true,
+          "arm": "local_spatial_V_i24_b0",
+          "independent_FE": {
+            "analytic_specification_sha256": "48bef4d46574cd1ab1135832b7000a1a0ccd346c78c2f26a825ca7b17af64f0e",
+            "case": "train2_06_kov",
+            "distinct_time_count": 15,
+            "last_original_state_index": 15,
+            "learned_gain_certified": false,
+            "metrics": {
+              "10": {
+                "div_L2": 0.14654311159910935,
+                "p_L2": 0.02984219720736016,
+                "pressure_error_mean": 0.3492553029862595,
+                "velocity_L2": 0.02251290319748875,
+                "volume": 4.0000000000000515
+              },
+              "20": {
+                "div_L2": 0.14654311159910913,
+                "p_L2": 0.029842197207360147,
+                "pressure_error_mean": 0.3492553029862596,
+                "velocity_L2": 0.022512903197488773,
+                "volume": 4.0000000000000515
+              }
+            },
+            "native_convergence_certified": false,
+            "original_record_count": 16,
+            "quadrature_agreement": {
+              "div_L2": true,
+              "p_L2": true,
+              "velocity_L2": true
+            },
+            "raw_pressure_stationarity_certified": false,
+            "raw_sha256": "5d4542132dbb4e3e0242116dd701fc203d1ba54a6424a2f1f1ee2603cc7251c0",
+            "retained_state_count": 16,
+            "schema": "independent_raw_q1_endpoint_v4",
+            "scientific_admission": false,
+            "selected_state_index": 15,
+            "selected_time": 1500000000,
+            "submission_ready": false,
+            "terminal_duplicate_present": true
+          },
+          "original_norm_absolute_differences": {
+            "div_L2": 1.6653345369377348e-16,
+            "p_L2": 2.0816681711721685e-17,
+            "velocity_L2": 6.938893903907228e-18
+          },
+          "original_objective_gate": true,
+          "original_raw_pressure_tail": true,
+          "original_returncode": 0,
+          "raw_relative_path": "cases/headroom/train2_06_kov_local_spatial_V_i24_b0_r0/field.e",
+          "raw_sha256": "5d4542132dbb4e3e0242116dd701fc203d1ba54a6424a2f1f1ee2603cc7251c0"
+        },
+        "spatial_VP": {
+          "accepted_norms_computed": true,
+          "arm": "local_spatial_VP_i24_b0",
+          "independent_FE": {
+            "analytic_specification_sha256": "48bef4d46574cd1ab1135832b7000a1a0ccd346c78c2f26a825ca7b17af64f0e",
+            "case": "train2_06_kov",
+            "distinct_time_count": 15,
+            "last_original_state_index": 15,
+            "learned_gain_certified": false,
+            "metrics": {
+              "10": {
+                "div_L2": 0.1106478840140824,
+                "p_L2": 0.018452644621848008,
+                "pressure_error_mean": 0.4051406512605574,
+                "velocity_L2": 0.026623984151573042,
+                "volume": 4.0000000000000515
+              },
+              "20": {
+                "div_L2": 0.11064788401408214,
+                "p_L2": 0.018452644621848004,
+                "pressure_error_mean": 0.4051406512605575,
+                "velocity_L2": 0.026623984151573094,
+                "volume": 4.0000000000000515
+              }
+            },
+            "native_convergence_certified": false,
+            "original_record_count": 16,
+            "quadrature_agreement": {
+              "div_L2": true,
+              "p_L2": true,
+              "velocity_L2": true
+            },
+            "raw_pressure_stationarity_certified": false,
+            "raw_sha256": "69fbb8b4c227bb87625a51634aaff33153318d66db0c095723941ce742f4f208",
+            "retained_state_count": 16,
+            "schema": "independent_raw_q1_endpoint_v4",
+            "scientific_admission": false,
+            "selected_state_index": 15,
+            "selected_time": 1500000000,
+            "submission_ready": false,
+            "terminal_duplicate_present": true
+          },
+          "original_norm_absolute_differences": {
+            "div_L2": 3.885780586188048e-16,
+            "p_L2": 2.42861286636753e-17,
+            "velocity_L2": 4.85722573273506e-17
+          },
+          "original_objective_gate": true,
+          "original_raw_pressure_tail": true,
+          "original_returncode": 0,
+          "raw_relative_path": "cases/headroom/train2_06_kov_local_spatial_VP_i24_b0_r0/field.e",
+          "raw_sha256": "69fbb8b4c227bb87625a51634aaff33153318d66db0c095723941ce742f4f208"
+        }
+      },
+      "scalar_selection_verified_by_this_script": false
+    },
+    {
+      "arithmetic": {
+        "V": {
+          "SH_norm_ratios": {
+            "div_L2": 1.197923092246211,
+            "p_L2": 0.4629915616881547,
+            "velocity_L2": 0.48373339535015236
+          },
+          "objective_fractional_reduction": 0,
+          "own_scalar_norm_ratios": {
+            "div_L2": 1,
+            "p_L2": 1,
+            "velocity_L2": 1
+          }
+        },
+        "VP": {
+          "SH_norm_ratios": {
+            "div_L2": 1.197923092246211,
+            "p_L2": 0.4629915616881547,
+            "velocity_L2": 0.48373339535015236
+          },
+          "objective_fractional_reduction": 0,
+          "own_scalar_norm_ratios": {
+            "div_L2": 1,
+            "p_L2": 1,
+            "velocity_L2": 1
+          }
+        }
+      },
+      "case": {
+        "family": "mms",
+        "name": "train2_12_mms",
+        "nu": 0.0015,
+        "nx": 16,
+        "ny": 8,
+        "order": 1,
+        "split": "train"
+      },
+      "cold_diagnostics": {
+        "V": {
+          "accepted_norms_computed": false,
+          "arm": "cold_final_spatial_V",
+          "original_objective_gate": false,
+          "original_raw_pressure_tail": false,
+          "original_returncode": 1,
+          "raw_relative_path": "cases/headroom/train2_12_mms_cold_final_spatial_V_r0/field.e",
+          "raw_sha256": "3064ecd74f99e3474d932d8cbc7ad9f3fc3540154326adca348a691f4daaca65"
+        },
+        "VP": {
+          "accepted_norms_computed": false,
+          "arm": "cold_final_spatial_VP",
+          "original_objective_gate": false,
+          "original_raw_pressure_tail": false,
+          "original_returncode": 1,
+          "raw_relative_path": "cases/headroom/train2_12_mms_cold_final_spatial_VP_r0/field.e",
+          "raw_sha256": "3064ecd74f99e3474d932d8cbc7ad9f3fc3540154326adca348a691f4daaca65"
+        }
+      },
+      "original_fixed_scales": {
+        "pressure": 0.08619287422057288,
+        "velocity": 0.09783915673666607
+      },
+      "primary": {
+        "SH": {
+          "accepted_norms_computed": true,
+          "arm": "sh",
+          "independent_FE": {
+            "analytic_specification_sha256": "48bef4d46574cd1ab1135832b7000a1a0ccd346c78c2f26a825ca7b17af64f0e",
+            "case": "train2_12_mms",
+            "distinct_time_count": 15,
+            "last_original_state_index": 15,
+            "learned_gain_certified": false,
+            "metrics": {
+              "10": {
+                "div_L2": 0.35239215624293263,
+                "p_L2": 0.08619287422057285,
+                "pressure_error_mean": 0.050627145223411114,
+                "velocity_L2": 0.09783915673666611,
+                "volume": 0.9999999999999999
+              },
+              "20": {
+                "div_L2": 0.35239215624293185,
+                "p_L2": 0.08619287422057284,
+                "pressure_error_mean": 0.05062714522341114,
+                "velocity_L2": 0.09783915673666614,
+                "volume": 0.9999999999999999
+              }
+            },
+            "native_convergence_certified": false,
+            "original_record_count": 16,
+            "quadrature_agreement": {
+              "div_L2": true,
+              "p_L2": true,
+              "velocity_L2": true
+            },
+            "raw_pressure_stationarity_certified": false,
+            "raw_sha256": "81d60e3c20c2888e5968ae4c1927b6ca4e6eeaf08f0ad4473dd629ee1864c241",
+            "retained_state_count": 16,
+            "schema": "independent_raw_q1_endpoint_v4",
+            "scientific_admission": false,
+            "selected_state_index": 15,
+            "selected_time": 1500000000,
+            "submission_ready": false,
+            "terminal_duplicate_present": true
+          },
+          "original_norm_absolute_differences": {
+            "div_L2": 1.1102230246251565e-15,
+            "p_L2": 4.163336342344337e-17,
+            "velocity_L2": 6.938893903907228e-17
+          },
+          "original_objective_gate": true,
+          "original_raw_pressure_tail": true,
+          "original_returncode": 0,
+          "raw_relative_path": "cases/headroom/train2_12_mms_sh_r0/field.e",
+          "raw_sha256": "81d60e3c20c2888e5968ae4c1927b6ca4e6eeaf08f0ad4473dd629ee1864c241"
+        },
+        "scalar_V": {
+          "accepted_norms_computed": true,
+          "arm": "global_V_r5",
+          "independent_FE": {
+            "analytic_specification_sha256": "48bef4d46574cd1ab1135832b7000a1a0ccd346c78c2f26a825ca7b17af64f0e",
+            "case": "train2_12_mms",
+            "distinct_time_count": 15,
+            "last_original_state_index": 15,
+            "learned_gain_certified": false,
+            "metrics": {
+              "10": {
+                "div_L2": 0.4221387014898436,
+                "p_L2": 0.03990657344177371,
+                "pressure_error_mean": 0.023046091788911753,
+                "velocity_L2": 0.04732806748642322,
+                "volume": 0.9999999999999999
+              },
+              "20": {
+                "div_L2": 0.42213870148984284,
+                "p_L2": 0.03990657344177371,
+                "pressure_error_mean": 0.023046091788911763,
+                "velocity_L2": 0.04732806748642324,
+                "volume": 0.9999999999999999
+              }
+            },
+            "native_convergence_certified": false,
+            "original_record_count": 16,
+            "quadrature_agreement": {
+              "div_L2": true,
+              "p_L2": true,
+              "velocity_L2": true
+            },
+            "raw_pressure_stationarity_certified": false,
+            "raw_sha256": "ea0bdd452d70212ef0d0564284b384d67bf38f6e2bda4515b8ca35a0572315ed",
+            "retained_state_count": 16,
+            "schema": "independent_raw_q1_endpoint_v4",
+            "scientific_admission": false,
+            "selected_state_index": 15,
+            "selected_time": 1500000000,
+            "submission_ready": false,
+            "terminal_duplicate_present": true
+          },
+          "original_norm_absolute_differences": {
+            "div_L2": 1.1102230246251565e-15,
+            "p_L2": 4.163336342344337e-17,
+            "velocity_L2": 3.469446951953614e-17
+          },
+          "original_objective_gate": true,
+          "original_raw_pressure_tail": true,
+          "original_returncode": 0,
+          "raw_relative_path": "cases/headroom/train2_12_mms_global_V_r5_r0/field.e",
+          "raw_sha256": "ea0bdd452d70212ef0d0564284b384d67bf38f6e2bda4515b8ca35a0572315ed"
+        },
+        "scalar_VP": {
+          "accepted_norms_computed": true,
+          "arm": "global_VP_r5",
+          "independent_FE": {
+            "analytic_specification_sha256": "48bef4d46574cd1ab1135832b7000a1a0ccd346c78c2f26a825ca7b17af64f0e",
+            "case": "train2_12_mms",
+            "distinct_time_count": 15,
+            "last_original_state_index": 15,
+            "learned_gain_certified": false,
+            "metrics": {
+              "10": {
+                "div_L2": 0.4221387014898436,
+                "p_L2": 0.03990657344177371,
+                "pressure_error_mean": 0.023046091788911753,
+                "velocity_L2": 0.04732806748642322,
+                "volume": 0.9999999999999999
+              },
+              "20": {
+                "div_L2": 0.42213870148984284,
+                "p_L2": 0.03990657344177371,
+                "pressure_error_mean": 0.023046091788911763,
+                "velocity_L2": 0.04732806748642324,
+                "volume": 0.9999999999999999
+              }
+            },
+            "native_convergence_certified": false,
+            "original_record_count": 16,
+            "quadrature_agreement": {
+              "div_L2": true,
+              "p_L2": true,
+              "velocity_L2": true
+            },
+            "raw_pressure_stationarity_certified": false,
+            "raw_sha256": "ea0bdd452d70212ef0d0564284b384d67bf38f6e2bda4515b8ca35a0572315ed",
+            "retained_state_count": 16,
+            "schema": "independent_raw_q1_endpoint_v4",
+            "scientific_admission": false,
+            "selected_state_index": 15,
+            "selected_time": 1500000000,
+            "submission_ready": false,
+            "terminal_duplicate_present": true
+          },
+          "original_norm_absolute_differences": {
+            "div_L2": 1.1102230246251565e-15,
+            "p_L2": 4.163336342344337e-17,
+            "velocity_L2": 3.469446951953614e-17
+          },
+          "original_objective_gate": true,
+          "original_raw_pressure_tail": true,
+          "original_returncode": 0,
+          "raw_relative_path": "cases/headroom/train2_12_mms_global_VP_r5_r0/field.e",
+          "raw_sha256": "ea0bdd452d70212ef0d0564284b384d67bf38f6e2bda4515b8ca35a0572315ed"
+        },
+        "spatial_V": {
+          "accepted_norms_computed": true,
+          "arm": "teacher_V_initial",
+          "independent_FE": {
+            "analytic_specification_sha256": "48bef4d46574cd1ab1135832b7000a1a0ccd346c78c2f26a825ca7b17af64f0e",
+            "case": "train2_12_mms",
+            "distinct_time_count": 15,
+            "last_original_state_index": 15,
+            "learned_gain_certified": false,
+            "metrics": {
+              "10": {
+                "div_L2": 0.4221387014898436,
+                "p_L2": 0.03990657344177371,
+                "pressure_error_mean": 0.023046091788911753,
+                "velocity_L2": 0.04732806748642322,
+                "volume": 0.9999999999999999
+              },
+              "20": {
+                "div_L2": 0.42213870148984284,
+                "p_L2": 0.03990657344177371,
+                "pressure_error_mean": 0.023046091788911763,
+                "velocity_L2": 0.04732806748642324,
+                "volume": 0.9999999999999999
+              }
+            },
+            "native_convergence_certified": false,
+            "original_record_count": 16,
+            "quadrature_agreement": {
+              "div_L2": true,
+              "p_L2": true,
+              "velocity_L2": true
+            },
+            "raw_pressure_stationarity_certified": false,
+            "raw_sha256": "ea0bdd452d70212ef0d0564284b384d67bf38f6e2bda4515b8ca35a0572315ed",
+            "retained_state_count": 16,
+            "schema": "independent_raw_q1_endpoint_v4",
+            "scientific_admission": false,
+            "selected_state_index": 15,
+            "selected_time": 1500000000,
+            "submission_ready": false,
+            "terminal_duplicate_present": true
+          },
+          "original_norm_absolute_differences": {
+            "div_L2": 1.1102230246251565e-15,
+            "p_L2": 4.163336342344337e-17,
+            "velocity_L2": 3.469446951953614e-17
+          },
+          "original_objective_gate": true,
+          "original_raw_pressure_tail": true,
+          "original_returncode": 0,
+          "raw_relative_path": "cases/headroom/train2_12_mms_teacher_V_initial_r0/field.e",
+          "raw_sha256": "ea0bdd452d70212ef0d0564284b384d67bf38f6e2bda4515b8ca35a0572315ed"
+        },
+        "spatial_VP": {
+          "accepted_norms_computed": true,
+          "arm": "global_VP_r5",
+          "independent_FE": {
+            "analytic_specification_sha256": "48bef4d46574cd1ab1135832b7000a1a0ccd346c78c2f26a825ca7b17af64f0e",
+            "case": "train2_12_mms",
+            "distinct_time_count": 15,
+            "last_original_state_index": 15,
+            "learned_gain_certified": false,
+            "metrics": {
+              "10": {
+                "div_L2": 0.4221387014898436,
+                "p_L2": 0.03990657344177371,
+                "pressure_error_mean": 0.023046091788911753,
+                "velocity_L2": 0.04732806748642322,
+                "volume": 0.9999999999999999
+              },
+              "20": {
+                "div_L2": 0.42213870148984284,
+                "p_L2": 0.03990657344177371,
+                "pressure_error_mean": 0.023046091788911763,
+                "velocity_L2": 0.04732806748642324,
+                "volume": 0.9999999999999999
+              }
+            },
+            "native_convergence_certified": false,
+            "original_record_count": 16,
+            "quadrature_agreement": {
+              "div_L2": true,
+              "p_L2": true,
+              "velocity_L2": true
+            },
+            "raw_pressure_stationarity_certified": false,
+            "raw_sha256": "ea0bdd452d70212ef0d0564284b384d67bf38f6e2bda4515b8ca35a0572315ed",
+            "retained_state_count": 16,
+            "schema": "independent_raw_q1_endpoint_v4",
+            "scientific_admission": false,
+            "selected_state_index": 15,
+            "selected_time": 1500000000,
+            "submission_ready": false,
+            "terminal_duplicate_present": true
+          },
+          "original_norm_absolute_differences": {
+            "div_L2": 1.1102230246251565e-15,
+            "p_L2": 4.163336342344337e-17,
+            "velocity_L2": 3.469446951953614e-17
+          },
+          "original_objective_gate": true,
+          "original_raw_pressure_tail": true,
+          "original_returncode": 0,
+          "raw_relative_path": "cases/headroom/train2_12_mms_global_VP_r5_r0/field.e",
+          "raw_sha256": "ea0bdd452d70212ef0d0564284b384d67bf38f6e2bda4515b8ca35a0572315ed"
+        }
+      },
+      "scalar_selection_verified_by_this_script": false
+    }
+  ],
+  "cold_diagnostic_count": 6,
+  "distinct_accepted_field_checks": 16,
+  "every_input_late_rechecked": true,
+  "failed_cold_count": 2,
+  "independent_reader_sha256": "235d3d6e736e88a08ac1f6a74aca6a5f6b8d1f07d90b41966ad744c730c5d871",
+  "native_executions": 0,
+  "original_witness_count": 15,
+  "physical_transfer": false,
+  "schema": "runtime_v4_original_endpoint_independent_norm_diagnostic_v1",
+  "scientific_admission": false,
+  "source_sha256": "c94cee68a7367d8dc53a75d1a706b34f9b228e89952a9b37cfa28dd4dea8fd04",
+  "strict_full_foreign_algorithm_replay_passed": false,
+  "submission_ready": false,
+  "trained_model_gain": false,
+  "witness_scope": "Named original endpoints; fresh raw-Q1 mathematics, not independently verified optimization"
+}

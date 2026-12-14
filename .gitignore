@@ -7,3 +7,7 @@ __pycache__/
 dist/
 build/
 *.egg-info/
+# outputs of the open-study tests and of local replays
+replay/verification/headroom/tests_graded.json
+replay/verification/headroom/tests_*.json
+score-example/

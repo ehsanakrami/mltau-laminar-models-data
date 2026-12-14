@@ -1,0 +1,130 @@
+[
+ {
+  "family": "gaussian",
+  "lam": 0.001,
+  "const_held": 5.549937427793479,
+  "ridge_held": 9.777048206693177,
+  "ridge_train": 2.04591713337281,
+  "const_train": 3.07364853219143
+ },
+ {
+  "family": "gaussian",
+  "lam": 0.1,
+  "const_held": 5.549937427793479,
+  "ridge_held": 9.03404435716111,
+  "ridge_train": 2.2252844563311096,
+  "const_train": 3.07364853219143
+ },
+ {
+  "family": "gaussian",
+  "lam": 1.0,
+  "const_held": 5.549937427793479,
+  "ridge_held": 7.130518355005069,
+  "ridge_train": 2.5864481084189936,
+  "const_train": 3.07364853219143
+ },
+ {
+  "family": "gaussian",
+  "lam": 10.0,
+  "const_held": 5.549937427793479,
+  "ridge_held": 5.715894568872808,
+  "ridge_train": 2.9365683143966983,
+  "const_train": 3.07364853219143
+ },
+ {
+  "family": "kov",
+  "lam": 0.001,
+  "const_held": 6.476720696777691,
+  "ridge_held": 7.556232146768813,
+  "ridge_train": 1.5949707598515825,
+  "const_train": 2.6999217918398504
+ },
+ {
+  "family": "kov",
+  "lam": 0.1,
+  "const_held": 6.476720696777691,
+  "ridge_held": 8.941427764835515,
+  "ridge_train": 1.7844512659985834,
+  "const_train": 2.6999217918398504
+ },
+ {
+  "family": "kov",
+  "lam": 1.0,
+  "const_held": 6.476720696777691,
+  "ridge_held": 7.858857522787131,
+  "ridge_train": 1.9945077735586136,
+  "const_train": 2.6999217918398504
+ },
+ {
+  "family": "kov",
+  "lam": 10.0,
+  "const_held": 6.476720696777691,
+  "ridge_held": 6.083918541059043,
+  "ridge_train": 2.434224518220893,
+  "const_train": 2.6999217918398504
+ },
+ {
+  "family": "mms",
+  "lam": 0.001,
+  "const_held": 2.3148230607767846,
+  "ridge_held": 3.4819597482744853,
+  "ridge_train": 2.661615163780872,
+  "const_train": 4.051567089852987
+ },
+ {
+  "family": "mms",
+  "lam": 0.1,
+  "const_held": 2.3148230607767846,
+  "ridge_held": 3.0554223385477384,
+  "ridge_train": 2.8168888244532604,
+  "const_train": 4.051567089852987
+ },
+ {
+  "family": "mms",
+  "lam": 1.0,
+  "const_held": 2.3148230607767846,
+  "ridge_held": 2.5463799823016755,
+  "ridge_train": 3.250821719794162,
+  "const_train": 4.051567089852987
+ },
+ {
+  "family": "mms",
+  "lam": 10.0,
+  "const_held": 2.3148230607767846,
+  "ridge_held": 2.298870617465205,
+  "ridge_train": 3.7965031801991844,
+  "const_train": 4.051567089852987
+ },
+ {
+  "family": "poly",
+  "lam": 0.001,
+  "const_held": 0.9676248875978093,
+  "ridge_held": 2.839357697975501,
+  "ridge_train": 2.988067983698148,
+  "const_train": 4.4914429529524
+ },
+ {
+  "family": "poly",
+  "lam": 0.1,
+  "const_held": 0.9676248875978093,
+  "ridge_held": 1.377782385443502,
+  "ridge_train": 3.171869825603891,
+  "const_train": 4.4914429529524
+ },
+ {
+  "family": "poly",
+  "lam": 1.0,
+  "const_held": 0.9676248875978093,
+  "ridge_held": 0.8020840632993879,
+  "ridge_train": 3.693121103475657,
+  "const_train": 4.4914429529524
+ },
+ {
+  "family": "poly",
+  "lam": 10.0,
+  "const_held": 0.9676248875978093,
+  "ridge_held": 0.9575196441412566,
+  "ridge_train": 4.2077982196703045,
+  "const_train": 4.4914429529524
+ }
+]

@@ -1,0 +1,146 @@
+{
+  "driver": "<SOURCE>/PhD-local-research-20261202/mtfsi/02.src/build/tests/mtfsi_ns_driver",
+  "driver_sha256": "c92a66711d3bf3fc9f558762e3c7471ac196c0f50c7e8ada79b98f1f75df9eb5",
+  "roster": {
+    "space_tm_8": [
+      "tm",
+      8,
+      0.000625,
+      0.05,
+      false
+    ],
+    "space_tm_16": [
+      "tm",
+      16,
+      0.000625,
+      0.05,
+      false
+    ],
+    "space_tm_24": [
+      "tm",
+      24,
+      0.000625,
+      0.05,
+      false
+    ],
+    "space_tm_32": [
+      "tm",
+      32,
+      0.000625,
+      0.05,
+      false
+    ],
+    "time_tm_0": [
+      "tm",
+      24,
+      0.01,
+      0.05,
+      false
+    ],
+    "time_tm_1": [
+      "tm",
+      24,
+      0.005,
+      0.05,
+      false
+    ],
+    "time_tm_2": [
+      "tm",
+      24,
+      0.0025,
+      0.05,
+      false
+    ],
+    "time_tm_3": [
+      "tm",
+      24,
+      0.00125,
+      0.05,
+      false
+    ],
+    "time_tm_4": [
+      "tm",
+      24,
+      0.0003125,
+      0.05,
+      false
+    ],
+    "time_tm_5": [
+      "tm",
+      24,
+      0.00015625,
+      0.05,
+      false
+    ],
+    "tolerance_tm": [
+      "tm",
+      24,
+      0.00125,
+      0.05,
+      true
+    ],
+    "long_tm": [
+      "tm",
+      24,
+      0.01,
+      1.6,
+      false
+    ],
+    "time_sh_0": [
+      "sh",
+      24,
+      0.01,
+      0.05,
+      false
+    ],
+    "time_sh_1": [
+      "sh",
+      24,
+      0.005,
+      0.05,
+      false
+    ],
+    "time_sh_2": [
+      "sh",
+      24,
+      0.0025,
+      0.05,
+      false
+    ],
+    "time_sh_3": [
+      "sh",
+      24,
+      0.00125,
+      0.05,
+      false
+    ],
+    "time_sh_4": [
+      "sh",
+      24,
+      0.0003125,
+      0.05,
+      false
+    ],
+    "time_sh_5": [
+      "sh",
+      24,
+      0.00015625,
+      0.05,
+      false
+    ],
+    "tolerance_sh": [
+      "sh",
+      24,
+      0.00125,
+      0.05,
+      true
+    ],
+    "long_sh": [
+      "sh",
+      24,
+      0.01,
+      1.6,
+      false
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+% Added-mesh (74,250-cell) vector-Laplacian DFG 2D-2 trajectories: margins, contrasts and ratio ranges; values as archived.
+\begin{table}[!htbp]\centering\small
+\setlength{\tabcolsep}{3pt}
+\caption{On the 74\,250-cell mesh every arm passes the time and mesh tiers; the largest discrepancies are 0.2588\% (period) and 1.0641\% (functionals). Refinement discrepancies in percent: period, and the largest of the nine drag, lift and pressure-drop extremum and amplitude differences, each normalized by the larger absolute reference extremum (not by the oscillation amplitude). Thresholds: period $0.5\%$, functionals $2\%$. Time compares $\Delta t=0.005$ with $0.0025$ on 74\,250 cells; mesh compares 33\,000 with 74\,250 cells at the indicated step.}
+\label{tab:added-mesh-margins}
+\begin{tabular}{lrrrrrr}\toprule
+ & \multicolumn{2}{c}{Time} & \multicolumn{2}{c}{Mesh, $0.005$} & \multicolumn{2}{c}{Mesh, $0.0025$}\\Arm & Period & Functional & Period & Functional & Period & Functional\\\midrule
+SH & 0.2514 & 1.0601 & 0.0460 & 0.5554 & 0.0649 & 0.1699\\
+metric (phys.) & 0.2585 & 0.5489 & 0.0045 & 0.7832 & 0.0043 & 0.7436\\
+Tuned pair & 0.2586 & 0.5998 & 0.0068 & 1.0085 & 0.0069 & 1.0641\\
+$R_D$-A & 0.2588 & 0.6032 & 0.0015 & 0.4454 & 0.0013 & 0.4332\\
+$R_D$-B & 0.2587 & 0.6162 & 0.0026 & 0.3888 & 0.0025 & 0.4243\\
+$R_D$-C & 0.2587 & 0.6137 & 0.0033 & 0.4051 & 0.0031 & 0.4453\\
+$R_S$-A & 0.2588 & 0.6138 & 0.0007 & 0.4244 & 0.0004 & 0.4327\\
+$R_S$-B & 0.2587 & 0.6099 & 0.0029 & 0.4135 & 0.0028 & 0.4317\\
+$R_S$-C & 0.2587 & 0.6151 & 0.0027 & 0.4028 & 0.0025 & 0.4418\\
+\bottomrule\end{tabular}
+\end{table}
+
+\begin{table}[!htbp]\centering\small
+\setlength{\tabcolsep}{3pt}
+\caption{Against SH the fits lower every force and period discrepancy but raise both pressure-drop extremum discrepancies in all twelve pairs; against the physical-time metric law, the law they multiply, they lower every pressure-drop discrepancy. Counts lower/higher/reference-dependent over twelve pairs (six fits, two time steps) per cell; lower or higher requires the same direction against all three computed references. All compared trajectories pass every tier. Fits and time steps are correlated, not independent trials.}
+\label{tab:added-mesh-contrasts}
+\begin{tabular}{lrrr}\toprule
+Quantity & SH & Metric (phys.) & Tuned pair\\\midrule
+Period & 12/0/0 & 12/0/0 & 12/0/0\\
+$C_D$ minimum & 12/0/0 & 12/0/0 & 12/0/0\\
+$C_D$ maximum & 12/0/0 & 12/0/0 & 12/0/0\\
+$C_D$ amplitude & 12/0/0 & 12/0/0 & 12/0/0\\
+$C_L$ minimum & 12/0/0 & 9/3/0 & 12/0/0\\
+$C_L$ maximum & 12/0/0 & 12/0/0 & 12/0/0\\
+$C_L$ amplitude & 12/0/0 & 11/1/0 & 12/0/0\\
+$\Delta p$ minimum & 0/12/0 & 12/0/0 & 4/8/0\\
+$\Delta p$ maximum & 0/12/0 & 12/0/0 & 4/8/0\\
+$\Delta p$ amplitude & 11/1/0 & 12/0/0 & 12/0/0\\
+\bottomrule\end{tabular}
+\end{table}
+
+\begin{table}[!htbp]\centering\small
+\setlength{\tabcolsep}{3pt}
+\caption{The pressure-drop extrema of the fits are 1.3028--2.1965 times as far from the references as those of SH, and 0.6001--0.8508 times as far as those of the physical-time metric law. Ranges of learned-to-control discrepancy ratios over six fits, two time steps and three computed references (36 correlated values per cell); below one favours the fit. A small ratio can reflect cancellation against one reference.}
+\label{tab:added-mesh-ratios}
+\begin{tabular}{lrrr}\toprule
+Quantity & SH & Metric (phys.) & Tuned pair\\\midrule
+Period & 0.5450--0.8631 & 0.8484--0.9669 & 0.9698--0.9976\\
+$C_D$ minimum & 0.0030--0.5363 & 0.0153--0.9588 & 0.0068--0.8451\\
+$C_D$ maximum & 0.0811--0.4947 & 0.2258--0.8790 & 0.1404--0.7773\\
+$C_D$ amplitude & 0.2262--0.3919 & 0.3470--0.5334 & 0.2829--0.4846\\
+$C_L$ minimum & 0.3626--0.5704 & 0.6216--1.0288 & 0.3160--0.7474\\
+$C_L$ maximum & 0.3630--0.5474 & 0.6330--0.9778 & 0.3180--0.7278\\
+$C_L$ amplitude & 0.3628--0.5587 & 0.6273--1.0018 & 0.3170--0.7376\\
+$\Delta p$ minimum & 1.4670--2.1965 & 0.6001--0.8508 & 0.9224--1.3001\\
+$\Delta p$ maximum & 1.3028--2.0521 & 0.6030--0.8482 & 0.9016--1.2586\\
+$\Delta p$ amplitude & 0.6386--1.0351 & 0.6064--0.8259 & 0.6607--0.8987\\
+\bottomrule\end{tabular}
+\end{table}

@@ -1,0 +1,189 @@
+{
+ "first": "x1_first_run/x1_stretched.jsonl",
+ "second": "x1/x1_stretched.jsonl",
+ "cases_first": 36,
+ "cases_second": 36,
+ "common": 36,
+ "only_first": 0,
+ "only_second": 0,
+ "status_changes": [],
+ "relative_difference": {
+  "SH/H1": {
+   "n": 36,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"layer\", 4.0, 1.5], 0.0125, [128, 32]]"
+  },
+  "SH/d": {
+   "n": 36,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"layer\", 4.0, 1.5], 0.0125, [128, 32]]"
+  },
+  "SH/p": {
+   "n": 36,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"layer\", 4.0, 1.5], 0.0125, [128, 32]]"
+  },
+  "SH/u": {
+   "n": 36,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"layer\", 4.0, 1.5], 0.0125, [128, 32]]"
+  },
+  "ST/H1": {
+   "n": 36,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"layer\", 4.0, 1.5], 0.0125, [128, 32]]"
+  },
+  "ST/d": {
+   "n": 36,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"layer\", 4.0, 1.5], 0.0125, [128, 32]]"
+  },
+  "ST/p": {
+   "n": 36,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"layer\", 4.0, 1.5], 0.0125, [128, 32]]"
+  },
+  "ST/u": {
+   "n": 36,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"layer\", 4.0, 1.5], 0.0125, [128, 32]]"
+  },
+  "cal_SH/H1": {
+   "n": 36,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"layer\", 4.0, 1.5], 0.0125, [128, 32]]"
+  },
+  "cal_SH/d": {
+   "n": 36,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"layer\", 4.0, 1.5], 0.0125, [128, 32]]"
+  },
+  "cal_SH/p": {
+   "n": 36,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"layer\", 4.0, 1.5], 0.0125, [128, 32]]"
+  },
+  "cal_SH/u": {
+   "n": 36,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"layer\", 4.0, 1.5], 0.0125, [128, 32]]"
+  },
+  "coth/H1": {
+   "n": 36,
+   "max": 2.0501588688681672e-14,
+   "median": 4.3743042156945284e-16,
+   "above_1e_6": 0,
+   "worst_case": "[[\"planar\", \"P\", 1.6, 2.25], 0.0125, [256, 16]]"
+  },
+  "coth/d": {
+   "n": 36,
+   "max": 5.85162762301412e-15,
+   "median": 7.885109050021752e-16,
+   "above_1e_6": 0,
+   "worst_case": "[[\"planar\", \"S\", 1.1, 1.75], 0.0125, [256, 16]]"
+  },
+  "coth/p": {
+   "n": 36,
+   "max": 2.839050026225764e-13,
+   "median": 7.645315060697917e-15,
+   "above_1e_6": 0,
+   "worst_case": "[[\"planar\", \"S\", 1.1, 1.75], 0.0125, [128, 32]]"
+  },
+  "coth/u": {
+   "n": 36,
+   "max": 3.171502912813675e-13,
+   "median": 4.023192818879429e-15,
+   "above_1e_6": 0,
+   "worst_case": "[[\"planar\", \"S\", 1.1, 1.75], 0.05, [128, 32]]"
+  },
+  "coth_dir/H1": {
+   "n": 36,
+   "max": 9.391402719500069e-15,
+   "median": 2.992131028876841e-16,
+   "above_1e_6": 0,
+   "worst_case": "[[\"planar\", \"P\", 1.6, 2.25], 0.0125, [256, 16]]"
+  },
+  "coth_dir/d": {
+   "n": 36,
+   "max": 5.167862138156775e-15,
+   "median": 6.530747010309621e-16,
+   "above_1e_6": 0,
+   "worst_case": "[[\"planar\", \"S\", 1.1, 1.75], 0.05, [256, 16]]"
+  },
+  "coth_dir/p": {
+   "n": 36,
+   "max": 1.5079922037529018e-13,
+   "median": 5.0995526364824914e-15,
+   "above_1e_6": 0,
+   "worst_case": "[[\"planar\", \"P\", 1.6, 2.25], 0.0125, [128, 32]]"
+  },
+  "coth_dir/u": {
+   "n": 36,
+   "max": 2.0352002970094084e-13,
+   "median": 6.353474431997431e-15,
+   "above_1e_6": 0,
+   "worst_case": "[[\"planar\", \"S\", 1.1, 1.75], 0.0125, [128, 32]]"
+  },
+  "metric/H1": {
+   "n": 36,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"layer\", 4.0, 1.5], 0.0125, [128, 32]]"
+  },
+  "metric/d": {
+   "n": 36,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"layer\", 4.0, 1.5], 0.0125, [128, 32]]"
+  },
+  "metric/p": {
+   "n": 36,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"layer\", 4.0, 1.5], 0.0125, [128, 32]]"
+  },
+  "metric/u": {
+   "n": 36,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"layer\", 4.0, 1.5], 0.0125, [128, 32]]"
+  }
+ },
+ "pairs": {
+  "cal_SH": {
+   "n": 36,
+   "max_log_cM": 0.0,
+   "max_log_cC": 0.0,
+   "max_dF": 0.0,
+   "median_dF": 0.0
+  }
+ }
+}

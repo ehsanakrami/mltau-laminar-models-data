@@ -1,0 +1,16 @@
+{
+  "case": "space_tm_24",
+  "model": "tm",
+  "n": 24,
+  "dt": 0.000625,
+  "end": 0.05,
+  "returncode": 0,
+  "expected_steps": 80,
+  "stop_records": 80,
+  "accepted": 80,
+  "terminal": true,
+  "wall_seconds": 8.045436731998052,
+  "core": 2,
+  "config_sha256": "ceb95d91a2635d10c08b70ed6d226b7425be22b4dd209e54113c9b2576366ad8",
+  "solution_sha256": "c29d6ffc6a588c331ba7e42440da778a630a5107edb47ce97be3496ba3ac5142"
+}

@@ -1,0 +1,17 @@
+% Totals of the periodic DFG 2D-2 tiers for the four case sets; values as archived.
+\begin{table}[!htbp]\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{Only the trajectories on the added 74\,250-cell mesh pass every periodic tier. Number of
+trajectories of each DFG 2D-2 case set that pass each tier: solver acceptance, cycle recurrence, time
+refinement, mesh refinement, the three FEATFLOW reference comparisons (Ref.) and all tiers (Full).
+Counts are trajectories, not independent pairs: both members of a refinement pair inherit its verdict,
+and an untested single-resolution tier counts as not passed.}
+\label{tab:sup-cyl-tiers}
+\begin{tabular}{@{}lrrrrrrr@{}}\toprule
+Case set & $N$ & Solver & Cycle & Time & Mesh & Ref. & Full\\\midrule
+Symmetric stress, $\Delta t=0.01, 0.005$ & 64 & 64 & 54 & 0 & 2 & 8 & 0\\
+Symmetric stress, added smaller steps & 22 & 22 & 22 & 22 & 0 & 11 & 0\\
+Vector Laplacian, $\Delta t=0.005, 0.0025$ & 40 & 40 & 40 & 40 & 0 & 18 & 0\\
+Vector Laplacian, added 74\,250-cell mesh & 18 & 18 & 18 & 18 & 18 & 18 & 18\\
+\bottomrule\end{tabular}
+\end{table}

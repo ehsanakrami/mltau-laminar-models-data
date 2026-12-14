@@ -1,0 +1,62 @@
+% Confirmation record of ML-S (every arm; casewise ML-S/SH ratios); values as archived.
+\begin{table}[!htbp]\centering\small
+\textbf{(a)} Every arm on the 24 confirmation cases\par\smallskip
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{lrrrr}\toprule
+Arm & $J_{0.9}$ wins / 24 & GM gain $e_u^{\mathrm{SH}}/e_u$ & Max.\ $e_p/e_p^{\mathrm{SH}}$ & Max.\ $\ediv/\ediv^{\mathrm{SH}}$\\\midrule
+SH & 0 & 1.000 & 1.000 & 1.000\\
+coth & 24 & 1.481 & 0.714 & 1.065\\
+metric & 16 & 1.311 & 1.870 & 1.159\\
+directional coth & 22 & 1.669 & 0.667 & 1.212\\
+Earlier metric-RSS implementation & 15 & 1.105 & 1.687 & 1.096\\
+Earlier metric-coth implementation & 22 & 1.684 & 0.703 & 1.213\\
+Earlier spatial network & 18 & 1.813 & 1.887 & 1.148\\
+$c=1/64$ & 7 & 2.062 & 2.157 & 1.263\\
+$c=1/32$ & 11 & 2.017 & 1.521 & 1.232\\
+$c=1/16$ (validation constant) & 24 & 1.940 & 1.195 & 1.194\\
+$c=1/8$ & 24 & 1.818 & 1.059 & 1.140\\
+$c=1/4$ & 24 & 1.620 & 0.951 & 1.084\\
+$c=1/2$ & 24 & 1.330 & 0.909 & 1.041\\
+$c=2$ & 0 & 0.722 & 2.890 & 1.154\\
+$c=8$ & 0 & 0.386 & 12.412 & 1.253\\
+ML-S (21 inputs) & 24 & 2.741 & 1.246 & 1.177\\
+\midrule
+15-input ablation (post hoc) & 24 & 2.681 & 1.245 & 1.171\\
+\bottomrule\end{tabular}
+
+\bigskip
+\footnotesize
+\textbf{(b)} ML-S/SH ratios in every confirmation case\par\smallskip
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrr@{\hspace{14pt}}lrrrr@{}}\toprule
+\multicolumn{5}{@{}l}{Isotropic MMS and Kovasznay} & \multicolumn{5}{l@{}}{Stretched MMS}\\
+Case & $\nu$ & $e_u/e_u^{\mathrm{SH}}$ & $e_p/e_p^{\mathrm{SH}}$ & $\ediv/\ediv^{\mathrm{SH}}$ &
+$n_x\times n_y$ & $\nu$ & $e_u/e_u^{\mathrm{SH}}$ & $e_p/e_p^{\mathrm{SH}}$ & $\ediv/\ediv^{\mathrm{SH}}$\\\midrule
+MMS $36^2$ & 0.008 & 0.4559 & 0.6489 & 1.0108 & $20\times10$ & 0.0018 & 0.1625 & 0.0714 & 1.1763\\
+MMS $56^2$ & 0.008 & 0.5703 & 0.9749 & 1.0002 & $40\times10$ & 0.0018 & 0.1854 & 0.0857 & 1.1534\\
+MMS $36^2$ & 0.016 & 0.6545 & 0.9961 & 1.0037 & $60\times10$ & 0.0018 & 0.1840 & 0.0850 & 1.1187\\
+MMS $56^2$ & 0.016 & 0.7414 & 1.2459 & 1.0088 & $80\times10$ & 0.0018 & 0.1855 & 0.0947 & 1.1088\\
+MMS $36^2$ & 0.032 & 0.7361 & 1.0324 & 1.0099 & $120\times10$ & 0.0018 & 0.2353 & 0.1696 & 1.1174\\
+MMS $56^2$ & 0.032 & 0.7264 & 0.8991 & 1.0061 & $160\times10$ & 0.0018 & 0.2588 & 0.2072 & 1.1113\\
+Kovasznay $36^2$ & 0.0175 & 0.6149 & 0.5215 & 0.7622 & $20\times10$ & 0.0035 & 0.1765 & 0.1084 & 1.1772\\
+Kovasznay $56^2$ & 0.0175 & 0.5578 & 0.3992 & 0.7738 & $40\times10$ & 0.0035 & 0.2482 & 0.1603 & 1.1546\\
+Kovasznay $36^2$ & 0.045 & 0.5578 & 0.4285 & 0.8993 & $60\times10$ & 0.0035 & 0.2585 & 0.1335 & 1.1220\\
+Kovasznay $56^2$ & 0.045 & 0.4804 & 0.3514 & 0.8956 & $80\times10$ & 0.0035 & 0.2595 & 0.1455 & 1.1168\\
+Kovasznay $36^2$ & 0.065 & 0.5454 & 0.5093 & 0.9365 & $120\times10$ & 0.0035 & 0.2974 & 0.1735 & 1.1042\\
+Kovasznay $56^2$ & 0.065 & 0.4564 & 0.5024 & 0.9313 & $160\times10$ & 0.0035 & 0.3664 & 0.2373 & 1.1183\\
+\bottomrule\end{tabular}
+\caption{Confirmation record of ML-S on the 24 confirmation cases. (a) Every
+recorded arm: the number of cases meeting $J_{0.9}$ against SH ($e_u\le0.90\,
+e_u^{\mathrm{SH}}$, $e_p\le1.25\,e_p^{\mathrm{SH}}$ and $\ediv\le1.20\,
+\ediv^{\mathrm{SH}}$, with an accepted solution and, for learned arms, an active
+correction), the equal-case geometric-mean (GM) gain $e_u^{\mathrm{SH}}/e_u$
+(values above 1 favour the arm) and the largest arm/SH ratios of the mean-free
+pressure error and of the divergence (values below 1 favour the arm). Ratios
+are norm ratios. SH is the reference, so its count is zero by definition. All
+384 primary fields pass the acceptance gate and the independent quadrature
+checks. The last row is a post hoc ablation chosen after confirmation on the
+same cases. (b) ML-S/SH ratios of the velocity error, mean-free pressure error
+and divergence in each case (values below 1 favour ML-S); every case meets
+$J_{0.9}$ with the full learned field. Stretched meshes have $n_y=10$ cells and
+cell aspect ratio $n_x/10$.}
+\label{tab:spatial-controls}\end{table}

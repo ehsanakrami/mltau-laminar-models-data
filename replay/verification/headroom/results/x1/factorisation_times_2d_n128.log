@@ -1,0 +1,7 @@
+ND_PIVOT (0.1, 1.0)
+nu 0.2 pair (1,1): default 5.37 s nnz 31.0M | ND thresh 0.1: 25.62 s nnz 71.3M | ND thresh 1.0: 41.35 s nnz 86.0M
+nu 0.2 pair (0.3333,0.007812): default 5.66 s nnz 31.4M | ND thresh 0.1: 53.84 s nnz 85.9M | ND thresh 1.0: 39.52 s nnz 85.9M
+nu 0.2 pair (0.007812,0.007812): default 5.55 s nnz 31.4M | ND thresh 0.1: 40.66 s nnz 85.8M | ND thresh 1.0: 37.73 s nnz 85.7M
+nu 0.2 pair (4,4): default 5.24 s nnz 27.5M | ND thresh 0.1: 1.02 s nnz 9.6M | ND thresh 1.0: 8.45 s nnz 40.7M
+nu 0.2 pair (0.007812,4): default 4.92 s nnz 29.3M | ND thresh 0.1: 38.90 s nnz 83.9M | ND thresh 1.0: 44.59 s nnz 83.2M
+nu 0.05 pair (1,1): default 7.15 s nnz 30.6M | ND thresh 0.1: 0.96 s nnz 9.6M | ND thresh 1.0: 37.66 s nnz 85.7M

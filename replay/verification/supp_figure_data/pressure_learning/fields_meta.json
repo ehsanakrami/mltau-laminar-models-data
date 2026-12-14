@@ -1,0 +1,44 @@
+{
+  "source": "archived solution files of the held-out accuracy study and its fresh SH controls; sampling as in the archived field-figure script (161 x 161 points, mean-free pressure error with the quadrature-24 gauge)",
+  "receipt_sha256": "0a1d55c8d8f44c519705d401163ee451ae3041fb9bcdda9418afeac290d35bf5",
+  "rows": [
+    {
+      "case": {
+        "family": "mms",
+        "nu": 0.014,
+        "nx": 20,
+        "ny": 12,
+        "order": 1,
+        "split": "geometry_test",
+        "k": 1.0,
+        "name": "fresh_geometry_test_mms_n20x12_nu0p014_k1"
+      },
+      "SH_field_sha256": "772a4158cf6f2d112afb89acfccaceca19ecff50e9482e2823ec27fd03f52e8a",
+      "ridge_field_sha256": "00b24e94baa94fc4a0d51a7a0f7a747c21b6e63152ec703f8d51f3ad035bb969",
+      "shared_full_error_limit": 0.08193450247282597,
+      "max_abs_error_SH": 0.08193450247282597,
+      "max_abs_error_ridge": 0.03320757700949689,
+      "coeff_min": 0.1008862381139664,
+      "coeff_max": 5.788555044789464
+    },
+    {
+      "case": {
+        "family": "mms",
+        "nu": 0.01,
+        "nx": 12,
+        "ny": 12,
+        "order": 1,
+        "split": "pressure_test",
+        "k": 1.5,
+        "name": "fresh_pressure_test_mms_n12x12_nu0p01_k1p5"
+      },
+      "SH_field_sha256": "d2b251b14dcc97e19e4895bccd092bdd9303f5aa409d8d652a47001b245c2ddb",
+      "ridge_field_sha256": "27d37ef33e132d1973bda15a16243d3b877fe46c90afccabbf2dd713c3203b73",
+      "shared_full_error_limit": 0.14149029990388895,
+      "max_abs_error_SH": 0.14149029990388895,
+      "max_abs_error_ridge": 0.053012205353636016,
+      "coeff_min": 0.02961842042908197,
+      "coeff_max": 1.590535527164155
+    }
+  ]
+}
