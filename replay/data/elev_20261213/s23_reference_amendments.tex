@@ -1,0 +1,23 @@
+% Reference hierarchies of the two-dimensional physical studies; every count copied from the original studies.
+\begin{table}[!htbp]\centering\small
+\setlength{\tabcolsep}{3pt}
+\caption{Reference hierarchies of the physical studies and the outcome of the reference check
+before and after each uniform refinement. ``Initial'' and ``Final'' give the reference levels
+($n$: cells per unit length or per step height of the $Q_2/Q_1$ SH reference; cells for the
+cylinder); ``Passing'' counts coarse cases (cylinder: trajectories with every periodic tier) that
+meet the check. ``When fixed'' states when the refinement was decided relative to the outcomes
+of the coarse runs.}
+\label{tab:sup-ref-amendments}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.25\linewidth}>{\raggedright\arraybackslash}p{.11\linewidth}>{\raggedright\arraybackslash}p{.16\linewidth}>{\raggedright\arraybackslash}p{.11\linewidth}>{\raggedright\arraybackslash}p{.09\linewidth}>{\raggedright\arraybackslash}p{.19\linewidth}@{}}
+\toprule
+Study (coarse cases) & Initial & Passing & Final & Passing & When fixed\\
+\midrule
+Step and centred obstacle, $\nu=0.02,0.05$, $n=8,16$ (8) & 24, 32, 48 & 5/8 & $+64, 96$ & 8/8 & after the confirmation runs\\
+Contraction and offset obstacle, $\nu=0.03,0.06$, $n=8,16$ (8) & 32, 48, 96 & the four $n=16$ cases fail (raw pressure 14.3--18.1\%) & $+192$; then $+384$ & 6/8; then 8/8 & after the check failed; stopping rule fixed with the second step\\
+Contraction and offset obstacle, $\nu=0.042,0.077$, $n=8$ (4) & 48, 96, 192 & 0/4 (divergence 0.102--0.118) & $+384$ & 4/4 & declared in advance\\
+Smooth-lid cavity and split outlet, $\nu=0.08,0.04,0.02$, $n=8,16$ (12) & 48, 96, 192, 384 & 10/12 & no refinement & 10/12 & ---\\
+Smooth-lid cavity, pressure-ridge transfer (6) & 192, 384 & 6/6 & no refinement & 6/6 & ---\\
+DFG 2D-2 cylinder, vector-Laplacian form, $Q_1/Q_1$ & 8250, 33\,000 & 0/40 (every mesh pair fails) & $+74\,250$ & 18/18 added trajectories & after the mesh tier failed, before the added runs\\
+\bottomrule
+\end{tabular}
+\end{table}

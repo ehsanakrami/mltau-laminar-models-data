@@ -1,0 +1,18 @@
+{
+ "authors-archive:/workspace_relocated/runs_2026-09-15_mltau_feedback_safeguard/confirmation_results.json": {
+  "label": "field records",
+  "sha256": "8faf83a964692569fbb7b9db612ee96112e7337c79b43401b5d82050bb8e65b6"
+ },
+ "authors-archive:/workspace_relocated/runs_2026-09-15_mltau_feedback_safeguard/reference384_results.json": {
+  "label": "reference records",
+  "sha256": "05b9d62b587fd8289d2d61272398f9cbd6b67feaa4b900f97d6ddede0b1b8d17"
+ },
+ "authors-archive:/workspace_relocated/runs_2026-09-15_mltau_feedback_safeguard/physical_analysis.json": {
+  "label": "archived error norms",
+  "sha256": "68f48af318b2b21e0334ae39e3d87c0016f6c9d5f4c1966684b86d38527f673f"
+ },
+ "authors-archive:/workspace_relocated/runs_2026-09-15_mltau_feedback_safeguard/figures.py": {
+  "label": "former figure generator",
+  "sha256": "d9a5f0f3ea6306547889bac022e071f5779b9a67570c8aff30b72671ca8d6935"
+ }
+}

@@ -1,9 +1,10 @@
-name: Verify released model evidence
+name: Verification
 on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read
 jobs:
   model-replay:
+    name: Inference package and inventory
     runs-on: ubuntu-latest
     strategy:
       matrix:
@@ -18,3 +19,38 @@ jobs:
       - run: python -m unittest discover -s tests -v
       - run: python examples/predict_pressure45.py
       - run: python verification/linear_pressure/verify_pressure_certificate.py
+  open-study:
+    name: Open study (solver tests, records to numbers, scoring)
+    runs-on: ubuntu-latest
+    env:
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+      PYTHONDONTWRITEBYTECODE: 1
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+      - run: python -m pip install -r requirements-replay.txt
+      - name: Checksums of the replay tree
+        run: cd replay && sha256sum -c --quiet SHA256SUMS
+      - name: Solver, tangent, adjoint and limit checks
+        working-directory: replay/verification/headroom
+        run: |
+          python tests.py
+          python tests_d2.py
+          python tests_graded.py
+          python tests_limits.py
+      - name: Numbers and tables regenerate byte for byte from the records
+        working-directory: replay
+        run: |
+          for g in calibration e placement price protocol; do python scripts/make_${g}_tex.py > /dev/null; done
+          python verification/headroom/lemma/tables.py > /dev/null
+          python verification/brick3d/held_family_ridge.py > "$RUNNER_TEMP/held_family_ridge.json"
+          python -c "import json,sys; a=json.load(open(sys.argv[1])); b=json.load(open('verification/brick3d/results/held_family_ridge.json')); assert len(a)==len(b) and all(abs(x[k]-y[k])<=1e-9*abs(y[k]) for x,y in zip(a,b) for k in ('const_held','ridge_held','ridge_train','const_train')); print('held-family refit reproduced')" "$RUNNER_TEMP/held_family_ridge.json"
+          git diff --exit-code -- data
+      - name: Scoring program
+        working-directory: replay/verification/headroom
+        run: |
+          python tests_score.py
+          python score_rule.py example_rule.py --groups i --max-n 16 --out "$RUNNER_TEMP/score-example"

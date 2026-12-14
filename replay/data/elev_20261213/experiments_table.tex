@@ -1,0 +1,96 @@
+% Experiments of the open study (Section 4, Table att-experiments). Source of every entry: the design of the open
+% study (verification/headroom/PROTOCOL.md: X1, X3, X4, X5, X7, X8) and, for the three-dimensional rosters, the
+% roster definitions of the three-dimensional study (verification/brick3d/experiment.py, centering.py). Complete
+% rosters, starts, limits and seeds: Supplement table protocol-cases. Flow notation: S, P with parameters (m, k);
+% L(delta, k) wall layer of thickness delta. Compact form of 13 December 2026 (wording only; the earlier, longer
+% wording is kept in the revision notes).
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}L{0.107\linewidth}L{0.213\linewidth}L{0.10\linewidth}L{0.155\linewidth}L{0.235\linewidth}L{0.12\linewidth}@{}}
+\toprule
+Experiment & Flows & $\nu$ & Meshes & Arms & Fitted on\\
+\midrule
+\multicolumn{6}{@{}l}{\textit{Two dimensions}}\\
+Regime map, square cells &
+S, P at $(m,k)=(1.1,1.75)$, $(1.6,2.25)$; L$(4\nu,1.5)$, L$(8\nu,1.0)$ &
+0.2, 0.1, \dots, 0.00625 &
+$n^2$, $n=8,16,\dots,128$ &
+SH, ST, metric, coth; per-case pair on SH and on coth &
+the case (ceiling)\\
+Regime map, stretched cells &
+S$(1.1,1.75)$, P$(1.6,2.25)$, L$(4\nu,1.5)$ &
+0.05, 0.0125 &
+$4n\times n$, $n=8,16,32$; $16n\times n$, $n=4,8,16$ &
+SH, ST, coth (scalar length); metric and coth with directional lengths; per-case pair on SH &
+the case (ceiling)\\
+Wall-graded cells &
+as stretched cells &
+0.05, 0.0125 &
+two gradings towards every wall, $n=16,\dots,128$ &
+SH, ST, coth, metric, directional coth, WN; per-case pair on ST and on WN ($n\le64$) &
+the case (ceiling); four predictions fixed in advance\\
+Ceilings &
+S, P as above; L$(4\nu,1.5)$ &
+0.05, 0.0125 &
+$n^2$, $n=8,16,32,64$ &
+per-case pair; per-cell, smoothed, transferred and mesh-independent fields; best affine rule and best network &
+the case; meshes $n=12,16,24$ of its flow; all cases at $n=16,32$\\
+Rules, training &
+S, P at $(m,k)\in\{0.75,1.25,1.75\}\times\{1.0,1.5,2.0\}$ &
+0.08, 0.04, 0.02, 0.01 &
+$n=12,16,24$ &
+216 cases; per-cell fields for R1, R2 &
+\\
+Rules, validation &
+S, P at $(1.0,1.5)$, $(1.5,1.25)$ &
+0.06, 0.015 &
+$n=16,24$ &
+choice of the network seed only &
+\\
+Rules, test &
+(i) S, P of the regime map; (ii) L$(4\nu,1.5)$, L$(8\nu,1.0)$; (iii) S$(1.1,1.75)$, P$(1.6,2.25)$ &
+0.05, 0.0125; (iii) 0.05 &
+(i, ii) $n=16,32,48$; (iii) $64\times16$, $128\times8$ &
+R1--R4 with their geometric-mean replacements and five permutations; SH, coth, family pair, per-case pair &
+the training cases\\
+Cavity &
+regularized lid-driven cavity, no forcing &
+1/100, 1/400, 1/1000 &
+$n=16,32,64$; references on $512^2$ (three-dimensional cube: not run$^{\ast}$) &
+SH, ST, metric, coth; family pair and R1--R4 unchanged, with replacements; per-case pair &
+nothing (per-case pair: ceiling)\\
+\midrule
+\multicolumn{6}{@{}l}{\textit{Three dimensions}}\\
+Regime map &
+S, P at $(m,k)=(1.1,1.75)$, $(1.6,2.25)$ &
+0.16, 0.08, \dots, 0.01 &
+$n^3$, $n=6,8,12,16,24$ &
+SH, ST, metric, coth; continuous pair; R1$'$; per-case pair ($n\le12$) &
+pair, R1$'$: flows of the earlier study\\
+Ceilings &
+the four test flows &
+0.06, 0.035 &
+$n^3$, $n=5,8,10$ &
+per-cell field and its transfer $5\to10$; best affine rule &
+the case\\
+Permutations &
+the four test flows &
+0.06, 0.035 &
+$5^3$, $8\times4\times4$, $4\times4\times8$ and doubled &
+R1$'$, its geometric-mean replacement and 20 permutations; continuous pair &
+R1$'$: training flows\\
+Rules &
+training: S at three $(m,k)$; test: the four test flows and four further flows of S, P &
+0.04, 0.08; test 0.035 to 0.06 &
+training $4^3$, $6\times4\times4$; test as above and doubled &
+R3$'$, R1$'$ with replacements and five permutations; SH, ST, coth; continuous and family pairs; per-case pair (primary meshes) &
+the twelve training cases\\
+\midrule
+Cost &
+S$(1.1,1.75)$ &
+0.05 (2D), 0.06 (3D) &
+$n=16,\dots,256$ (2D); $n=6,\dots,16$ and $24^{\ast}$ (3D) &
+one solve with a uniform pair; rule pipeline with the corrected solve started from the SH solution and from zero &
+\\
+\bottomrule
+\multicolumn{6}{@{}l}{$^{\ast}$\,Designed, not run: admission rule of the cavity reference; fourth deviation (\supp{sup:protocol}).}
+\end{tabular}

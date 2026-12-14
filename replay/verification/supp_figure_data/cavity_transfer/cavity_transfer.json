@@ -1,0 +1,37 @@
+{
+ "case": {
+  "T": 6000000000.0,
+  "dt": 100000000.0,
+  "family": "physical",
+  "geometry": "smooth_cavity",
+  "n": 8,
+  "name": "smooth_cavity_v0_n8",
+  "nu": 0.08,
+  "nx": 8,
+  "ny": 8,
+  "split": "confirmation",
+  "timeout": 900
+ },
+ "errors": {
+  "constant": {
+   "div_difference_L2": 0.22315228740076068,
+   "p_L2": 0.006389232036575915,
+   "p_raw_L2": 0.006420285790170806,
+   "velocity_L2": 0.014957856113485503
+  },
+  "ridge": {
+   "div_difference_L2": 0.22834664550344502,
+   "p_L2": 0.024622595171373832,
+   "p_raw_L2": 0.02505640430190908,
+   "velocity_L2": 0.021503549492149204
+  },
+  "sh": {
+   "div_difference_L2": 0.24140536020339917,
+   "p_L2": 0.06824187890472636,
+   "p_raw_L2": 0.06883146450323183,
+   "velocity_L2": 0.03138926896530373
+  }
+ },
+ "reference": "Computed Q2/Q1 n384, not an exact solution",
+ "selection": "First non-anchor position in frozen input lock, not outcome selection"
+}

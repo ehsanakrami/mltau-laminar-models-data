@@ -1,0 +1,123 @@
+% Verification checks of the open solver and observed pressure orders of the manufactured ladders.
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}L{0.19\linewidth}L{0.47\linewidth}L{0.12\linewidth}R{0.16\linewidth}@{}}
+\caption{Every part of the open solver was compared with an independent computation; the largest discrepancy of
+each check is at the level of rounding, of the finite-difference step or of the quadrature rule. Relative
+discrepancies unless stated; ``before'' marks checks made on the code before the corrections of
+Section~\ref{sup:protocol-deviations} (the corrections do not touch the quantity checked unless stated).}
+\label{tab:solver-verification-checks}\\
+\toprule
+Check & Compared with & Cases & Largest discrepancy\\
+\midrule
+\endfirsthead
+\multicolumn{4}{@{}l}{\small\tablename~\thetable{} (continued)}\\
+\toprule
+Check & Compared with & Cases & Largest discrepancy\\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r@{}}{\small continued on the next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+Regression & errors $e_u$, $e_p$, $\ediv$, $e_1$ of SH and of the pair $(1,1/128)$ stored by the earlier
+three-dimensional study & 12 positions & $2.2\times10^{-16}$\\
+Residual, 2D & symbolic construction: bilinear basis polynomials per cell, Galerkin terms integrated exactly,
+body force from an independent symbolic flow; random states and multipliers, five law variants and the
+consistent residual & 2 meshes & $3.3\times10^{-13}$ (max norm)\\
+Residual, 3D & plain loops over cells, points and basis functions; random states and multipliers, five law
+variants & 2 meshes & $1.1\times10^{-15}$ (max norm)\\
+Laws (before) & 40-digit closed forms, $d=2,3$, $\nu=0.2,0.01,10^{-4}$, isotropic and stretched cells: algebraic
+laws and derivatives & 15 settings & $8.5\times10^{-16}$\\
+ & coth values; coth $s$-derivative of $\tau_{\mathrm M}$ (corrected, item ii) & & $3.8\times10^{-12}$;
+ $7.5\times10^{-7}$\\
+Laws (after) & symbolic closed forms at sampled states: coth values; their $s$-derivatives; algebraic laws &
+4 meshes, 3 $\nu$ & $6.0\times10^{-15}$; $2.8\times10^{-11}$; $7.7\times10^{-16}$\\
+Coth series & symbolic Laurent coefficients; 40-digit values of $\rho$, $\rho+\xi'$, $\rho'/P$ on $0<P\le60$ &
+6004 points & exact; $1.9\times10^{-14}$; $6.1\times10^{-12}$\\
+Production controls & metric law against the metric control; directional coth momentum parameter against
+the directional coth control, 2D, aspect ratios 1, 4, 16 & 4 meshes & $2.2\times10^{-16}$;
+$4.0\times10^{-12}$\\
+Tangent & central differences of the residual, steps $10^{-5}$ and $10^{-6}$, random non-solution states, five
+law variants, 2D and 3D & 20 settings & $1.2\times10^{-9}$\\
+Tangent (before) & as above, also zero-velocity and low-P\'eclet states, stretched cells and the consistent
+residual & 50 settings & $3.5\times10^{-8}$\\
+Adjoint & central differences ($10^{-4}$) of $\log e_u$, $\log e_p$, $\log\ediv$, $\log e_1$ of re-solved
+problems along random directions & 20 settings & $2.0\times10^{-7}$\\
+Adjoint (before) & as above, interior multipliers and multipliers on the bounds (23 and 21 settings) & 44 settings & $1.7\times10^{-7}$\\
+Diagonal tensor & tangent and adjoint as above, three continuity options & 9 settings & $6.9\times10^{-10}$;
+$2.7\times10^{-6}$\\
+Norms (before) & own multilinear evaluation with 12 Gauss points per direction & 5 cases & $7.2\times10^{-15}$\\
+Floors (before) & dense weighted least-squares fits with 12 points per direction & 5 cases &
+$1.9\times10^{-13}$\\
+Floor $\le$ error & Proposition~\ref{prop:weak-form-floor} on random flows, laws, meshes and multiplier fields &
+28 solved of 30; the 20 settings of the test program & holds; largest ratio 0.846 ($u$), 0.577 ($p$)\\
+Flows (before) & divergence and boundary values; gradient, body force and $\nu\Delta\bu$ against fourth-order
+differences; planar S force against an independent symbolic flow & 14 flows & $2.3\times10^{-16}$;
+$6.2\times10^{-9}$ (smooth), $1.4\times10^{-6}$ (layer); $6.1\times10^{-16}$\\
+Uniform pairs (before) & six starts on five cases & 5 cases & $F$ spread $2.0\times10^{-11}$\\
+Per-cell fields (before) & stored field re-solved from the zero start; gradient of the objective, with and without
+the neighbour penalty, against central differences & 3 settings & $3.6\times10^{-11}$; $2.0\times10^{-5}$\\
+Lattice (before) & partition of unity and reproduction of linear functions, $K=2,3,5,9$ & 3 meshes &
+$8.9\times10^{-16}$\\
+Rule trainers & affine and network gradients against central differences (before); one-sided derivative on a
+bound (after) & 4 settings & $1.2\times10^{-5}$; $3.3\times10^{-6}$\\
+Pooled training (after) & serial and two-process evaluation of the same parameter sequence & 3 evaluations & 0\\
+Diagnostics (after) & 3D: the earlier implementation; 2D: first diagnostic against $h|\bu_h|/\nu$,
+$h=(h_xh_y)^{1/2}$ & 1 mesh each & $1.6\times10^{-14}$; $4.4\times10^{-16}$\\
+Galerkin form (after) & $2\nu(\bm\varepsilon(\bu),\bm\varepsilon(\bv))$ against
+$\nu(\nabla\bu,\nabla\bv)+\nu(\nabla\cdot\bu,\nabla\cdot\bv)$ in interior rows & 2 meshes &
+$1.6\times10^{-17}$ (absolute)\\
+\end{longtable}
+
+\begin{table}[!htbp]\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+ & & \multicolumn{4}{c}{2D, $n$: $8\to16\to32\to64\to128$}\\
+\cmidrule(lr){3-6}
+$\nu$ & Law & $8\to16$ & $16\to32$ & $32\to64$ & $64\to128$ \\
+\midrule
+0.05   & SH     & 2.11 & 1.75 & 1.58 & 1.57 \\
+       & ST     & 2.01 & 2.05 & 2.02 & 2.00 \\
+       & metric & 1.79 & 1.90 & 1.87 & 1.80 \\
+       & coth   & 2.36 & 2.19 & 2.06 & 2.01 \\
+       & floor  & 2.06 & 2.02 & 2.00 & 2.00 \\
+0.0125 & SH     & 1.89 & 2.74 & 2.67 & 1.79 \\
+       & ST     & 1.95 & 2.39 & 2.22 & 2.07 \\
+       & metric & 1.83 & 2.06 & 2.02 & 1.98 \\
+       & coth   & 2.18 & 2.78 & 2.50 & 2.17 \\
+\midrule
+ & & \multicolumn{3}{c}{3D, $n$: $4\to8\to12\to16$} & \\
+\cmidrule(lr){3-5}
+$\nu$ & Law & $4\to8$ & $8\to12$ & $12\to16$ & \\
+\midrule
+0.08 & SH     & 1.52 & 1.42 & 1.45 & \\
+     & ST     & 1.89 & 1.95 & 1.97 & \\
+     & metric & 1.53 & 1.79 & 1.83 & \\
+     & coth   & 2.44 & 2.35 & 2.21 & \\
+     & floor  & 2.23 & 2.09 & 2.05 & \\
+0.02 & SH     & 2.11 & 2.19 & 1.92 & \\
+     & ST     & 2.26 & 2.38 & 2.31 & \\
+     & metric & 2.18 & 2.21 & 2.10 & \\
+     & coth   & 2.45 & 2.55 & 2.39 & \\
+\midrule
+ & & \multicolumn{3}{c}{2D, $\nu=0.05$, $n$: $16\to32\to64\to128$} & \\
+\cmidrule(lr){3-5}
+Residual & Law & $16\to32$ & $32\to64$ & $64\to128$ & \\
+\midrule
+vector Laplacian & SH & 1.75 & 1.58 & 1.57 & \\
+                 & ST & 2.05 & 2.02 & 2.00 & \\
+consistent       & SH & 1.94 & 1.91 & 1.87 & \\
+                 & ST & 1.90 & 1.88 & 1.81 & \\
+\bottomrule
+\end{tabular}
+\caption{At the larger viscosity of each set the default loses pressure order on the wall-bounded
+manufactured flow, where ST and coth keep order two, and the difference between SH and ST disappears when the
+exact viscous term is added to the strong residual. Observed orders of the mean-free pressure error $e_p$ between
+successive meshes, all multipliers equal to one, flow S$(1.1,1.75)$ (planar in 2D, brick in 3D); ``floor'' is
+the order of $\underline e_p$, which does not depend on $\nu$. The last block repeats the 2D
+ladder at $\nu=0.05$ with the strong residual of Eq.~\eqref{eq:weak-form-rM} (vector Laplacian) and with the exact
+$\nu\Delta\bu^\star$ subtracted from it (consistent).}
+\label{tab:solver-verification-orders}
+\end{table}

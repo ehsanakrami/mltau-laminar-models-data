@@ -1,0 +1,362 @@
+[
+  {
+    "reference_level": "medium",
+    "quadrature": 4,
+    "case": "dfg20_coarse",
+    "arm": "blind8_2",
+    "area": 0.8941460186662373,
+    "velocity_L2": 0.0008725364114923079,
+    "pressure_raw_L2": 0.00018182477224458292,
+    "pressure_meanfree_L2": 0.0001673908377490745
+  },
+  {
+    "reference_level": "medium",
+    "quadrature": 4,
+    "case": "dfg20_coarse",
+    "arm": "blind8_1",
+    "area": 0.8941460186662373,
+    "velocity_L2": 0.0008754721275323307,
+    "pressure_raw_L2": 0.00018121262453469359,
+    "pressure_meanfree_L2": 0.0001666498630032864
+  },
+  {
+    "reference_level": "medium",
+    "quadrature": 4,
+    "case": "dfg20_coarse",
+    "arm": "blind8_0",
+    "area": 0.8941460186662373,
+    "velocity_L2": 0.0008712767425697768,
+    "pressure_raw_L2": 0.00018200771793921034,
+    "pressure_meanfree_L2": 0.00016764624673503494
+  },
+  {
+    "reference_level": "medium",
+    "quadrature": 4,
+    "case": "dfg20_medium",
+    "arm": "blind8_1",
+    "area": 0.8941460186662373,
+    "velocity_L2": 0.0004181087112769036,
+    "pressure_raw_L2": 0.00018163535905811997,
+    "pressure_meanfree_L2": 0.00017111084939794034
+  },
+  {
+    "reference_level": "medium",
+    "quadrature": 4,
+    "case": "dfg20_medium",
+    "arm": "blind8_2",
+    "area": 0.8941460186662373,
+    "velocity_L2": 0.00041823941701837935,
+    "pressure_raw_L2": 0.00018259562073545045,
+    "pressure_meanfree_L2": 0.00017219420470662527
+  },
+  {
+    "reference_level": "medium",
+    "quadrature": 4,
+    "case": "dfg20_medium",
+    "arm": "blind8_0",
+    "area": 0.8941460186662373,
+    "velocity_L2": 0.000418364039063503,
+    "pressure_raw_L2": 0.00018292317344209734,
+    "pressure_meanfree_L2": 0.00017256717366771412
+  },
+  {
+    "reference_level": "medium",
+    "quadrature": 4,
+    "case": "dfg20_fine",
+    "arm": "blind8_1",
+    "area": 0.8941460186662373,
+    "velocity_L2": 0.00031692169484415927,
+    "pressure_raw_L2": 0.00022059358992655568,
+    "pressure_meanfree_L2": 0.00021377893675914256
+  },
+  {
+    "reference_level": "medium",
+    "quadrature": 4,
+    "case": "dfg20_fine",
+    "arm": "blind8_0",
+    "area": 0.8941460186662373,
+    "velocity_L2": 0.0003177759126431617,
+    "pressure_raw_L2": 0.0002214519401634958,
+    "pressure_meanfree_L2": 0.00021468875447553632
+  },
+  {
+    "reference_level": "medium",
+    "quadrature": 4,
+    "case": "dfg20_fine",
+    "arm": "blind8_2",
+    "area": 0.8941460186662373,
+    "velocity_L2": 0.0003174813506501852,
+    "pressure_raw_L2": 0.00022128025442354372,
+    "pressure_meanfree_L2": 0.00021450999996482117
+  },
+  {
+    "reference_level": "medium",
+    "quadrature": 6,
+    "case": "dfg20_coarse",
+    "arm": "blind8_2",
+    "area": 0.8941460186662372,
+    "velocity_L2": 0.0008740199782914699,
+    "pressure_raw_L2": 0.00018224355934880933,
+    "pressure_meanfree_L2": 0.00016787516221465835
+  },
+  {
+    "reference_level": "medium",
+    "quadrature": 6,
+    "case": "dfg20_coarse",
+    "arm": "blind8_1",
+    "area": 0.8941460186662372,
+    "velocity_L2": 0.0008769446949978439,
+    "pressure_raw_L2": 0.00018162535184852195,
+    "pressure_meanfree_L2": 0.00016712803638319315
+  },
+  {
+    "reference_level": "medium",
+    "quadrature": 6,
+    "case": "dfg20_coarse",
+    "arm": "blind8_0",
+    "area": 0.8941460186662372,
+    "velocity_L2": 0.0008727663808647177,
+    "pressure_raw_L2": 0.0001824289432358358,
+    "pressure_meanfree_L2": 0.00016813300592781325
+  },
+  {
+    "reference_level": "medium",
+    "quadrature": 6,
+    "case": "dfg20_medium",
+    "arm": "blind8_1",
+    "area": 0.8941460186662372,
+    "velocity_L2": 0.00041810871135192625,
+    "pressure_raw_L2": 0.00018163535905892152,
+    "pressure_meanfree_L2": 0.00017111084939879198
+  },
+  {
+    "reference_level": "medium",
+    "quadrature": 6,
+    "case": "dfg20_medium",
+    "arm": "blind8_2",
+    "area": 0.8941460186662372,
+    "velocity_L2": 0.0004182394170933922,
+    "pressure_raw_L2": 0.00018259562073625146,
+    "pressure_meanfree_L2": 0.00017219420470747555
+  },
+  {
+    "reference_level": "medium",
+    "quadrature": 6,
+    "case": "dfg20_medium",
+    "arm": "blind8_0",
+    "area": 0.8941460186662372,
+    "velocity_L2": 0.00041836403913850755,
+    "pressure_raw_L2": 0.00018292317344289854,
+    "pressure_meanfree_L2": 0.000172567173668564
+  },
+  {
+    "reference_level": "medium",
+    "quadrature": 6,
+    "case": "dfg20_fine",
+    "arm": "blind8_1",
+    "area": 0.8941460186662372,
+    "velocity_L2": 0.00032399632137347287,
+    "pressure_raw_L2": 0.0002241466143995937,
+    "pressure_meanfree_L2": 0.00021750707032492313
+  },
+  {
+    "reference_level": "medium",
+    "quadrature": 6,
+    "case": "dfg20_fine",
+    "arm": "blind8_0",
+    "area": 0.8941460186662372,
+    "velocity_L2": 0.0003248004248627895,
+    "pressure_raw_L2": 0.00022500478100295112,
+    "pressure_meanfree_L2": 0.0002184159310856984
+  },
+  {
+    "reference_level": "medium",
+    "quadrature": 6,
+    "case": "dfg20_fine",
+    "arm": "blind8_2",
+    "area": 0.8941460186662372,
+    "velocity_L2": 0.00032451363199917095,
+    "pressure_raw_L2": 0.00022483780800696554,
+    "pressure_meanfree_L2": 0.00021824194438544676
+  },
+  {
+    "reference_level": "fine",
+    "quadrature": 4,
+    "case": "dfg20_coarse",
+    "arm": "blind8_2",
+    "area": 0.8941460183847906,
+    "velocity_L2": 0.0009005823441867439,
+    "pressure_raw_L2": 0.00016451176828568997,
+    "pressure_meanfree_L2": 0.00016395713448224216
+  },
+  {
+    "reference_level": "fine",
+    "quadrature": 4,
+    "case": "dfg20_coarse",
+    "arm": "blind8_1",
+    "area": 0.8941460183847906,
+    "velocity_L2": 0.0009035152652839267,
+    "pressure_raw_L2": 0.00016378693568476374,
+    "pressure_meanfree_L2": 0.00016321495353006511
+  },
+  {
+    "reference_level": "fine",
+    "quadrature": 4,
+    "case": "dfg20_coarse",
+    "arm": "blind8_0",
+    "area": 0.8941460183847906,
+    "velocity_L2": 0.0008993378958246074,
+    "pressure_raw_L2": 0.00016475229688515892,
+    "pressure_meanfree_L2": 0.00016420947499204335
+  },
+  {
+    "reference_level": "fine",
+    "quadrature": 4,
+    "case": "dfg20_medium",
+    "arm": "blind8_1",
+    "area": 0.8941460183847906,
+    "velocity_L2": 0.00046807733078026566,
+    "pressure_raw_L2": 0.00016475851870042388,
+    "pressure_meanfree_L2": 0.00016472043839420335
+  },
+  {
+    "reference_level": "fine",
+    "quadrature": 4,
+    "case": "dfg20_medium",
+    "arm": "blind8_2",
+    "area": 0.8941460183847906,
+    "velocity_L2": 0.00046818034711232446,
+    "pressure_raw_L2": 0.0001658486564287755,
+    "pressure_meanfree_L2": 0.0001658146197671178
+  },
+  {
+    "reference_level": "fine",
+    "quadrature": 4,
+    "case": "dfg20_medium",
+    "arm": "blind8_0",
+    "area": 0.8941460183847906,
+    "velocity_L2": 0.0004682934261843429,
+    "pressure_raw_L2": 0.00016622298293363558,
+    "pressure_meanfree_L2": 0.0001661904839028996
+  },
+  {
+    "reference_level": "fine",
+    "quadrature": 4,
+    "case": "dfg20_fine",
+    "arm": "blind8_1",
+    "area": 0.8941460183847906,
+    "velocity_L2": 0.00037913743118380056,
+    "pressure_raw_L2": 0.00020905445470023037,
+    "pressure_meanfree_L2": 0.00020902985966481813
+  },
+  {
+    "reference_level": "fine",
+    "quadrature": 4,
+    "case": "dfg20_fine",
+    "arm": "blind8_0",
+    "area": 0.8941460183847906,
+    "velocity_L2": 0.0003798709675013074,
+    "pressure_raw_L2": 0.0002099709196393293,
+    "pressure_meanfree_L2": 0.00020994489406751294
+  },
+  {
+    "reference_level": "fine",
+    "quadrature": 4,
+    "case": "dfg20_fine",
+    "arm": "blind8_2",
+    "area": 0.8941460183847906,
+    "velocity_L2": 0.00037961674568645154,
+    "pressure_raw_L2": 0.00020979361907979372,
+    "pressure_meanfree_L2": 0.000209767696268961
+  },
+  {
+    "reference_level": "fine",
+    "quadrature": 6,
+    "case": "dfg20_coarse",
+    "arm": "blind8_2",
+    "area": 0.8941460183847905,
+    "velocity_L2": 0.0009006991941718619,
+    "pressure_raw_L2": 0.00016460644014950363,
+    "pressure_meanfree_L2": 0.00016405010629147335
+  },
+  {
+    "reference_level": "fine",
+    "quadrature": 6,
+    "case": "dfg20_coarse",
+    "arm": "blind8_1",
+    "area": 0.8941460183847905,
+    "velocity_L2": 0.000903631134240974,
+    "pressure_raw_L2": 0.00016387935231950478,
+    "pressure_meanfree_L2": 0.0001633056660797565
+  },
+  {
+    "reference_level": "fine",
+    "quadrature": 6,
+    "case": "dfg20_coarse",
+    "arm": "blind8_0",
+    "area": 0.8941460183847905,
+    "velocity_L2": 0.0008994554308206394,
+    "pressure_raw_L2": 0.00016484800306907436,
+    "pressure_meanfree_L2": 0.00016430348840163785
+  },
+  {
+    "reference_level": "fine",
+    "quadrature": 6,
+    "case": "dfg20_medium",
+    "arm": "blind8_1",
+    "area": 0.8941460183847905,
+    "velocity_L2": 0.0004704174273850559,
+    "pressure_raw_L2": 0.00016612973820991753,
+    "pressure_meanfree_L2": 0.00016609209849552988
+  },
+  {
+    "reference_level": "fine",
+    "quadrature": 6,
+    "case": "dfg20_medium",
+    "arm": "blind8_2",
+    "area": 0.8941460183847905,
+    "velocity_L2": 0.0004705186247934675,
+    "pressure_raw_L2": 0.00016723198177617734,
+    "pressure_meanfree_L2": 0.0001671983445863968
+  },
+  {
+    "reference_level": "fine",
+    "quadrature": 6,
+    "case": "dfg20_medium",
+    "arm": "blind8_0",
+    "area": 0.8941460183847905,
+    "velocity_L2": 0.00047063482356824056,
+    "pressure_raw_L2": 0.00016761078753691925,
+    "pressure_meanfree_L2": 0.00016757867132318865
+  },
+  {
+    "reference_level": "fine",
+    "quadrature": 6,
+    "case": "dfg20_fine",
+    "arm": "blind8_1",
+    "area": 0.8941460183847905,
+    "velocity_L2": 0.0003791374311841064,
+    "pressure_raw_L2": 0.00020905445470024495,
+    "pressure_meanfree_L2": 0.0002090298596648329
+  },
+  {
+    "reference_level": "fine",
+    "quadrature": 6,
+    "case": "dfg20_fine",
+    "arm": "blind8_0",
+    "area": 0.8941460183847905,
+    "velocity_L2": 0.0003798709675016129,
+    "pressure_raw_L2": 0.00020997091963934438,
+    "pressure_meanfree_L2": 0.00020994489406752845
+  },
+  {
+    "reference_level": "fine",
+    "quadrature": 6,
+    "case": "dfg20_fine",
+    "arm": "blind8_2",
+    "area": 0.8941460183847905,
+    "velocity_L2": 0.0003796167456867579,
+    "pressure_raw_L2": 0.00020979361907980847,
+    "pressure_meanfree_L2": 0.00020976769626897566
+  }
+]

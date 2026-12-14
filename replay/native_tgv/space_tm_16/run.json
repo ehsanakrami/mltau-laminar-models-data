@@ -1,0 +1,16 @@
+{
+  "case": "space_tm_16",
+  "model": "tm",
+  "n": 16,
+  "dt": 0.000625,
+  "end": 0.05,
+  "returncode": 0,
+  "expected_steps": 80,
+  "stop_records": 80,
+  "accepted": 80,
+  "terminal": true,
+  "wall_seconds": 3.6276545239961706,
+  "core": 1,
+  "config_sha256": "f3db05a7b6c79f78673b69dbcf02f0441dbe7893aaddc8dead344eb48fc8fa98",
+  "solution_sha256": "babd3a273f146f1e2458f5e81f49a2bd72292642a051bbdd72eae8465db284e4"
+}

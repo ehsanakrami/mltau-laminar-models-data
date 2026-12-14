@@ -1,0 +1,13 @@
+{
+ "note": "Launch facts of the rule study that the record files themselves do not hold, transcribed from the run ledger kept during the study.",
+ "2d": {
+  "date": "2026-12-13",
+  "command": "python3 run_x4.py results/x4/2d --set 2d --stage all --workers 8",
+  "workers": 8
+ },
+ "3d": {
+  "date": "2026-12-13",
+  "command": "python3 run_x4.py results/x4/3d --set 3d --stage all --workers 6",
+  "workers": 6
+ }
+}

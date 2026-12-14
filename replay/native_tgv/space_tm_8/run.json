@@ -1,0 +1,16 @@
+{
+  "case": "space_tm_8",
+  "model": "tm",
+  "n": 8,
+  "dt": 0.000625,
+  "end": 0.05,
+  "returncode": 1,
+  "expected_steps": 80,
+  "stop_records": 17,
+  "accepted": 16,
+  "terminal": false,
+  "wall_seconds": 0.5664187279980979,
+  "core": 0,
+  "config_sha256": "d61f3959feeca77e6d030097407517104ada904b8077accf288e7ee22920c89f",
+  "solution_sha256": "83a1d07af1eb3b30335033f4758005e1006c0c89ca4a6c2a0542a5afff00920e"
+}

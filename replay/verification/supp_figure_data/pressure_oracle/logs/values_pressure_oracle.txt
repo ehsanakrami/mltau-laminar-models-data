@@ -1,0 +1,26 @@
+sh                     e_u 8.6121384471e-03 (archived 8.6121384471e-03) e_p 4.1895206037e-03 (archived 4.1895206037e-03) e_div 1.668086e-01 c range None..None
+global_pressure_r6     e_u 5.7377120803e-03 (archived 5.7377120803e-03) e_p 3.7138982812e-03 (archived 3.7138982812e-03) e_div 1.668357e-01 c range 0.310464453018371..0.310464453018371
+local_velocity_i5_b0   e_u 3.8011106238e-03 (archived 3.8011106238e-03) e_p 4.1518845868e-03 (archived 4.1518845868e-03) e_div 1.714531e-01 c range 0.03017214758240228..5.005738612083512
+local_pressure_i24_b1  e_u 3.2276296467e-03 (archived 3.2276296467e-03) e_p 1.2477633844e-03 (archived 1.2477633844e-03) e_div 1.700881e-01 c range 0.015452086544852882..59.999999999999986
+former 300^2 ranges reproduced: speed max 1.004692419663, pressure [-0.419035240879, 0.610668213723], velocity-error max 1.935318078928e-02
+ratios to SH (e_u, e_p): sh 1.0000, 1.0000; global_pressure_r6 0.6662, 0.8865; local_velocity_i5_b0 0.4414, 0.9910; local_pressure_i24_b1 0.3748, 0.2978
+row u: exact range [0.000000, 0.999980]; error scale 0..1.928499e-02; per arm max sh 1.928499e-02, global_pressure_r6 1.353050e-02, local_velocity_i5_b0 1.167468e-02, local_pressure_i24_b1 1.228521e-02
+row p: exact range [-0.405246, 0.594715]; error scale 0..2.592032e-02; per arm max sh 1.595295e-02, global_pressure_r6 1.561019e-02, local_velocity_i5_b0 2.592032e-02, local_pressure_i24_b1 7.371893e-03
+exact pressure mean 0.405284734569; |p* - pbar*| max on display grid 0.594715
+[supp_pressure_oracle_mms_errors.pdf] compacted: fonts subset (CFF), 10 field rasters JPEG q90, metadata removed
+[supp_pressure_oracle_mms_errors] file figures/elev_20261213/supp_pressure_oracle_mms_errors.pdf size 185.6 kB sha256 5ede6ac72e35b394e073e63b768ead8af55d1a5697b2c2792bf8c36ca5528ee4
+[supp_pressure_oracle_mms_errors] pdffonts:
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+LVRMDJ+LMRoman8-Regular              Type 1C           WinAnsi          yes yes no      10  0
+WDMEXB+LMMathItalic9-Regular         Type 1C           Custom           yes yes no      12  0
+FPNNSS+LMRoman9-Regular              Type 1C           WinAnsi          yes yes no      14  0
+FAECPS+LMMathItalic8-Regular         Type 1C           Custom           yes yes no      17  0
+OHQNJR+LMRoman7-Regular              Type 1C           WinAnsi          yes yes no      19  0
+YVQHSM+LMMathItalic7-Regular         Type 1C           Custom           yes yes no      21  0
+HRSDJP+LMRoman8-Regular              Type 1C           WinAnsi          yes yes no      23  0
+FTGDWO+LMRoman9-Regular              Type 1C           Custom           yes yes no      26  0
+VQUKIL+LMMathSymbols9-Regular        Type 1C           Custom           yes yes no      31  0
+BHDLCM+LMMathItalic10-Bold           Type 1C           WinAnsi          yes yes no      33  0
+VQCGCZ+LMMathSymbols7-Regular        Type 1C           Custom           yes yes no      35  0
+

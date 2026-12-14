@@ -1,0 +1,66 @@
+% Taylor-Green rows of the external-flow arms of ML-S; values as archived.
+{\small\setlength{\tabcolsep}{4pt}
+\begin{longtable}{llrrrrr}
+\caption{Every arm of the external Taylor--Green test of ML-S. Errors are
+absolute norms of the velocity error $e_u$, the mean-free pressure error $e_p$
+and the divergence $\ediv$ at $T=0.1$; Fine $=1$ denotes the halved time step
+($\Delta t=0.0005$ instead of $0.001$). $\alpha$ is the weight of the learned
+correction kept by the ML-S backoff (1: full field; 0.25 and 0.5: damped
+fields).}
+\label{tab:supp-external-flow-arms}\\
+\toprule
+$\nu$, $n$ & Arm & Fine & $e_u$ & $e_p$ & $\ediv$ & $\alpha$\\\midrule
+\endfirsthead
+\multicolumn{7}{l}{Table \thetable{} (continued)}\\
+\toprule
+$\nu$, $n$ & Arm & Fine & $e_u$ & $e_p$ & $\ediv$ & $\alpha$\\\midrule
+\endhead
+0.01, 24 & SH & 0 & $5.708\times10^{-2}$ & $3.622\times10^{-2}$ & $2.848\times10^{-1}$ & --\\
+0.01, 24 & coth & 0 & $8.422\times10^{-3}$ & $5.575\times10^{-3}$ & $3.082\times10^{-1}$ & --\\
+0.01, 24 & metric & 0 & $1.446\times10^{-2}$ & $9.448\times10^{-3}$ & $3.052\times10^{-1}$ & --\\
+0.01, 24 & dir. coth & 0 & $8.422\times10^{-3}$ & $5.575\times10^{-3}$ & $3.082\times10^{-1}$ & --\\
+0.01, 24 & $c=1/16$ & 0 & $1.130\times10^{-2}$ & $7.426\times10^{-3}$ & $3.068\times10^{-1}$ & --\\
+0.01, 24 & ML-S & 0 & $4.216\times10^{-2}$ & $2.934\times10^{-2}$ & $3.410\times10^{-1}$ & 0.5\\
+0.01, 24 & SH & 1 & $1.025\times10^{-1}$ & $6.218\times10^{-2}$ & $2.631\times10^{-1}$ & --\\
+0.01, 24 & coth & 1 & $8.416\times10^{-3}$ & $5.607\times10^{-3}$ & $3.082\times10^{-1}$ & --\\
+0.01, 24 & metric & 1 & $2.067\times10^{-2}$ & $1.339\times10^{-2}$ & $3.022\times10^{-1}$ & --\\
+0.01, 24 & dir. coth & 1 & $8.416\times10^{-3}$ & $5.607\times10^{-3}$ & $3.082\times10^{-1}$ & --\\
+0.01, 24 & $c=1/16$ & 1 & $1.441\times10^{-2}$ & $9.386\times10^{-3}$ & $3.053\times10^{-1}$ & --\\
+0.01, 24 & ML-S & 1 & $6.703\times10^{-2}$ & $5.154\times10^{-2}$ & $2.993\times10^{-1}$ & 0.25\\
+0.01, 48 & SH & 0 & $5.204\times10^{-3}$ & $3.382\times10^{-3}$ & $1.541\times10^{-1}$ & --\\
+0.01, 48 & coth & 0 & $2.077\times10^{-3}$ & $1.332\times10^{-3}$ & $1.549\times10^{-1}$ & --\\
+0.01, 48 & metric & 0 & $2.477\times10^{-3}$ & $1.593\times10^{-3}$ & $1.548\times10^{-1}$ & --\\
+0.01, 48 & dir. coth & 0 & $2.077\times10^{-3}$ & $1.332\times10^{-3}$ & $1.549\times10^{-1}$ & --\\
+0.01, 48 & $c=1/16$ & 0 & $2.252\times10^{-3}$ & $1.511\times10^{-3}$ & $1.548\times10^{-1}$ & --\\
+0.01, 48 & ML-S & 0 & $8.565\times10^{-3}$ & $6.561\times10^{-3}$ & $1.675\times10^{-1}$ & 1.0\\
+0.01, 48 & SH & 1 & $8.361\times10^{-3}$ & $5.453\times10^{-3}$ & $1.534\times10^{-1}$ & --\\
+0.01, 48 & coth & 1 & $2.076\times10^{-3}$ & $1.368\times10^{-3}$ & $1.549\times10^{-1}$ & --\\
+0.01, 48 & metric & 1 & $2.851\times10^{-3}$ & $1.863\times10^{-3}$ & $1.547\times10^{-1}$ & --\\
+0.01, 48 & dir. coth & 1 & $2.076\times10^{-3}$ & $1.368\times10^{-3}$ & $1.549\times10^{-1}$ & --\\
+0.01, 48 & $c=1/16$ & 1 & $2.446\times10^{-3}$ & $1.636\times10^{-3}$ & $1.548\times10^{-1}$ & --\\
+0.01, 48 & ML-S & 1 & $1.321\times10^{-2}$ & $9.868\times10^{-3}$ & $1.781\times10^{-1}$ & 1.0\\
+0.05, 24 & SH & 0 & $4.284\times10^{-2}$ & $1.967\times10^{-2}$ & $2.071\times10^{-1}$ & --\\
+0.05, 24 & coth & 0 & $7.243\times10^{-3}$ & $3.302\times10^{-3}$ & $2.242\times10^{-1}$ & --\\
+0.05, 24 & metric & 0 & $1.227\times10^{-2}$ & $5.682\times10^{-3}$ & $2.217\times10^{-1}$ & --\\
+0.05, 24 & dir. coth & 0 & $7.243\times10^{-3}$ & $3.302\times10^{-3}$ & $2.242\times10^{-1}$ & --\\
+0.05, 24 & $c=1/16$ & 0 & $9.482\times10^{-3}$ & $4.507\times10^{-3}$ & $2.231\times10^{-1}$ & --\\
+0.05, 24 & ML-S & 0 & $1.777\times10^{-2}$ & $2.583\times10^{-2}$ & $2.374\times10^{-1}$ & 1.0\\
+0.05, 24 & SH & 1 & $7.582\times10^{-2}$ & $3.346\times10^{-2}$ & $1.913\times10^{-1}$ & --\\
+0.05, 24 & coth & 1 & $7.246\times10^{-3}$ & $3.399\times10^{-3}$ & $2.242\times10^{-1}$ & --\\
+0.05, 24 & metric & 1 & $1.657\times10^{-2}$ & $7.732\times10^{-3}$ & $2.197\times10^{-1}$ & --\\
+0.05, 24 & dir. coth & 1 & $7.246\times10^{-3}$ & $3.399\times10^{-3}$ & $2.242\times10^{-1}$ & --\\
+0.05, 24 & $c=1/16$ & 1 & $1.176\times10^{-2}$ & $5.559\times10^{-3}$ & $2.220\times10^{-1}$ & --\\
+0.05, 24 & ML-S & 1 & $4.146\times10^{-2}$ & $3.045\times10^{-2}$ & $2.150\times10^{-1}$ & 0.25\\
+0.05, 48 & SH & 0 & $4.162\times10^{-3}$ & $1.815\times10^{-3}$ & $1.123\times10^{-1}$ & --\\
+0.05, 48 & coth & 0 & $1.808\times10^{-3}$ & $7.139\times10^{-4}$ & $1.129\times10^{-1}$ & --\\
+0.05, 48 & metric & 0 & $2.431\times10^{-3}$ & $1.079\times10^{-3}$ & $1.127\times10^{-1}$ & --\\
+0.05, 48 & dir. coth & 0 & $1.808\times10^{-3}$ & $7.139\times10^{-4}$ & $1.129\times10^{-1}$ & --\\
+0.05, 48 & $c=1/16$ & 0 & $1.950\times10^{-3}$ & $9.353\times10^{-4}$ & $1.128\times10^{-1}$ & --\\
+0.05, 48 & ML-S & 0 & $4.383\times10^{-3}$ & $1.079\times10^{-2}$ & $1.156\times10^{-1}$ & 1.0\\
+0.05, 48 & SH & 1 & $6.441\times10^{-3}$ & $2.981\times10^{-3}$ & $1.118\times10^{-1}$ & --\\
+0.05, 48 & coth & 1 & $1.813\times10^{-3}$ & $7.871\times10^{-4}$ & $1.129\times10^{-1}$ & --\\
+0.05, 48 & metric & 1 & $2.609\times10^{-3}$ & $1.183\times10^{-3}$ & $1.127\times10^{-1}$ & --\\
+0.05, 48 & dir. coth & 1 & $1.813\times10^{-3}$ & $7.871\times10^{-4}$ & $1.129\times10^{-1}$ & --\\
+0.05, 48 & $c=1/16$ & 1 & $2.096\times10^{-3}$ & $1.009\times10^{-3}$ & $1.128\times10^{-1}$ & --\\
+0.05, 48 & ML-S & 1 & $6.387\times10^{-3}$ & $1.277\times10^{-2}$ & $1.175\times10^{-1}$ & 1.0\\
+\bottomrule\end{longtable}}

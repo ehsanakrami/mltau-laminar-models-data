@@ -1,0 +1,41 @@
+40 cases to do, 0 done
+1 40 ["test", "i", ["planar", "S", 1.1, 1.75], 0.05, [16, 16]] largest field change 4.34e-05 0.0
+2 40 ["test", "i", ["planar", "S", 1.1, 1.75], 0.05, [32, 32]] largest field change 4.76e-05 0.0
+3 40 ["test", "i", ["planar", "S", 1.1, 1.75], 0.0125, [16, 16]] largest field change 1.31e-04 0.0
+4 40 ["test", "i", ["planar", "S", 1.1, 1.75], 0.05, [48, 48]] largest field change 3.92e-05 0.0
+5 40 ["test", "i", ["planar", "S", 1.6, 2.25], 0.05, [16, 16]] largest field change 3.07e-05 0.0
+6 40 ["test", "i", ["planar", "S", 1.1, 1.75], 0.0125, [32, 32]] largest field change 7.26e-05 0.0
+7 40 ["test", "i", ["planar", "S", 1.6, 2.25], 0.05, [32, 32]] largest field change 4.84e-05 0.0
+8 40 ["test", "i", ["planar", "S", 1.6, 2.25], 0.0125, [16, 16]] largest field change 1.10e-04 0.0
+9 40 ["test", "i", ["planar", "S", 1.6, 2.25], 0.0125, [32, 32]] largest field change 7.44e-05 0.0
+10 40 ["test", "i", ["planar", "S", 1.1, 1.75], 0.0125, [48, 48]] largest field change 5.97e-05 0.1
+11 40 ["test", "i", ["planar", "S", 1.6, 2.25], 0.0125, [48, 48]] largest field change 6.03e-05 0.0
+12 40 ["test", "i", ["planar", "S", 1.6, 2.25], 0.05, [48, 48]] largest field change 3.90e-05 0.0
+13 40 ["test", "i", ["planar", "P", 1.1, 1.75], 0.05, [16, 16]] largest field change 4.32e-05 0.0
+14 40 ["test", "i", ["planar", "P", 1.1, 1.75], 0.05, [32, 32]] largest field change 4.95e-05 0.0
+15 40 ["test", "i", ["planar", "P", 1.1, 1.75], 0.0125, [32, 32]] largest field change 6.61e-05 0.0
+16 40 ["test", "i", ["planar", "P", 1.1, 1.75], 0.0125, [16, 16]] largest field change 1.01e-04 0.0
+17 40 ["test", "i", ["planar", "P", 1.1, 1.75], 0.0125, [48, 48]] largest field change 5.57e-05 0.0
+18 40 ["test", "i", ["planar", "P", 1.1, 1.75], 0.05, [48, 48]] largest field change 4.28e-05 0.0
+19 40 ["test", "i", ["planar", "P", 1.6, 2.25], 0.05, [16, 16]] largest field change 2.77e-05 0.0
+20 40 ["test", "i", ["planar", "P", 1.6, 2.25], 0.05, [32, 32]] largest field change 4.98e-05 0.0
+21 40 ["test", "i", ["planar", "P", 1.6, 2.25], 0.0125, [16, 16]] largest field change 1.20e-04 0.0
+22 40 ["test", "i", ["planar", "P", 1.6, 2.25], 0.0125, [32, 32]] largest field change 6.48e-05 0.0
+23 40 ["test", "ii", ["layer", 4.0, 1.5], 0.05, [16, 16]] largest field change 4.77e-05 0.0
+24 40 ["test", "i", ["planar", "P", 1.6, 2.25], 0.05, [48, 48]] largest field change 4.27e-05 0.0
+25 40 ["test", "ii", ["layer", 4.0, 1.5], 0.05, [32, 32]] largest field change 4.83e-05 0.0
+26 40 ["test", "ii", ["layer", 4.0, 1.5], 0.0125, [16, 16]] largest field change 1.15e-04 0.0
+27 40 ["test", "ii", ["layer", 4.0, 1.5], 0.0125, [32, 32]] largest field change 1.14e-04 0.0
+28 40 ["test", "i", ["planar", "P", 1.6, 2.25], 0.0125, [48, 48]] largest field change 5.89e-05 0.1
+29 40 ["test", "ii", ["layer", 4.0, 1.5], 0.0125, [48, 48]] largest field change 1.13e-04 0.0
+30 40 ["test", "ii", ["layer", 8.0, 1.0], 0.05, [16, 16]] largest field change 4.31e-05 0.0
+31 40 ["test", "ii", ["layer", 4.0, 1.5], 0.05, [48, 48]] largest field change 5.12e-05 0.0
+32 40 ["test", "ii", ["layer", 8.0, 1.0], 0.05, [32, 32]] largest field change 5.23e-05 0.0
+33 40 ["test", "ii", ["layer", 8.0, 1.0], 0.0125, [16, 16]] largest field change 1.14e-04 0.0
+34 40 ["test", "ii", ["layer", 8.0, 1.0], 0.0125, [32, 32]] largest field change 1.26e-04 0.0
+35 40 ["test", "ii", ["layer", 8.0, 1.0], 0.0125, [48, 48]] largest field change 9.27e-05 0.0
+36 40 ["test", "ii", ["layer", 8.0, 1.0], 0.05, [48, 48]] largest field change 4.30e-05 0.1
+37 40 ["test", "iii", ["planar", "S", 1.1, 1.75], 0.05, [128, 8]] largest field change 6.24e+00 34.8
+38 40 ["test", "iii", ["planar", "S", 1.1, 1.75], 0.05, [64, 16]] largest field change 6.24e+00 37.3
+39 40 ["test", "iii", ["planar", "P", 1.6, 2.25], 0.05, [64, 16]] largest field change 6.24e+00 38.6
+40 40 ["test", "iii", ["planar", "P", 1.6, 2.25], 0.05, [128, 8]] largest field change 6.24e+00 31.1

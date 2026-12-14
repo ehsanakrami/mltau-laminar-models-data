@@ -1,0 +1,1350 @@
+{
+ "meta": {
+  "file": "R3.npz",
+  "kind": "linear",
+  "sha256": "98e4e5c8dc36d50ccb8bf11a69004a28fba623e41dc206e7eae178baf81560c8",
+  "comparators": "stored",
+  "starts": "deployable",
+  "name": "R3",
+  "cases": 42,
+  "failed_cases": 4,
+  "complete": false,
+  "status": {
+   "rule not applied": 4,
+   "ok": 38
+  },
+  "default_vs_stored": "0.0e+00",
+  "default_failed": 4,
+  "seconds_default": 13.366548160728758,
+  "seconds_rule": 0.048444271087646484,
+  "seconds_cases": 152.73533391952515
+ },
+ "criterion": "'beats X' = paired geometric means of e_u and e_p over X both below 1 - 1e-9; 'gain is placement' only if the rule beats the family pair, its own geometric-mean replacement and its own permutations (all five per case pooled). Joint wins follow the article (strict inequalities): on a field that is uniform up to rounding they count rounding differences.",
+ "scopes": {
+  "i": {
+   "cases": 24,
+   "converged_cases": 24,
+   "failed_cases": 0,
+   "complete": true,
+   "rows": {
+    "rule vs SH": {
+     "n": 24,
+     "gm": {
+      "u": 0.6846406399749998,
+      "p": 0.28214173032384254,
+      "d": 1.006697128618085,
+      "H1": 0.9917154317488996
+     },
+     "wins_strict": [
+      24,
+      0
+     ],
+     "wins_margin": [
+      24,
+      0
+     ]
+    },
+    "rule vs coth": {
+     "n": 24,
+     "gm": {
+      "u": 1.0896037719794702,
+      "p": 0.6927567526165113,
+      "d": 1.0075937823063006,
+      "H1": 1.0028166583345708
+     },
+     "wins_strict": [
+      2,
+      0
+     ],
+     "wins_margin": [
+      2,
+      0
+     ]
+    },
+    "rule vs family_pair": {
+     "n": 24,
+     "gm": {
+      "u": 1.0968526683533304,
+      "p": 0.7560877566496036,
+      "d": 1.0048899611284499,
+      "H1": 1.0032826293635493
+     },
+     "wins_strict": [
+      0,
+      0
+     ],
+     "wins_margin": [
+      0,
+      0
+     ]
+    },
+    "rule vs percase_pair": {
+     "n": 24,
+     "gm": {
+      "u": 1.1102050523936595,
+      "p": 0.7755086098703142,
+      "d": 1.0041950235719894,
+      "H1": 1.0031476284220204
+     },
+     "wins_strict": [
+      1,
+      0
+     ],
+     "wins_margin": [
+      0,
+      0
+     ]
+    },
+    "replacement vs SH": {
+     "n": 24,
+     "gm": {
+      "u": 0.6655228605858384,
+      "p": 0.38673420009452364,
+      "d": 1.0035852255176676,
+      "H1": 0.9894539433482601
+     },
+     "wins_strict": [
+      24,
+      0
+     ],
+     "wins_margin": [
+      24,
+      0
+     ]
+    },
+    "replacement vs coth": {
+     "n": 24,
+     "gm": {
+      "u": 1.0591778765271318,
+      "p": 0.949567893681363,
+      "d": 1.0044791074691681,
+      "H1": 1.000529854914771
+     },
+     "wins_strict": [
+      4,
+      9
+     ],
+     "wins_margin": [
+      1,
+      4
+     ]
+    },
+    "replacement vs family_pair": {
+     "n": 24,
+     "gm": {
+      "u": 1.0662243560510434,
+      "p": 1.0363762688827511,
+      "d": 1.0017836443458576,
+      "H1": 1.000994763352563
+     },
+     "wins_strict": [
+      0,
+      16
+     ],
+     "wins_margin": [
+      0,
+      3
+     ]
+    },
+    "replacement vs percase_pair": {
+     "n": 24,
+     "gm": {
+      "u": 1.0792038905736874,
+      "p": 1.0629966065649645,
+      "d": 1.001090854981018,
+      "H1": 1.000860070264531
+     },
+     "wins_strict": [
+      0,
+      14
+     ],
+     "wins_margin": [
+      0,
+      2
+     ]
+    },
+    "permutations vs family_pair": {
+     "n": 120,
+     "gm": {
+      "u": 1.102176351828651,
+      "p": 1.447123075129674,
+      "d": 1.029285881674655,
+      "H1": 1.00827859330854
+     },
+     "wins_strict": [
+      0,
+      115
+     ],
+     "wins_margin": [
+      0,
+      49
+     ]
+    },
+    "permutations vs SH": {
+     "n": 120,
+     "gm": {
+      "u": 0.6879636113883251,
+      "p": 0.5400084908369482,
+      "d": 1.031136922141627,
+      "H1": 0.9966537954718432
+     },
+     "wins_strict": [
+      120,
+      0
+     ],
+     "wins_margin": [
+      120,
+      0
+     ]
+    },
+    "rule vs replacement": {
+     "n": 24,
+     "gm": {
+      "u": 1.0287259544658354,
+      "p": 0.7295494690019213,
+      "d": 1.0031007860830277,
+      "H1": 1.0022855923874403
+     },
+     "wins_strict": [
+      8,
+      0
+     ],
+     "wins_margin": [
+      1,
+      0
+     ]
+    },
+    "rule vs permutations": {
+     "n": 120,
+     "gm": {
+      "u": 0.9951698442209471,
+      "p": 0.5224764704839302,
+      "d": 0.9762982073488535,
+      "H1": 0.9950450560210774
+     },
+     "wins_strict": [
+      68,
+      0
+     ],
+     "wins_margin": [
+      25,
+      0
+     ]
+    }
+   },
+   "failed": {
+    "rule": 0,
+    "rule/gm": 0,
+    "rule/perm0": 0,
+    "rule/perm1": 0,
+    "rule/perm2": 0,
+    "rule/perm3": 0,
+    "rule/perm4": 0,
+    "SH": 0,
+    "coth": 0,
+    "family_pair": 0,
+    "percase_pair": 0
+   },
+   "fallback": {
+    "rule": 0,
+    "rule/gm": 1,
+    "rule/perm0": 0,
+    "rule/perm1": 0,
+    "rule/perm2": 0,
+    "rule/perm3": 0,
+    "rule/perm4": 0
+   },
+   "comparator_starts": {
+    "SH": {
+     "interpolant": 0,
+     "continuation": 0,
+     "failed": 0,
+     "present": 24
+    },
+    "coth": {
+     "interpolant": 0,
+     "continuation": 0,
+     "failed": 0,
+     "present": 24
+    },
+    "family_pair": {
+     "interpolant": 0,
+     "continuation": 0,
+     "failed": 0,
+     "present": 24
+    },
+    "percase_pair": {
+     "interpolant": 0,
+     "continuation": 0,
+     "failed": 0,
+     "present": 24
+    }
+   },
+   "uniform_fields": 0,
+   "rule_solves": 168,
+   "rule_failed": 0,
+   "rule_fallback": 1,
+   "reading": "no gain over the family pair; placement does not help"
+  },
+  "ii": {
+   "cases": 12,
+   "converged_cases": 9,
+   "failed_cases": 3,
+   "complete": false,
+   "rows": {
+    "rule vs SH": {
+     "n": 9,
+     "gm": {
+      "u": 0.7548623598240867,
+      "p": 0.25354950577262825,
+      "d": 1.0408693031241107,
+      "H1": 1.0036054369454672
+     },
+     "wins_strict": [
+      8,
+      1
+     ],
+     "wins_margin": [
+      7,
+      1
+     ]
+    },
+    "rule vs coth": {
+     "n": 9,
+     "gm": {
+      "u": 1.0858429139372379,
+      "p": 0.8806123449261981,
+      "d": 1.0598525511565846,
+      "H1": 1.0115057882336287
+     },
+     "wins_strict": [
+      0,
+      3
+     ],
+     "wins_margin": [
+      0,
+      1
+     ]
+    },
+    "rule vs family_pair": {
+     "n": 9,
+     "gm": {
+      "u": 1.0569532690219827,
+      "p": 0.7774133267779664,
+      "d": 1.0558674096710108,
+      "H1": 1.0091291747328957
+     },
+     "wins_strict": [
+      1,
+      2
+     ],
+     "wins_margin": [
+      0,
+      1
+     ]
+    },
+    "rule vs percase_pair": {
+     "n": 9,
+     "gm": {
+      "u": 1.0907600201393535,
+      "p": 0.940442336587702,
+      "d": 1.0609162232146931,
+      "H1": 1.0100608775962863
+     },
+     "wins_strict": [
+      0,
+      3
+     ],
+     "wins_margin": [
+      0,
+      2
+     ]
+    },
+    "replacement vs SH": {
+     "n": 9,
+     "gm": {
+      "u": 0.7553903353333061,
+      "p": 0.39352996181941646,
+      "d": 1.0069046518597646,
+      "H1": 0.997880180696115
+     },
+     "wins_strict": [
+      7,
+      2
+     ],
+     "wins_margin": [
+      7,
+      1
+     ]
+    },
+    "replacement vs coth": {
+     "n": 9,
+     "gm": {
+      "u": 1.086602388108863,
+      "p": 1.366783742766517,
+      "d": 1.0252684567043644,
+      "H1": 1.0057354629422808
+     },
+     "wins_strict": [
+      0,
+      8
+     ],
+     "wins_margin": [
+      0,
+      5
+     ]
+    },
+    "replacement vs family_pair": {
+     "n": 9,
+     "gm": {
+      "u": 1.057692536827789,
+      "p": 1.2066102667902168,
+      "d": 1.0214133545430268,
+      "H1": 1.0033724072809103
+     },
+     "wins_strict": [
+      0,
+      9
+     ],
+     "wins_margin": [
+      0,
+      3
+     ]
+    },
+    "replacement vs percase_pair": {
+     "n": 9,
+     "gm": {
+      "u": 1.0915229334964367,
+      "p": 1.4596448755952345,
+      "d": 1.026297420033524,
+      "H1": 1.0042987950698254
+     },
+     "wins_strict": [
+      0,
+      9
+     ],
+     "wins_margin": [
+      0,
+      4
+     ]
+    },
+    "permutations vs family_pair": {
+     "n": 45,
+     "gm": {
+      "u": 1.0798559824947047,
+      "p": 1.6648230301768492,
+      "d": 1.0747652648104893,
+      "H1": 1.0119140119529613
+     },
+     "wins_strict": [
+      1,
+      43
+     ],
+     "wins_margin": [
+      1,
+      13
+     ]
+    },
+    "permutations vs SH": {
+     "n": 45,
+     "gm": {
+      "u": 0.7712191816866003,
+      "p": 0.542973784935884,
+      "d": 1.059498723001459,
+      "H1": 1.006375030615976
+     },
+     "wins_strict": [
+      32,
+      9
+     ],
+     "wins_margin": [
+      32,
+      7
+     ]
+    },
+    "rule vs replacement": {
+     "n": 9,
+     "gm": {
+      "u": 0.9993010560441093,
+      "p": 0.6442953024475869,
+      "d": 1.0337317453063832,
+      "H1": 1.0057374185399277
+     },
+     "wins_strict": [
+      5,
+      1
+     ],
+     "wins_margin": [
+      1,
+      0
+     ]
+    },
+    "rule vs permutations": {
+     "n": 45,
+     "gm": {
+      "u": 0.9787909556051986,
+      "p": 0.46696454379020935,
+      "d": 0.982416760423672,
+      "H1": 0.9972479507278579
+     },
+     "wins_strict": [
+      38,
+      4
+     ],
+     "wins_margin": [
+      8,
+      4
+     ]
+    }
+   },
+   "failed": {
+    "rule": 3,
+    "rule/gm": 3,
+    "rule/perm0": 3,
+    "rule/perm1": 3,
+    "rule/perm2": 3,
+    "rule/perm3": 3,
+    "rule/perm4": 3,
+    "SH": 0,
+    "coth": 0,
+    "family_pair": 0,
+    "percase_pair": 0
+   },
+   "fallback": {
+    "rule": 1,
+    "rule/gm": 1,
+    "rule/perm0": 2,
+    "rule/perm1": 2,
+    "rule/perm2": 2,
+    "rule/perm3": 2,
+    "rule/perm4": 2
+   },
+   "comparator_starts": {
+    "SH": {
+     "interpolant": 3,
+     "continuation": 0,
+     "failed": 0,
+     "present": 12
+    },
+    "coth": {
+     "interpolant": 3,
+     "continuation": 0,
+     "failed": 0,
+     "present": 12
+    },
+    "family_pair": {
+     "interpolant": 2,
+     "continuation": 0,
+     "failed": 0,
+     "present": 12
+    },
+    "percase_pair": {
+     "interpolant": 1,
+     "continuation": 0,
+     "failed": 0,
+     "present": 12
+    }
+   },
+   "uniform_fields": 0,
+   "rule_solves": 84,
+   "rule_failed": 21,
+   "rule_fallback": 12,
+   "reading": "incomplete (3 of 12 cases failed); no gain over the family pair; the field's placement beats its replacement and permutations"
+  },
+  "all 2D": {
+   "cases": 36,
+   "converged_cases": 33,
+   "failed_cases": 3,
+   "complete": false,
+   "rows": {
+    "rule vs SH": {
+     "n": 33,
+     "gm": {
+      "u": 0.7031171661698522,
+      "p": 0.274038471917575,
+      "d": 1.0159039718762501,
+      "H1": 0.9949441197297076
+     },
+     "wins_strict": [
+      32,
+      1
+     ],
+     "wins_margin": [
+      31,
+      1
+     ]
+    },
+    "rule vs coth": {
+     "n": 33,
+     "gm": {
+      "u": 1.088576793494712,
+      "p": 0.7396053447257686,
+      "d": 1.021585127623173,
+      "H1": 1.0051789913959581
+     },
+     "wins_strict": [
+      2,
+      3
+     ],
+     "wins_margin": [
+      2,
+      1
+     ]
+    },
+    "rule vs family_pair": {
+     "n": 33,
+     "gm": {
+      "u": 1.0858239828744063,
+      "p": 0.761845119697834,
+      "d": 1.0185436746251924,
+      "H1": 1.0048737741608251
+     },
+     "wins_strict": [
+      1,
+      2
+     ],
+     "wins_margin": [
+      0,
+      1
+     ]
+    },
+    "rule vs percase_pair": {
+     "n": 33,
+     "gm": {
+      "u": 1.1048677409095637,
+      "p": 0.8173843508812217,
+      "d": 1.019356655354991,
+      "H1": 1.0050283537445233
+     },
+     "wins_strict": [
+      1,
+      3
+     ],
+     "wins_margin": [
+      0,
+      2
+     ]
+    },
+    "replacement vs SH": {
+     "n": 33,
+     "gm": {
+      "u": 0.6889144298248585,
+      "p": 0.38857586511616105,
+      "d": 1.004489436830779,
+      "H1": 0.9917449262518366
+     },
+     "wins_strict": [
+      31,
+      2
+     ],
+     "wins_margin": [
+      31,
+      1
+     ]
+    },
+    "replacement vs coth": {
+     "n": 33,
+     "gm": {
+      "u": 1.066587898992954,
+      "p": 1.0487315326944084,
+      "d": 1.0101067600175713,
+      "H1": 1.0019468881957898
+     },
+     "wins_strict": [
+      4,
+      17
+     ],
+     "wins_margin": [
+      1,
+      9
+     ]
+    },
+    "replacement vs family_pair": {
+     "n": 33,
+     "gm": {
+      "u": 1.0638906942450819,
+      "p": 1.0802666662079186,
+      "d": 1.007099480300526,
+      "H1": 1.0016426523715407
+     },
+     "wins_strict": [
+      0,
+      25
+     ],
+     "wins_margin": [
+      0,
+      6
+     ]
+    },
+    "replacement vs percase_pair": {
+     "n": 33,
+     "gm": {
+      "u": 1.0825497746085724,
+      "p": 1.1590191298819335,
+      "d": 1.007903326508472,
+      "H1": 1.0017967349122532
+     },
+     "wins_strict": [
+      0,
+      23
+     ],
+     "wins_margin": [
+      0,
+      6
+     ]
+    },
+    "permutations vs family_pair": {
+     "n": 165,
+     "gm": {
+      "u": 1.0960436205524628,
+      "p": 1.5035032156021992,
+      "d": 1.0414949803165556,
+      "H1": 1.0092687738699944
+     },
+     "wins_strict": [
+      1,
+      158
+     ],
+     "wins_margin": [
+      1,
+      62
+     ]
+    },
+    "permutations vs SH": {
+     "n": 165,
+     "gm": {
+      "u": 0.7097348158044237,
+      "p": 0.5408155976508757,
+      "d": 1.0387957959506393,
+      "H1": 0.9992956902744793
+     },
+     "wins_strict": [
+      152,
+      9
+     ],
+     "wins_margin": [
+      152,
+      7
+     ]
+    },
+    "rule vs replacement": {
+     "n": 33,
+     "gm": {
+      "u": 1.0206161109858076,
+      "p": 0.7052380153246365,
+      "d": 1.0113635192436512,
+      "H1": 1.0032258228836743
+     },
+     "wins_strict": [
+      13,
+      1
+     ],
+     "wins_margin": [
+      2,
+      0
+     ]
+    },
+    "rule vs permutations": {
+     "n": 165,
+     "gm": {
+      "u": 0.9906758841651709,
+      "p": 0.5067133291049807,
+      "d": 0.9779631144411398,
+      "H1": 0.9956453624416449
+     },
+     "wins_strict": [
+      106,
+      4
+     ],
+     "wins_margin": [
+      33,
+      4
+     ]
+    }
+   },
+   "failed": {
+    "rule": 3,
+    "rule/gm": 3,
+    "rule/perm0": 3,
+    "rule/perm1": 3,
+    "rule/perm2": 3,
+    "rule/perm3": 3,
+    "rule/perm4": 3,
+    "SH": 0,
+    "coth": 0,
+    "family_pair": 0,
+    "percase_pair": 0
+   },
+   "fallback": {
+    "rule": 1,
+    "rule/gm": 2,
+    "rule/perm0": 2,
+    "rule/perm1": 2,
+    "rule/perm2": 2,
+    "rule/perm3": 2,
+    "rule/perm4": 2
+   },
+   "comparator_starts": {
+    "SH": {
+     "interpolant": 3,
+     "continuation": 0,
+     "failed": 0,
+     "present": 36
+    },
+    "coth": {
+     "interpolant": 3,
+     "continuation": 0,
+     "failed": 0,
+     "present": 36
+    },
+    "family_pair": {
+     "interpolant": 2,
+     "continuation": 0,
+     "failed": 0,
+     "present": 36
+    },
+    "percase_pair": {
+     "interpolant": 1,
+     "continuation": 0,
+     "failed": 0,
+     "present": 36
+    }
+   },
+   "uniform_fields": 0,
+   "rule_solves": 252,
+   "rule_failed": 21,
+   "rule_fallback": 13,
+   "reading": "incomplete (3 of 36 cases failed); no gain over the family pair; placement does not help"
+  },
+  "cavity (coth ref.)": {
+   "cases": 6,
+   "converged_cases": 5,
+   "failed_cases": 1,
+   "complete": false,
+   "rows": {
+    "rule vs SH": {
+     "n": 5,
+     "gm": {
+      "u": 0.9313606117116517,
+      "p": 0.6253318947496685,
+      "d": 1.0624749774162165,
+      "H1": 0.9986661324386901
+     },
+     "wins_strict": [
+      3,
+      1
+     ],
+     "wins_margin": [
+      3,
+      1
+     ]
+    },
+    "rule vs coth": {
+     "n": 5,
+     "gm": {
+      "u": 1.3658048266809681,
+      "p": 1.5946682058599977,
+      "d": 1.067075489972287,
+      "H1": 1.0124720148961377
+     },
+     "wins_strict": [
+      0,
+      5
+     ],
+     "wins_margin": [
+      0,
+      4
+     ]
+    },
+    "rule vs family_pair": {
+     "n": 5,
+     "gm": {
+      "u": 1.3908682783555428,
+      "p": 1.5207015355252624,
+      "d": 1.0279030720415885,
+      "H1": 1.0093853542501765
+     },
+     "wins_strict": [
+      0,
+      5
+     ],
+     "wins_margin": [
+      0,
+      5
+     ]
+    },
+    "rule vs percase_pair": {
+     "n": 5,
+     "gm": {
+      "u": 1.4870411695239334,
+      "p": 1.8785838140393207,
+      "d": 1.0326770094355409,
+      "H1": 1.010691205986802
+     },
+     "wins_strict": [
+      0,
+      5
+     ],
+     "wins_margin": [
+      0,
+      5
+     ]
+    },
+    "replacement vs SH": {
+     "n": 5,
+     "gm": {
+      "u": 0.7967198782947646,
+      "p": 0.49496453392965184,
+      "d": 1.038754203214307,
+      "H1": 0.9889679479363268
+     },
+     "wins_strict": [
+      5,
+      0
+     ],
+     "wins_margin": [
+      5,
+      0
+     ]
+    },
+    "replacement vs coth": {
+     "n": 5,
+     "gm": {
+      "u": 1.1683593246313466,
+      "p": 1.2622164516362957,
+      "d": 1.0432520049095333,
+      "H1": 1.0026397595657557
+     },
+     "wins_strict": [
+      0,
+      4
+     ],
+     "wins_margin": [
+      0,
+      3
+     ]
+    },
+    "replacement vs family_pair": {
+     "n": 5,
+     "gm": {
+      "u": 1.1897995164504054,
+      "p": 1.203670135966252,
+      "d": 1.0049541488277516,
+      "H1": 0.9995830739068983
+     },
+     "wins_strict": [
+      0,
+      4
+     ],
+     "wins_margin": [
+      0,
+      3
+     ]
+    },
+    "replacement vs percase_pair": {
+     "n": 5,
+     "gm": {
+      "u": 1.272069319557194,
+      "p": 1.4869421658653583,
+      "d": 1.0096215034848084,
+      "H1": 1.0008762443372663
+     },
+     "wins_strict": [
+      0,
+      5
+     ],
+     "wins_margin": [
+      0,
+      5
+     ]
+    },
+    "permutations vs family_pair": {
+     "n": 25,
+     "gm": {
+      "u": 1.2322958446840095,
+      "p": 1.3655060741971923,
+      "d": 1.0669578124053984,
+      "H1": 1.006527504016602
+     },
+     "wins_strict": [
+      0,
+      20
+     ],
+     "wins_margin": [
+      0,
+      18
+     ]
+    },
+    "permutations vs SH": {
+     "n": 25,
+     "gm": {
+      "u": 0.8251764955568568,
+      "p": 0.5615135387990317,
+      "d": 1.102843262631689,
+      "H1": 0.9958386312986791
+     },
+     "wins_strict": [
+      16,
+      2
+     ],
+     "wins_margin": [
+      13,
+      0
+     ]
+    },
+    "rule vs replacement": {
+     "n": 5,
+     "gm": {
+      "u": 1.1689938171306347,
+      "p": 1.2633872770337629,
+      "d": 1.0228357913051118,
+      "H1": 1.0098063688743406
+     },
+     "wins_strict": [
+      0,
+      5
+     ],
+     "wins_margin": [
+      0,
+      4
+     ]
+    },
+    "rule vs permutations": {
+     "n": 25,
+     "gm": {
+      "u": 1.1286804904484564,
+      "p": 1.1136541713439925,
+      "d": 0.9633961718919672,
+      "H1": 1.0028393165831735
+     },
+     "wins_strict": [
+      3,
+      20
+     ],
+     "wins_margin": [
+      3,
+      17
+     ]
+    }
+   },
+   "failed": {
+    "rule": 1,
+    "rule/gm": 1,
+    "rule/perm0": 1,
+    "rule/perm1": 1,
+    "rule/perm2": 1,
+    "rule/perm3": 1,
+    "rule/perm4": 1,
+    "SH": 0,
+    "coth": 0,
+    "family_pair": 0,
+    "percase_pair": 0
+   },
+   "fallback": {
+    "rule": 0,
+    "rule/gm": 0,
+    "rule/perm0": 0,
+    "rule/perm1": 0,
+    "rule/perm2": 0,
+    "rule/perm3": 0,
+    "rule/perm4": 0
+   },
+   "comparator_starts": {
+    "SH": {
+     "interpolant": 1,
+     "continuation": 0,
+     "failed": 0,
+     "present": 6
+    },
+    "coth": {
+     "interpolant": 1,
+     "continuation": 0,
+     "failed": 0,
+     "present": 6
+    },
+    "family_pair": {
+     "interpolant": 1,
+     "continuation": 0,
+     "failed": 0,
+     "present": 6
+    },
+    "percase_pair": {
+     "interpolant": 1,
+     "continuation": 0,
+     "failed": 0,
+     "present": 6
+    }
+   },
+   "uniform_fields": 0,
+   "rule_solves": 42,
+   "rule_failed": 7,
+   "rule_fallback": 0,
+   "reading": "incomplete (1 of 6 cases failed); no gain over the family pair; placement does not help"
+  },
+  "cavity (ST ref.)": {
+   "cases": 6,
+   "converged_cases": 5,
+   "failed_cases": 1,
+   "complete": false,
+   "rows": {
+    "rule vs SH": {
+     "n": 5,
+     "gm": {
+      "u": 0.9313725598675763,
+      "p": 0.6253966623341348,
+      "d": 1.0624749774162165,
+      "H1": 0.9986696722358674
+     },
+     "wins_strict": [
+      3,
+      1
+     ],
+     "wins_margin": [
+      3,
+      1
+     ]
+    },
+    "rule vs coth": {
+     "n": 5,
+     "gm": {
+      "u": 1.3659052618772076,
+      "p": 1.5954233906549535,
+      "d": 1.067075489972287,
+      "H1": 1.0124723843742864
+     },
+     "wins_strict": [
+      0,
+      5
+     ],
+     "wins_margin": [
+      0,
+      4
+     ]
+    },
+    "rule vs family_pair": {
+     "n": 5,
+     "gm": {
+      "u": 1.3909340757921884,
+      "p": 1.5207331108517823,
+      "d": 1.0279030720415885,
+      "H1": 1.0093834243551572
+     },
+     "wins_strict": [
+      0,
+      5
+     ],
+     "wins_margin": [
+      0,
+      5
+     ]
+    },
+    "rule vs percase_pair": {
+     "n": 5,
+     "gm": {
+      "u": 1.4871461624691518,
+      "p": 1.878297652161177,
+      "d": 1.0326774972605703,
+      "H1": 1.0106899150343138
+     },
+     "wins_strict": [
+      0,
+      5
+     ],
+     "wins_margin": [
+      0,
+      5
+     ]
+    },
+    "replacement vs SH": {
+     "n": 5,
+     "gm": {
+      "u": 0.7967213936326971,
+      "p": 0.49501653630899944,
+      "d": 1.038754203214307,
+      "H1": 0.9889730230734527
+     },
+     "wins_strict": [
+      5,
+      0
+     ],
+     "wins_margin": [
+      5,
+      0
+     ]
+    },
+    "replacement vs coth": {
+     "n": 5,
+     "gm": {
+      "u": 1.168432473432298,
+      "p": 1.2628160787439955,
+      "d": 1.0432520049095333,
+      "H1": 1.0026417168664499
+     },
+     "wins_strict": [
+      0,
+      4
+     ],
+     "wins_margin": [
+      0,
+      3
+     ]
+    },
+    "replacement vs family_pair": {
+     "n": 5,
+     "gm": {
+      "u": 1.1898428009022761,
+      "p": 1.203696921526041,
+      "d": 1.0049541488277516,
+      "H1": 0.9995827493087068
+     },
+     "wins_strict": [
+      0,
+      4
+     ],
+     "wins_margin": [
+      0,
+      3
+     ]
+    },
+    "replacement vs percase_pair": {
+     "n": 5,
+     "gm": {
+      "u": 1.2721452339828458,
+      "p": 1.486717876715158,
+      "d": 1.009621980418676,
+      "H1": 1.0008765545302973
+     },
+     "wins_strict": [
+      0,
+      5
+     ],
+     "wins_margin": [
+      0,
+      5
+     ]
+    },
+    "permutations vs family_pair": {
+     "n": 25,
+     "gm": {
+      "u": 1.2323425662925576,
+      "p": 1.3655721363637574,
+      "d": 1.0669578124053984,
+      "H1": 1.0065273667187742
+     },
+     "wins_strict": [
+      0,
+      20
+     ],
+     "wins_margin": [
+      0,
+      18
+     ]
+    },
+    "permutations vs SH": {
+     "n": 25,
+     "gm": {
+      "u": 0.8251793313410488,
+      "p": 0.5615872043320198,
+      "d": 1.102843262631689,
+      "H1": 0.9958439292379224
+     },
+     "wins_strict": [
+      16,
+      2
+     ],
+     "wins_margin": [
+      13,
+      0
+     ]
+    },
+    "rule vs replacement": {
+     "n": 5,
+     "gm": {
+      "u": 1.1690065903978422,
+      "p": 1.263385395157283,
+      "d": 1.0228357913051118,
+      "H1": 1.00980476609188
+     },
+     "wins_strict": [
+      0,
+      5
+     ],
+     "wins_margin": [
+      0,
+      4
+     ]
+    },
+    "rule vs permutations": {
+     "n": 25,
+     "gm": {
+      "u": 1.128691091127969,
+      "p": 1.1136234186069345,
+      "d": 0.9633961718919672,
+      "H1": 1.0028375359983441
+     },
+     "wins_strict": [
+      3,
+      20
+     ],
+     "wins_margin": [
+      3,
+      17
+     ]
+    }
+   },
+   "failed": {
+    "rule": 1,
+    "rule/gm": 1,
+    "rule/perm0": 1,
+    "rule/perm1": 1,
+    "rule/perm2": 1,
+    "rule/perm3": 1,
+    "rule/perm4": 1,
+    "SH": 0,
+    "coth": 0,
+    "family_pair": 0,
+    "percase_pair": 0
+   },
+   "fallback": {
+    "rule": 0,
+    "rule/gm": 0,
+    "rule/perm0": 0,
+    "rule/perm1": 0,
+    "rule/perm2": 0,
+    "rule/perm3": 0,
+    "rule/perm4": 0
+   },
+   "comparator_starts": {
+    "SH": {
+     "interpolant": 1,
+     "continuation": 0,
+     "failed": 0,
+     "present": 6
+    },
+    "coth": {
+     "interpolant": 1,
+     "continuation": 0,
+     "failed": 0,
+     "present": 6
+    },
+    "family_pair": {
+     "interpolant": 1,
+     "continuation": 0,
+     "failed": 0,
+     "present": 6
+    },
+    "percase_pair": {
+     "interpolant": 1,
+     "continuation": 0,
+     "failed": 0,
+     "present": 6
+    }
+   },
+   "uniform_fields": 0,
+   "rule_solves": 42,
+   "rule_failed": 7,
+   "rule_fallback": 0,
+   "reading": "incomplete (1 of 6 cases failed); no gain over the family pair; placement does not help"
+  }
+ }
+}

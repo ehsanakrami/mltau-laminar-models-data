@@ -1,0 +1,157 @@
+% Case sets of the open study, written from its design text; case counts are products of the listed factors.
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}L{0.12\linewidth}L{0.18\linewidth}L{0.09\linewidth}L{0.14\linewidth}L{0.31\linewidth}R{0.06\linewidth}@{}}
+\caption{Case sets of the open study, fixed before the first confirmatory solve of each experiment. S and P
+are the manufactured families with parameters $(m,k)$ and L$(\delta,k)$ the flow with a wall layer of
+thickness $\delta$ (Section~\ref{sup:open-flows}); $n$ is the number of cells per side; ``pair'' is a uniform pair
+$(c_{\mathrm M},c_{\mathrm C})$ on the SH law; iteration limits are those of L-BFGS-B. The last column is the
+number of combinations of flow, viscosity and mesh.}
+\label{tab:protocol-cases}\\
+\toprule
+Set & Flows & $\nu$ & Meshes & Arms, starts and limits & No.\\
+\midrule
+\endfirsthead
+\multicolumn{6}{@{}l}{\small\tablename~\thetable{} (continued)}\\
+\toprule
+Set & Flows & $\nu$ & Meshes & Arms, starts and limits & No.\\
+\midrule
+\endhead
+\midrule
+\multicolumn{6}{r@{}}{\small continued on the next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\multicolumn{6}{@{}L{0.9\linewidth}@{}}{\textit{Regime map}}\\*
+2D, square cells &
+S, P at $(1.1,1.75)$ and $(1.6,2.25)$; L$(4\nu,1.5)$, L$(8\nu,1.0)$ &
+0.2, 0.1, 0.05, 0.025, 0.0125, 0.00625 &
+$n^2$, $n=8$, 16, 32, 64, 128 &
+SH, ST, metric, coth; per-case pair on SH and on coth, starts $(1,1/128)$ and $(1/4,1/4)$, at most 40
+iterations each & 180\\
+2D, stretched cells &
+S$(1.1,1.75)$, P$(1.6,2.25)$, L$(4\nu,1.5)$ &
+0.05, 0.0125 &
+$4n\times n$, $n=8$, 16, 32; $16n\times n$, $n=4$, 8, 16 &
+SH, ST, coth with the scalar length; metric and coth with directional lengths; per-case pair on SH & 36\\
+2D, cells graded towards the walls &
+S$(1.1,1.75)$, P$(1.6,2.25)$, L$(4\nu,1.5)$ &
+0.05, 0.0125 &
+$n^2$ with nodes $g(i/n)$, $\beta=1.5$, 2; $n=16$, 32, 64, 128 &
+SH, ST, coth with the cellwise scalar length; metric; coth with directional lengths; WN; per-case pair on ST and
+on WN for $n\le64$, calibration as in the regime map; four predictions fixed in advance & 48\\
+3D &
+S, P at $(1.1,1.75)$ and $(1.6,2.25)$ &
+0.16, 0.08, 0.04, 0.02, 0.01 &
+$n^3$, $n=6$, 8, 12, 16, 24 &
+SH, ST, metric, coth; pair $(0.606864,1/128)$; the three-dimensional ridge, unchanged; per-case pair on SH for
+$n\le12$ & 100\\
+\midrule
+\multicolumn{6}{@{}L{0.9\linewidth}@{}}{\textit{Ceilings (SH law, objective $F$, bounds $[1/128,4]$; ratios to the per-case pair)}}\\*
+2D &
+S, P at $(1.1,1.75)$ and $(1.6,2.25)$; L$(4\nu,1.5)$ &
+0.05, 0.0125 &
+$n^2$, $n=8$, 16, 32, 64 &
+(a) per-cell field from the per-case pair and from $(1,1)$, at most 400 iterations; (b) the same with the
+neighbour penalty, $\lambda=10^{-3},10^{-2},10^{-1}$; (c) every field of (a) and (b) moved from $n$ to $2n$;
+(d) mesh-independent field on a $K^2$ lattice, $K=3,5,9$, optimized jointly on $n=12,16,24$ from the $n=16$
+pair (at most 300 iterations), scored on $n=16,32,48,64$; (e) affine rule of the 22 diagnostics, zero slopes
+and a log pair as intercept (that of the case in (i), of $n=16$ in (ii), the mean log pair of the training cases
+in (iii)), at most 300 iterations, (i) one case, (ii) jointly on $n=12,16,24$ of one flow
+and viscosity, scored on $n=32,48$, (iii) jointly on all flows, viscosities and $n=16,32$; (f) the three
+settings of (e) for a 22-16-16-2 tanh network, zero output weights at the start, at most 500 iterations,
+seeds 0, 1, 2 & 40\\
+3D &
+S, P at $(1.1,1.75)$, $\nu=0.06$, and $(1.6,2.25)$, $\nu=0.035$ &
+as listed &
+$n^3$, $n=5,8,10$ &
+(a) at most 300 iterations; (c) $5\to10$; (e)(i); (e)(iii) on $n=5,8$ & 12\\
+3D, placement &
+the four flows above &
+as listed &
+$5^3$, $8\times4\times4$, $4\times4\times8$ and the doubled meshes &
+the field of the three-dimensional ridge, its casewise geometric-mean replacement and 20 random cell
+permutations (seeds 0--19 of the PCG64 generator), against the continuous pair $(0.606864,1/128)$ & 24\\
+\midrule
+\multicolumn{6}{@{}L{0.9\linewidth}@{}}{\textit{Rules (inputs: the 22 diagnostics of the SH solution of the same case; outputs: two log
+multipliers)}}\\*
+2D, training &
+S, P with $m\in\{0.75,1.25,1.75\}$, $k\in\{1.0,1.5,2.0\}$ &
+0.08, 0.04, 0.02, 0.01 &
+$n^2$, $n=12,16,24$ &
+R1: ridge regression (penalty 0.01, case-balanced weights) on per-cell fields of (a), 300 iterations; R2: the
+same on smoothed fields, $\lambda=10^{-2}$; R3: affine rule trained on the mean $F$ through the adjoint, zero
+slopes and the family pair as intercept, at most 300 iterations, also on one quarter and one half of the
+training flows; R4: 22-16-16-2 tanh network trained in the same way, at most 500 iterations, seeds 0, 1, 2;
+family pair: the uniform pair minimizing the mean $F$ & 216\\
+2D, validation &
+S, P at $(1.0,1.5)$ and $(1.5,1.25)$ &
+0.06, 0.015 &
+$n^2$, $n=16,24$ &
+choice of the network seed only & 16\\
+2D, test (i) &
+S, P at $(1.1,1.75)$ and $(1.6,2.25)$ &
+0.05, 0.0125 &
+$n^2$, $n=16,32,48$ &
+R1--R4; controls: SH, coth, family pair, per-case pair; for each rule its casewise geometric-mean replacement
+and five permutations of its field (seeds 0--4) & 24\\
+2D, test (ii) &
+L$(4\nu,1.5)$, L$(8\nu,1.0)$ (family absent from training) &
+0.05, 0.0125 &
+$n^2$, $n=16,32,48$ &
+as (i) & 12\\
+2D, test (iii) &
+S$(1.1,1.75)$, P$(1.6,2.25)$ &
+0.05 &
+$64\times16$, $128\times8$ &
+as (i) & 4\\
+3D &
+training and validation flows of the earlier study; test: the four flows above and S, P at
+$(0.9,1.375)$, $\nu=0.045$, and $(1.4,2.125)$, $\nu=0.055$ &
+as listed &
+training $4^3$, $6\times4\times4$; test $5^3$, $8\times4\times4$, $4\times4\times8$, and doubled meshes for the
+first four flows &
+R1$'$: the three-dimensional ridge, unchanged; R3$'$: affine rule trained on the mean $F$ of the twelve
+training cases, at most 200 iterations; controls: SH, coth, ST, the pair $(0.606864,1/128)$, the family pair of
+the twelve training cases (the intercept of R3$'$), the per-case pair on the primary positions; for each rule its
+geometric-mean replacement and five permutations & 36\\
+\midrule
+\multicolumn{6}{@{}L{0.9\linewidth}@{}}{\textit{Cost (single thread, one process at a time, five repetitions, median)}}\\*
+2D and 3D &
+S$(1.1,1.75)$ &
+0.05 (2D), 0.06 (3D) &
+2D $n=16$, 32, 64, 128, 256; 3D $n=6$, 8, 12, 16, 24 (the level 24 was not run: fourth deviation) &
+(a) one solve from the zero start with a uniform pair; (b) SH solve, diagnostics, rule, corrected solve from
+the SH solution; (c) as (b), corrected solve from the zero start; Newton iterations recorded & 10\\
+\midrule
+\multicolumn{6}{@{}L{0.9\linewidth}@{}}{\textit{Regularized lid-driven cavity (no forcing; nothing fitted on it except the per-case pair)}}\\*
+2D &
+lid velocity $16x^2(1-x)^2$ &
+1/100, 1/400, 1/1000 &
+$n^2$, $n=16,32,64$; references on $512^2$ with the coth and the ST law &
+SH, ST, metric, coth; family pair and R1--R4 as trained above; per-case pair fitted against the reference
+(ceiling); for each rule its geometric-mean replacement & 9\\
+3D, if affordable (not run: the reference did not meet the admission limit) &
+lid velocity $256x^2(1-x)^2y^2(1-y)^2$ &
+1/100 &
+$n^3$, $n=8,16$; reference $32^3$ &
+SH, ST, metric, coth; the continuous pair $(0.606864,1/128)$; the three-dimensional ridge; R3$'$ & 2\\
+\midrule
+\multicolumn{6}{@{}L{0.9\linewidth}@{}}{\textit{Small additions}}\\*
+Interpolant divergence &
+every regime-map case &
+--- &
+--- &
+$L^2$ norm of the divergence of the nodal interpolant of $\bu^\star$ (no solve) & ---\\
+Objective weight &
+the four validation cases of the earlier 3D study &
+--- &
+--- &
+uniform pair refitted with weight 0, 0.2, 0.5, 1 on $\log\ediv$; $F$ against $c_{\mathrm C}$ down to $1/1024$ at
+the fitted $c_{\mathrm M}$ & 4\\
+Time-step term &
+L$(4\nu,1.5)$ &
+0.05 &
+$n^2$, $n=16,32,64$ &
+SH with $(2/\Delta t)^2$ under the root in the steady equations, $\Delta t\,\nu/h^2=\infty,1,0.177,0.05$;
+pressure error and its share in the wall layers & 3\\
+\end{longtable}

@@ -1,0 +1,506 @@
+[
+  {
+    "label": "blind_results",
+    "case": "dfg20_coarse",
+    "kind": "dfg",
+    "arm": "blind8_2",
+    "accepted": true,
+    "returncode": 0,
+    "timeout": false,
+    "wall_seconds": 33.24515985895414,
+    "work": {
+      "attempted-steps": 60,
+      "accepted-steps": 60,
+      "rejected-attempts": 0,
+      "unrecovered-failed-steps": 0,
+      "newton-iterations": 94,
+      "linear-solve-attempts": 34,
+      "ksp-iterations": 34,
+      "line-search-calls": 34,
+      "line-search-trials": 34,
+      "line-search-reductions": 0,
+      "accepted-damped-updates": 0
+    },
+    "failed_checks": [],
+    "gate_exception": null,
+    "boundary": "Actual inlet/lid and stationary-wall traces verified",
+    "pressure_span": 0.1462761598186996,
+    "functionals": {
+      "CD": 5.474635561419388,
+      "CL": 0.010761080619808544,
+      "dp": 0.11833835494671728,
+      "pressure_force": [
+        0.007303597896585382,
+        1.4198654473036816e-05
+      ],
+      "viscous_force": [
+        0.0036456732262533952,
+        7.323506766580276e-06
+      ],
+      "closed_normal": [
+        0.0,
+        0.0
+      ],
+      "perimeter": 0.31393502030468673,
+      "cylinder_sides": 48,
+      "quadrature_order": 8,
+      "definition": "sigma=nu*grad(u)-p*I; body outward normal; Q1 pressure interpolation"
+    },
+    "divergence_L2": 0.06360873713744035,
+    "nodal_trapezoid_inlet_flux": 0.0818947987320287,
+    "inlet_FE_order": 1,
+    "actual_inlet_flux": 0.0818947987320287,
+    "global_coefficients": [
+      1.21901495928366,
+      0.41016772784222044
+    ]
+  },
+  {
+    "label": "blind_results",
+    "case": "dfg20_coarse",
+    "kind": "dfg",
+    "arm": "blind8_1",
+    "accepted": true,
+    "returncode": 0,
+    "timeout": false,
+    "wall_seconds": 33.24527799990028,
+    "work": {
+      "attempted-steps": 60,
+      "accepted-steps": 60,
+      "rejected-attempts": 0,
+      "unrecovered-failed-steps": 0,
+      "newton-iterations": 94,
+      "linear-solve-attempts": 34,
+      "ksp-iterations": 34,
+      "line-search-calls": 34,
+      "line-search-trials": 34,
+      "line-search-reductions": 0,
+      "accepted-damped-updates": 0
+    },
+    "failed_checks": [],
+    "gate_exception": null,
+    "boundary": "Actual inlet/lid and stationary-wall traces verified",
+    "pressure_span": 0.14618162918410013,
+    "functionals": {
+      "CD": 5.473223120493382,
+      "CL": 0.010757944461249927,
+      "dp": 0.11828560863239788,
+      "pressure_force": [
+        0.007300640164906639,
+        1.4190837806927151e-05
+      ],
+      "viscous_force": [
+        0.003645806076080128,
+        7.325051115572707e-06
+      ],
+      "closed_normal": [
+        0.0,
+        0.0
+      ],
+      "perimeter": 0.31393502030468673,
+      "cylinder_sides": 48,
+      "quadrature_order": 8,
+      "definition": "sigma=nu*grad(u)-p*I; body outward normal; Q1 pressure interpolation"
+    },
+    "divergence_L2": 0.06359665308660736,
+    "nodal_trapezoid_inlet_flux": 0.0818947987320287,
+    "inlet_FE_order": 1,
+    "actual_inlet_flux": 0.0818947987320287,
+    "global_coefficients": [
+      1.2444235332371862,
+      0.41186352025947087
+    ]
+  },
+  {
+    "label": "blind_results",
+    "case": "dfg20_coarse",
+    "kind": "dfg",
+    "arm": "blind8_0",
+    "accepted": true,
+    "returncode": 0,
+    "timeout": false,
+    "wall_seconds": 33.245339469984174,
+    "work": {
+      "attempted-steps": 60,
+      "accepted-steps": 60,
+      "rejected-attempts": 0,
+      "unrecovered-failed-steps": 0,
+      "newton-iterations": 94,
+      "linear-solve-attempts": 34,
+      "ksp-iterations": 34,
+      "line-search-calls": 34,
+      "line-search-trials": 34,
+      "line-search-reductions": 0,
+      "accepted-damped-updates": 0
+    },
+    "failed_checks": [],
+    "gate_exception": null,
+    "boundary": "Actual inlet/lid and stationary-wall traces verified",
+    "pressure_span": 0.14631255245955538,
+    "functionals": {
+      "CD": 5.475177573399701,
+      "CL": 0.010761593937194086,
+      "dp": 0.11835936847976482,
+      "pressure_force": [
+        0.0073047108566153054,
+        1.4200582843702622e-05
+      ],
+      "viscous_force": [
+        0.003645644290184099,
+        7.3226050306855536e-06
+      ],
+      "closed_normal": [
+        0.0,
+        0.0
+      ],
+      "perimeter": 0.31393502030468673,
+      "cylinder_sides": 48,
+      "quadrature_order": 8,
+      "definition": "sigma=nu*grad(u)-p*I; body outward normal; Q1 pressure interpolation"
+    },
+    "divergence_L2": 0.06361739897838227,
+    "nodal_trapezoid_inlet_flux": 0.0818947987320287,
+    "inlet_FE_order": 1,
+    "actual_inlet_flux": 0.0818947987320287,
+    "global_coefficients": [
+      1.208997393867417,
+      0.40679705994998744
+    ]
+  },
+  {
+    "label": "blind_results",
+    "case": "dfg20_medium",
+    "kind": "dfg",
+    "arm": "blind8_1",
+    "accepted": true,
+    "returncode": 0,
+    "timeout": false,
+    "wall_seconds": 80.75059826497454,
+    "work": {
+      "attempted-steps": 60,
+      "accepted-steps": 60,
+      "rejected-attempts": 0,
+      "unrecovered-failed-steps": 0,
+      "newton-iterations": 93,
+      "linear-solve-attempts": 33,
+      "ksp-iterations": 33,
+      "line-search-calls": 33,
+      "line-search-trials": 33,
+      "line-search-reductions": 0,
+      "accepted-damped-updates": 0
+    },
+    "failed_checks": [],
+    "gate_exception": null,
+    "boundary": "Actual inlet/lid and stationary-wall traces verified",
+    "pressure_span": 0.14577562473054245,
+    "functionals": {
+      "CD": 5.547256867995601,
+      "CL": 0.010638449853520774,
+      "dp": 0.11705292595448591,
+      "pressure_force": [
+        0.007281161596700667,
+        1.3800933924180334e-05
+      ],
+      "viscous_force": [
+        0.0038133521392905373,
+        7.47596578286122e-06
+      ],
+      "closed_normal": [
+        0.0,
+        0.0
+      ],
+      "perimeter": 0.31410319508905105,
+      "cylinder_sides": 96,
+      "quadrature_order": 8,
+      "definition": "sigma=nu*grad(u)-p*I; body outward normal; Q1 pressure interpolation"
+    },
+    "divergence_L2": 0.03421144909253458,
+    "nodal_trapezoid_inlet_flux": 0.08197146702156595,
+    "inlet_FE_order": 1,
+    "actual_inlet_flux": 0.08197146702156595,
+    "global_coefficients": [
+      1.2444235332371862,
+      0.41186352025947087
+    ]
+  },
+  {
+    "label": "blind_results",
+    "case": "dfg20_medium",
+    "kind": "dfg",
+    "arm": "blind8_2",
+    "accepted": true,
+    "returncode": 0,
+    "timeout": false,
+    "wall_seconds": 80.75058427499607,
+    "work": {
+      "attempted-steps": 60,
+      "accepted-steps": 60,
+      "rejected-attempts": 0,
+      "unrecovered-failed-steps": 0,
+      "newton-iterations": 93,
+      "linear-solve-attempts": 33,
+      "ksp-iterations": 33,
+      "line-search-calls": 33,
+      "line-search-trials": 33,
+      "line-search-reductions": 0,
+      "accepted-damped-updates": 0
+    },
+    "failed_checks": [],
+    "gate_exception": null,
+    "boundary": "Actual inlet/lid and stationary-wall traces verified",
+    "pressure_span": 0.14582106780442192,
+    "functionals": {
+      "CD": 5.547746580121586,
+      "CL": 0.010639342836789896,
+      "dp": 0.11706015507771277,
+      "pressure_force": [
+        0.007282200474544893,
+        1.3803084650430928e-05
+      ],
+      "viscous_force": [
+        0.0038132926856982827,
+        7.475601023148867e-06
+      ],
+      "closed_normal": [
+        0.0,
+        0.0
+      ],
+      "perimeter": 0.31410319508905105,
+      "cylinder_sides": 96,
+      "quadrature_order": 8,
+      "definition": "sigma=nu*grad(u)-p*I; body outward normal; Q1 pressure interpolation"
+    },
+    "divergence_L2": 0.034227702051821476,
+    "nodal_trapezoid_inlet_flux": 0.08197146702156595,
+    "inlet_FE_order": 1,
+    "actual_inlet_flux": 0.08197146702156595,
+    "global_coefficients": [
+      1.21901495928366,
+      0.41016772784222044
+    ]
+  },
+  {
+    "label": "blind_results",
+    "case": "dfg20_medium",
+    "kind": "dfg",
+    "arm": "blind8_0",
+    "accepted": true,
+    "returncode": 0,
+    "timeout": false,
+    "wall_seconds": 80.75070548593067,
+    "work": {
+      "attempted-steps": 60,
+      "accepted-steps": 60,
+      "rejected-attempts": 0,
+      "unrecovered-failed-steps": 0,
+      "newton-iterations": 93,
+      "linear-solve-attempts": 33,
+      "ksp-iterations": 33,
+      "line-search-calls": 33,
+      "line-search-trials": 33,
+      "line-search-reductions": 0,
+      "accepted-damped-updates": 0
+    },
+    "failed_checks": [],
+    "gate_exception": null,
+    "boundary": "Actual inlet/lid and stationary-wall traces verified",
+    "pressure_span": 0.14583724623301803,
+    "functionals": {
+      "CD": 5.547926438665684,
+      "CL": 0.010639490358089322,
+      "dp": 0.11706363737037118,
+      "pressure_force": [
+        0.007282577947527769,
+        1.3803617747513086e-05
+      ],
+      "viscous_force": [
+        0.0038132749298036023,
+        7.475362968665562e-06
+      ],
+      "closed_normal": [
+        0.0,
+        0.0
+      ],
+      "perimeter": 0.31410319508905105,
+      "cylinder_sides": 96,
+      "quadrature_order": 8,
+      "definition": "sigma=nu*grad(u)-p*I; body outward normal; Q1 pressure interpolation"
+    },
+    "divergence_L2": 0.03423938222274731,
+    "nodal_trapezoid_inlet_flux": 0.08197146702156595,
+    "inlet_FE_order": 1,
+    "actual_inlet_flux": 0.08197146702156595,
+    "global_coefficients": [
+      1.208997393867417,
+      0.40679705994998744
+    ]
+  },
+  {
+    "label": "blind_results",
+    "case": "dfg20_fine",
+    "kind": "dfg",
+    "arm": "blind8_1",
+    "accepted": true,
+    "returncode": 0,
+    "timeout": false,
+    "wall_seconds": 292.65416610299144,
+    "work": {
+      "attempted-steps": 60,
+      "accepted-steps": 60,
+      "rejected-attempts": 0,
+      "unrecovered-failed-steps": 0,
+      "newton-iterations": 93,
+      "linear-solve-attempts": 33,
+      "ksp-iterations": 33,
+      "line-search-calls": 33,
+      "line-search-trials": 33,
+      "line-search-reductions": 0,
+      "accepted-damped-updates": 0
+    },
+    "failed_checks": [],
+    "gate_exception": null,
+    "boundary": "Actual inlet/lid and stationary-wall traces verified",
+    "pressure_span": 0.14718564681529858,
+    "functionals": {
+      "CD": 5.5751352830063095,
+      "CL": 0.0106224606364847,
+      "dp": 0.11588189847568048,
+      "pressure_force": [
+        0.007265597954799803,
+        1.3680301223766146e-05
+      ],
+      "viscous_force": [
+        0.003884672611212818,
+        7.56462004920326e-06
+      ],
+      "closed_normal": [
+        0.0,
+        0.0
+      ],
+      "perimeter": 0.3141452472285463,
+      "cylinder_sides": 192,
+      "quadrature_order": 8,
+      "definition": "sigma=nu*grad(u)-p*I; body outward normal; Q1 pressure interpolation"
+    },
+    "divergence_L2": 0.022133321968145388,
+    "nodal_trapezoid_inlet_flux": 0.08199286675539147,
+    "inlet_FE_order": 1,
+    "actual_inlet_flux": 0.08199286675539147,
+    "global_coefficients": [
+      1.2444235332371862,
+      0.41186352025947087
+    ]
+  },
+  {
+    "label": "blind_results",
+    "case": "dfg20_fine",
+    "kind": "dfg",
+    "arm": "blind8_0",
+    "accepted": true,
+    "returncode": 0,
+    "timeout": false,
+    "wall_seconds": 292.65423749305774,
+    "work": {
+      "attempted-steps": 60,
+      "accepted-steps": 60,
+      "rejected-attempts": 0,
+      "unrecovered-failed-steps": 0,
+      "newton-iterations": 93,
+      "linear-solve-attempts": 33,
+      "ksp-iterations": 33,
+      "line-search-calls": 33,
+      "line-search-trials": 33,
+      "line-search-reductions": 0,
+      "accepted-damped-updates": 0
+    },
+    "failed_checks": [],
+    "gate_exception": null,
+    "boundary": "Actual inlet/lid and stationary-wall traces verified",
+    "pressure_span": 0.14721642356227368,
+    "functionals": {
+      "CD": 5.57523578336589,
+      "CL": 0.01062278810847421,
+      "dp": 0.1158714671747374,
+      "pressure_force": [
+        0.007265797488663868,
+        1.3680942764957035e-05
+      ],
+      "viscous_force": [
+        0.0038846740780679144,
+        7.564633451991388e-06
+      ],
+      "closed_normal": [
+        0.0,
+        0.0
+      ],
+      "perimeter": 0.3141452472285463,
+      "cylinder_sides": 192,
+      "quadrature_order": 8,
+      "definition": "sigma=nu*grad(u)-p*I; body outward normal; Q1 pressure interpolation"
+    },
+    "divergence_L2": 0.022172991274233216,
+    "nodal_trapezoid_inlet_flux": 0.08199286675539147,
+    "inlet_FE_order": 1,
+    "actual_inlet_flux": 0.08199286675539147,
+    "global_coefficients": [
+      1.208997393867417,
+      0.40679705994998744
+    ]
+  },
+  {
+    "label": "blind_results",
+    "case": "dfg20_fine",
+    "kind": "dfg",
+    "arm": "blind8_2",
+    "accepted": true,
+    "returncode": 0,
+    "timeout": false,
+    "wall_seconds": 292.66064184496645,
+    "work": {
+      "attempted-steps": 60,
+      "accepted-steps": 60,
+      "rejected-attempts": 0,
+      "unrecovered-failed-steps": 0,
+      "newton-iterations": 93,
+      "linear-solve-attempts": 33,
+      "ksp-iterations": 33,
+      "line-search-calls": 33,
+      "line-search-trials": 33,
+      "line-search-reductions": 0,
+      "accepted-damped-updates": 0
+    },
+    "failed_checks": [],
+    "gate_exception": null,
+    "boundary": "Actual inlet/lid and stationary-wall traces verified",
+    "pressure_span": 0.1472102384047672,
+    "functionals": {
+      "CD": 5.575208879589164,
+      "CL": 0.010622731683926556,
+      "dp": 0.11587254965558519,
+      "pressure_force": [
+        0.007265745401038499,
+        1.3680814667144872e-05
+      ],
+      "viscous_force": [
+        0.0038846723581398316,
+        7.564648700708247e-06
+      ],
+      "closed_normal": [
+        0.0,
+        0.0
+      ],
+      "perimeter": 0.3141452472285463,
+      "cylinder_sides": 192,
+      "quadrature_order": 8,
+      "definition": "sigma=nu*grad(u)-p*I; body outward normal; Q1 pressure interpolation"
+    },
+    "divergence_L2": 0.022154738525695095,
+    "nodal_trapezoid_inlet_flux": 0.08199286675539147,
+    "inlet_FE_order": 1,
+    "actual_inlet_flux": 0.08199286675539147,
+    "global_coefficients": [
+      1.21901495928366,
+      0.41016772784222044
+    ]
+  }
+]

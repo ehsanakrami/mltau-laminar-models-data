@@ -1,0 +1,58 @@
+% Learned multipliers studied (Section 2, Table op-models). Sources: old article method.tex:84-100,137-199;
+% deployment_methods_cmame.tex:43-135; adaptivity_method.tex:33-150; causal_specification.tex:20-31;
+% supplement_methods.tex:115-127; supplement_pressure_learning_20261018.tex:140-160; brick3d.tex:4-14;
+% supplement_brick3d.tex:95-137; verification/headroom/PROTOCOL.md (X4). Source of every number: NUMBERS.md of this section.
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}L{0.075\linewidth}L{0.165\linewidth}L{0.12\linewidth}L{0.215\linewidth}L{0.19\linewidth}L{0.165\linewidth}@{}}
+\toprule
+Model & Inputs & Outputs, base law, bounds & Training target & Training & Matched control\\
+\midrule
+\multicolumn{6}{@{}l}{\textit{Production solver, two dimensions}}\\
+ML-S &
+21 cell features of the SH solution (P\'eclet numbers, strain, rotation, pressure derivatives, \dots) &
+one $c_K$ on SH, $[0.002,60]$ &
+per-cell teacher fields minimizing $e_u$ subject to $e_p\le1.25e_p^{\mathrm{SH}}$, $\ediv\le1.20\,\ediv^{\mathrm{SH}}$;
+42 training configurations &
+tanh network, two hidden layers of width 64; one of eight candidates, chosen on eight validation configurations; backoff towards SH when deployed &
+validation constant $c=1/16$; no same-target constant\\
+$R_D$, $R_S$ (six) &
+14 features of the preceding accepted state &
+$c_{M,K}$, $c_{C,K}$ on the metric law with a physical clock, $[0.002,60]$ &
+one constant pair per case (one of 49), three corpora of 50 cases &
+two tanh layers of 16 units, squared loss on deployed log multipliers; $R_S$ adds a trajectory penalty &
+same-target pair; metric law; tuned pair $(2,1/2)$\\
+Pressure ridge &
+24 features of an SH solution started from zero interior velocity &
+one $c_K$ on SH, $[0.004,30]$ &
+45 per-cell teacher fields (of 56 planned) minimizing $e_u^2/(4s_u^2)+e_p^2/s_p^2$ plus a neighbour penalty
+($s_u$, $s_p$: SH errors) &
+weighted ridge regression, penalty $10^{-3}$; chosen among eight candidates on 16 validation cases &
+same-target constant $c_0=0.249$\\
+\midrule
+\multicolumn{6}{@{}l}{\textit{Open solver, three dimensions}}\\
+3D ridge (R1$'$) &
+22 dimensionless diagnostics of the SH solution, force and mesh &
+$c_{M,K}$, $c_{C,K}$ on SH, $[1/128,4]$ &
+per-cell teacher fields after six projected descent steps on $F$; 960 cells of six flows on two meshes &
+affine rule fitted by weighted least squares (slope penalty 0.01) &
+same-target pair $(0.403,0.118)$; validation pair $(1,1/128)$; continuous pair $(0.607,1/128)$, refitted after the tests of that study\\
+R3$'$ & as R1$'$ & as R1$'$ &
+mean of $F$ over the twelve training cases of R1$'$ &
+affine rule through the discrete adjoint, at most 200 iterations &
+family pair of the twelve training cases; continuous pair; controls as R1\\
+\midrule
+\multicolumn{6}{@{}l}{\textit{Open solver, two dimensions (216 training cases of two planar families)}}\\
+R1 &
+22 diagnostics of the SH solution &
+$c_{M,K}$, $c_{C,K}$ on SH, $[1/128,4]$ &
+per-cell oracle fields (bounded quasi-Newton on $F$, at most 300 iterations) &
+ridge regression, penalty 0.01, case-balanced weights &
+family pair; casewise geometric-mean replacement; five permutations\\
+R2 & as R1 & as R1 & oracle fields with neighbour penalty $10^{-2}$ & as R1 & as R1\\
+R3 & as R1 & as R1 & mean of $F$ over the training cases &
+affine rule through the discrete adjoint, at most 300 iterations; also on one quarter and one half of the flows &
+as R1\\
+R4 & as R1 & as R1 & as R3 & 22-16-16-2 tanh network trained as R3, at most 500 iterations (reached by all three seeds); of three seeds
+the one with the lowest mean $F$ on 16 validation cases & as R1\\
+\bottomrule
+\end{tabular}

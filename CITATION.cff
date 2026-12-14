@@ -1,8 +1,8 @@
 cff-version: 1.2.0
-message: "Please cite this model/data archive when using these artifacts. The associated manuscript remains under author review."
-title: "Learned stabilization of incompressible flow models and numerical evidence"
+message: "Please cite this repository, with the version used, when using its code, models or records. The associated manuscript is not yet published."
+title: "Learned stabilization of incompressible flow: open study, trained models and numerical records"
 type: dataset
-version: 0.1.1
+version: 0.2.0
 authors:
   - family-names: Akrami
     given-names: Ehsan
@@ -15,7 +15,15 @@ keywords:
   - incompressible flow
   - stabilization
   - machine learning
-doi: 10.5281/zenodo.24046881
+  - SUPG
+  - PSPG
+  - discrete adjoint
+  - benchmark
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24046881
+    description: "Zenodo archive of version 0.1.1"
 license: MIT
-date-released: 2026-11-08
-url: https://github.com/ehsanakrami/mltau-laminar-models-data/tree/v0.1.1
+date-released: 2026-12-14
+url: https://github.com/ehsanakrami/mltau-laminar-models-data/tree/v0.2.0
+repository-code: https://github.com/ehsanakrami/mltau-laminar-models-data

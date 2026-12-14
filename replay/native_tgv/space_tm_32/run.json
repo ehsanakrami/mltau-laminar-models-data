@@ -1,0 +1,16 @@
+{
+  "case": "space_tm_32",
+  "model": "tm",
+  "n": 32,
+  "dt": 0.000625,
+  "end": 0.05,
+  "returncode": 0,
+  "expected_steps": 80,
+  "stop_records": 80,
+  "accepted": 80,
+  "terminal": true,
+  "wall_seconds": 14.017331705996185,
+  "core": 3,
+  "config_sha256": "28d149abe28d266225e4e72c254d0ed47dfc85aec4c61a64728b095a2f0aeb0f",
+  "solution_sha256": "a6aedcd0239fa297c96700116042cc02878c124ed852fa1a7a5b13b8cf0656a3"
+}

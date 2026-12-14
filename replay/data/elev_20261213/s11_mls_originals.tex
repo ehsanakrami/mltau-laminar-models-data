@@ -1,0 +1,25 @@
+% Comparison configurations of the ML-S study; values as archived.
+\begin{table}[!htbp]\centering\small
+\begin{tabular}{lrrrrr}\toprule
+Configuration & $e_u/e_u^{\mathrm{SH}}$ & $e_p/e_p^{\mathrm{SH}}$ & $\ediv/\ediv^{\mathrm{SH}}$ & $e_u^{\mathrm{best}}/e_u$ & $\alpha$\\\midrule
+MMS $64\times8$, $Q_1$ & 0.207 & 0.120 & 1.167 & 1.255 & 1\\
+MMS $96\times12$, $Q_1$ & 0.210 & 0.119 & 1.092 & 0.700 & 1\\
+MMS $128^2$, $Q_1$ & 0.658 & 1.059 & 1.003 & 0.816 & 1\\
+Kovasznay $128^2$, $Q_1$ & 0.441 & 0.273 & 0.873 & 1.022 & 1\\
+Cavity $64^2$, $Q_1$ & 0.886 & -- & 1.113 & 0.943 & 0.5\\
+MMS $128^2$, $Q_2$ & 0.280 & 0.983 & 0.850 & 0.806 & 1\\
+Kovasznay $128^2$, $Q_2$ & 0.677 & 0.951 & 0.829 & 1.000 & 1\\
+\bottomrule\end{tabular}
+\caption{Seven configurations seen during the development of ML-S,
+re-evaluated with the trained network. For the analytical cases $e_u$ is the
+velocity $L^2$ error and $e_p$ the mean-free pressure error; $\ediv$ is the $L^2$
+norm of the computed divergence. For the cavity, $e_u$ is the 34-point
+centreline RMS discrepancy to the data of \citet{Ghia1982}, and no pressure
+error is assigned. The first three ratio columns are ML-S/SH (below 1 favours
+ML-S). The fourth divides the error of the best accepted recorded control,
+including the constants and the earlier spatial network, by that of ML-S
+(above 1 favours ML-S); this per-case best is an evaluation benchmark, not a
+deployable selector. $\alpha$ is the weight of the learned correction kept by
+the ML-S backoff (1: full field; 1/2: damped field). All norms are checked at
+10 and 20 Gauss points per coordinate.}
+\label{tab:spatial-originals}\end{table}

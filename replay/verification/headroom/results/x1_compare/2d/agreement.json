@@ -1,0 +1,575 @@
+{
+ "first": "x1_compare/2d/first_all.jsonl",
+ "second": "x1_compare/2d/final_all.jsonl",
+ "cases_first": 150,
+ "cases_second": 180,
+ "common": 150,
+ "only_first": 0,
+ "only_second": 30,
+ "status_changes": [
+  {
+   "key": "[[\"layer\", 4.0, 1.5], 0.00625, [16, 16]]",
+   "arm": "ST",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 4.0, 1.5], 0.00625, [16, 16]]",
+   "arm": "cal_SH",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 4.0, 1.5], 0.00625, [16, 16]]",
+   "arm": "cal_coth",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 4.0, 1.5], 0.00625, [16, 16]]",
+   "arm": "coth",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 4.0, 1.5], 0.00625, [16, 16]]",
+   "arm": "metric",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 4.0, 1.5], 0.00625, [32, 32]]",
+   "arm": "ST",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 4.0, 1.5], 0.00625, [32, 32]]",
+   "arm": "cal_coth",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 4.0, 1.5], 0.00625, [32, 32]]",
+   "arm": "coth",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 4.0, 1.5], 0.00625, [32, 32]]",
+   "arm": "metric",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 4.0, 1.5], 0.00625, [64, 64]]",
+   "arm": "SH",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 4.0, 1.5], 0.00625, [64, 64]]",
+   "arm": "cal_SH",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 4.0, 1.5], 0.00625, [8, 8]]",
+   "arm": "cal_SH",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 4.0, 1.5], 0.00625, [8, 8]]",
+   "arm": "cal_coth",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 4.0, 1.5], 0.00625, [8, 8]]",
+   "arm": "coth",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 4.0, 1.5], 0.00625, [8, 8]]",
+   "arm": "metric",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 4.0, 1.5], 0.0125, [16, 16]]",
+   "arm": "ST",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 4.0, 1.5], 0.0125, [16, 16]]",
+   "arm": "coth",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 4.0, 1.5], 0.0125, [16, 16]]",
+   "arm": "metric",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 4.0, 1.5], 0.0125, [32, 32]]",
+   "arm": "SH",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 4.0, 1.5], 0.0125, [32, 32]]",
+   "arm": "metric",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 4.0, 1.5], 0.0125, [64, 64]]",
+   "arm": "ST",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 4.0, 1.5], 0.0125, [64, 64]]",
+   "arm": "coth",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 4.0, 1.5], 0.0125, [8, 8]]",
+   "arm": "cal_coth",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 4.0, 1.5], 0.0125, [8, 8]]",
+   "arm": "coth",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 8.0, 1.0], 0.00625, [16, 16]]",
+   "arm": "SH",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 8.0, 1.0], 0.00625, [16, 16]]",
+   "arm": "ST",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 8.0, 1.0], 0.00625, [16, 16]]",
+   "arm": "cal_SH",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 8.0, 1.0], 0.00625, [16, 16]]",
+   "arm": "cal_coth",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 8.0, 1.0], 0.00625, [16, 16]]",
+   "arm": "coth",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 8.0, 1.0], 0.00625, [16, 16]]",
+   "arm": "metric",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 8.0, 1.0], 0.00625, [32, 32]]",
+   "arm": "SH",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 8.0, 1.0], 0.00625, [32, 32]]",
+   "arm": "ST",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 8.0, 1.0], 0.00625, [32, 32]]",
+   "arm": "cal_SH",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 8.0, 1.0], 0.00625, [32, 32]]",
+   "arm": "coth",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 8.0, 1.0], 0.00625, [64, 64]]",
+   "arm": "SH",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 8.0, 1.0], 0.00625, [64, 64]]",
+   "arm": "cal_SH",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 8.0, 1.0], 0.00625, [8, 8]]",
+   "arm": "cal_SH",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 8.0, 1.0], 0.0125, [16, 16]]",
+   "arm": "ST",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 8.0, 1.0], 0.0125, [16, 16]]",
+   "arm": "coth",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 8.0, 1.0], 0.0125, [32, 32]]",
+   "arm": "SH",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"layer\", 8.0, 1.0], 0.0125, [8, 8]]",
+   "arm": "coth",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"planar\", \"P\", 1.1, 1.75], 0.00625, [16, 16]]",
+   "arm": "cal_coth",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"planar\", \"P\", 1.1, 1.75], 0.00625, [16, 16]]",
+   "arm": "coth",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"planar\", \"P\", 1.1, 1.75], 0.00625, [32, 32]]",
+   "arm": "SH",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"planar\", \"P\", 1.6, 2.25], 0.00625, [16, 16]]",
+   "arm": "cal_coth",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"planar\", \"P\", 1.6, 2.25], 0.00625, [16, 16]]",
+   "arm": "coth",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"planar\", \"P\", 1.6, 2.25], 0.00625, [32, 32]]",
+   "arm": "SH",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"planar\", \"S\", 1.1, 1.75], 0.00625, [16, 16]]",
+   "arm": "ST",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"planar\", \"S\", 1.1, 1.75], 0.00625, [16, 16]]",
+   "arm": "coth",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"planar\", \"S\", 1.1, 1.75], 0.00625, [32, 32]]",
+   "arm": "SH",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"planar\", \"S\", 1.1, 1.75], 0.00625, [64, 64]]",
+   "arm": "metric",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"planar\", \"S\", 1.1, 1.75], 0.00625, [8, 8]]",
+   "arm": "metric",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"planar\", \"S\", 1.6, 2.25], 0.00625, [16, 16]]",
+   "arm": "SH",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"planar\", \"S\", 1.6, 2.25], 0.00625, [16, 16]]",
+   "arm": "ST",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"planar\", \"S\", 1.6, 2.25], 0.00625, [32, 32]]",
+   "arm": "SH",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"planar\", \"S\", 1.6, 2.25], 0.00625, [32, 32]]",
+   "arm": "cal_SH",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"planar\", \"S\", 1.6, 2.25], 0.00625, [32, 32]]",
+   "arm": "metric",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"planar\", \"S\", 1.6, 2.25], 0.00625, [64, 64]]",
+   "arm": "SH",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"planar\", \"S\", 1.6, 2.25], 0.00625, [64, 64]]",
+   "arm": "ST",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"planar\", \"S\", 1.6, 2.25], 0.00625, [64, 64]]",
+   "arm": "cal_SH",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"planar\", \"S\", 1.6, 2.25], 0.00625, [64, 64]]",
+   "arm": "cal_coth",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"planar\", \"S\", 1.6, 2.25], 0.00625, [64, 64]]",
+   "arm": "coth",
+   "first": "failed",
+   "second": "ok"
+  },
+  {
+   "key": "[[\"planar\", \"S\", 1.6, 2.25], 0.00625, [64, 64]]",
+   "arm": "metric",
+   "first": "failed",
+   "second": "ok"
+  }
+ ],
+ "relative_difference": {
+  "SH/H1": {
+   "n": 137,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"layer\", 4.0, 1.5], 0.00625, [32, 32]]"
+  },
+  "SH/d": {
+   "n": 137,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"layer\", 4.0, 1.5], 0.00625, [32, 32]]"
+  },
+  "SH/p": {
+   "n": 137,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"layer\", 4.0, 1.5], 0.00625, [32, 32]]"
+  },
+  "SH/u": {
+   "n": 137,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"layer\", 4.0, 1.5], 0.00625, [32, 32]]"
+  },
+  "ST/H1": {
+   "n": 140,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"layer\", 4.0, 1.5], 0.00625, [64, 64]]"
+  },
+  "ST/d": {
+   "n": 140,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"layer\", 4.0, 1.5], 0.00625, [64, 64]]"
+  },
+  "ST/p": {
+   "n": 140,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"layer\", 4.0, 1.5], 0.00625, [64, 64]]"
+  },
+  "ST/u": {
+   "n": 140,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"layer\", 4.0, 1.5], 0.00625, [64, 64]]"
+  },
+  "cal_SH/H1": {
+   "n": 141,
+   "max": 8.73987337333783e-11,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"layer\", 4.0, 1.5], 0.0125, [32, 32]]"
+  },
+  "cal_SH/d": {
+   "n": 141,
+   "max": 2.6225554389584506e-09,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"layer\", 4.0, 1.5], 0.0125, [32, 32]]"
+  },
+  "cal_SH/p": {
+   "n": 141,
+   "max": 3.1884085316756446e-10,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"layer\", 4.0, 1.5], 0.0125, [32, 32]]"
+  },
+  "cal_SH/u": {
+   "n": 141,
+   "max": 1.1882618855133737e-09,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"planar\", \"P\", 1.6, 2.25], 0.00625, [16, 16]]"
+  },
+  "cal_coth/H1": {
+   "n": 142,
+   "max": 0.9173009052104835,
+   "median": 1.636230461584224e-16,
+   "above_1e_6": 2,
+   "worst_case": "[[\"layer\", 4.0, 1.5], 0.00625, [64, 64]]"
+  },
+  "cal_coth/d": {
+   "n": 142,
+   "max": 0.7286772235836646,
+   "median": 3.428458828427938e-16,
+   "above_1e_6": 3,
+   "worst_case": "[[\"layer\", 4.0, 1.5], 0.00625, [64, 64]]"
+  },
+  "cal_coth/p": {
+   "n": 142,
+   "max": 0.9904624131040821,
+   "median": 2.469809003995479e-14,
+   "above_1e_6": 2,
+   "worst_case": "[[\"layer\", 4.0, 1.5], 0.00625, [64, 64]]"
+  },
+  "cal_coth/u": {
+   "n": 142,
+   "max": 0.9776129854001198,
+   "median": 6.734829055222739e-15,
+   "above_1e_6": 2,
+   "worst_case": "[[\"layer\", 4.0, 1.5], 0.00625, [64, 64]]"
+  },
+  "coth/H1": {
+   "n": 136,
+   "max": 3.049014885768155e-15,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"layer\", 4.0, 1.5], 0.00625, [64, 64]]"
+  },
+  "coth/d": {
+   "n": 136,
+   "max": 2.304468022038454e-15,
+   "median": 1.779850278554456e-16,
+   "above_1e_6": 0,
+   "worst_case": "[[\"planar\", \"S\", 1.6, 2.25], 0.05, [8, 8]]"
+  },
+  "coth/p": {
+   "n": 136,
+   "max": 4.9661558758006785e-12,
+   "median": 1.6020455912237625e-14,
+   "above_1e_6": 0,
+   "worst_case": "[[\"layer\", 4.0, 1.5], 0.2, [128, 128]]"
+  },
+  "coth/u": {
+   "n": 136,
+   "max": 3.9288623026632045e-12,
+   "median": 2.6785485773285876e-15,
+   "above_1e_6": 0,
+   "worst_case": "[[\"layer\", 4.0, 1.5], 0.2, [128, 128]]"
+  },
+  "metric/H1": {
+   "n": 140,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"layer\", 4.0, 1.5], 0.00625, [64, 64]]"
+  },
+  "metric/d": {
+   "n": 140,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"layer\", 4.0, 1.5], 0.00625, [64, 64]]"
+  },
+  "metric/p": {
+   "n": 140,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"layer\", 4.0, 1.5], 0.00625, [64, 64]]"
+  },
+  "metric/u": {
+   "n": 140,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"layer\", 4.0, 1.5], 0.00625, [64, 64]]"
+  }
+ },
+ "pairs": {
+  "cal_SH": {
+   "n": 141,
+   "max_log_cM": 3.452277293286693e-08,
+   "max_log_cC": 0.0,
+   "max_dF": 1.1894165652392985e-09,
+   "median_dF": 0.0
+  },
+  "cal_coth": {
+   "n": 142,
+   "max_log_cM": 3.4316587707901927,
+   "max_log_cC": 0.668999997466649,
+   "max_dF": 8.712678187008688,
+   "median_dF": 2.353672812205332e-14
+  }
+ }
+}

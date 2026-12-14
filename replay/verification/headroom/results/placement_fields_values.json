@@ -1,0 +1,53 @@
+{
+ "case": {
+  "flow": [
+   "planar",
+   "P",
+   1.1,
+   1.75
+  ],
+  "nu": 0.0125,
+  "grid": [
+   32,
+   32
+  ]
+ },
+ "case_tex": "P$(1.1,1.75)$, $\\nu=0.0125$, $n=32$",
+ "why": "the median of the pressure ratio of the per-cell field to the per-case pair over the 10 cases at $n=32$",
+ "candidates": 10,
+ "median_ratio": 0.43755841675942164,
+ "wall_share": {
+  "SH": 0.30203569831058225,
+  "Pair": 0.17445354989467013,
+  "Rule": 0.28317814059269153,
+  "Cell": 0.27938882625227124
+ },
+ "ratios": {
+  "SH": 2.037096190305222,
+  "Rule": 0.6185022754026124,
+  "Cell": 0.44712148936984847
+ },
+ "ratios_u": {
+  "SH": 1.667977095056401,
+  "Rule": 1.0647468416199404,
+  "Cell": 0.7437803512232741
+ },
+ "pair": [
+  0.5087725062587538,
+  0.007812500000000002
+ ],
+ "rule_cM_ratio": 5.906183435954635,
+ "rule_cM_logstd": 0.4641621799908871,
+ "rule_cM_gm": 0.646090136219039,
+ "cell_cM_wall1": 0.3031233935795549,
+ "cell_cM_int": 0.27747773875947257,
+ "rule_cM_wall1": 0.31478138793304783,
+ "rule_cM_int": 0.713376691394458,
+ "cell_cC_on_bound": 0.537109375,
+ "rule_cC_on_bound": 1.0,
+ "checks": {
+  "percell_p_rel_diff": 1.0974332553814747e-10,
+  "pair_p_rel_diff": 0.0,
+  "SH_p_rel_diff": 0.0
+ }
+}

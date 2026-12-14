@@ -1,0 +1,68 @@
+[contraction] reference speed scale [0, 1.996022e+00]; raw pressure scale +-4.205988e+00
+[contraction] |e_u| scale LogNorm [0.001, 5.528679e-01] (values below the floor take the lowest colour); e_p scale +-2.063081e+00
+[contraction] printed sh                   e_u 1.522396251344989e-01 -> 0.152; e_p(raw) 2.537874404147851e-01 -> 0.254
+[contraction] printed analytic_constant_0  e_u 7.536639255741094e-02 -> 0.0754; e_p(raw) 3.602232484043406e-01 -> 0.360
+[contraction] printed ridge_affine_0       e_u 7.329700361726776e-02 -> 0.0733; e_p(raw) 3.225600084334302e-01 -> 0.323
+[contraction] printed rsecant_0            e_u 7.456318610885565e-02 -> 0.0746; e_p(raw) 3.183440371069229e-01 -> 0.318
+[contraction]   reference speed    min +8.953274e-06 max +1.996022e+00
+[contraction]   reference pressure min -1.494690e+00 max +4.205988e+00
+[contraction]   e_u      sh                   min +3.552634e-05 max +5.528679e-01 (full-resolution extract: [3.5526341586039854e-05, 0.5528678738041726])
+[contraction]   e_p      sh                   min -1.655547e+00 max +1.680265e+00 (full-resolution extract: [-1.6555468746468218, 1.6802645767620177])
+[contraction]   e_u      analytic_constant_0  min +6.255070e-05 max +4.400892e-01 (full-resolution extract: [6.255070469808857e-05, 0.44008918140955394])
+[contraction]   e_p      analytic_constant_0  min -1.152518e+00 max +2.063081e+00 (full-resolution extract: [-1.152518277248411, 2.0630806063447285])
+[contraction]   e_u      ridge_affine_0       min +2.166794e-05 max +4.469169e-01 (full-resolution extract: [2.166794327701746e-05, 0.44691687866415974])
+[contraction]   e_p      ridge_affine_0       min -1.272072e+00 max +1.967123e+00 (full-resolution extract: [-1.272071894646444, 1.9671234257835317])
+[contraction]   e_u      rsecant_0            min +2.846754e-05 max +4.621046e-01 (full-resolution extract: [2.846753691365969e-05, 0.4621046029694473])
+[contraction]   e_p      rsecant_0            min -1.316826e+00 max +1.944548e+00 (full-resolution extract: [-1.3168257084600783, 1.944547559470169])
+[supp_atlas_contraction.pdf] compacted: fonts subset, 12 field rasters JPEG q88, metadata removed
+[supp_atlas_contraction] figures/elev_20261213/supp_atlas_contraction.pdf 190.7 kB (before compaction 878.8 kB) Page size:       453.54 x 400.26 pts sha256 f7afee979fe6764108fd5b81e163e2208ed71f4d855f1ef11a17bd36edb31535
+[supp_atlas_contraction] pdffonts:
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+ZCOFHX+LMRoman7-Regular              Type 1C           WinAnsi          yes yes no      10  0
+GFEMIP+LMRoman7-Regular              Type 1C           WinAnsi          yes yes no      20  0
+AMWYZY+LMMathItalic8-Regular         Type 1C           Custom           yes yes no      23  0
+LWNKUO+LMMathSymbols5-Regular        Type 1C           Custom           yes yes no      28  0
+YLSPVF+LMRoman5-Regular              Type 1C           WinAnsi          yes yes no      30  0
+QSYPGQ+LMRoman8-Regular              Type 1C           WinAnsi          yes yes no      33  0
+DQLEER+LMMathItalic5-Regular         Type 1C           WinAnsi          yes yes no      35  0
+XHFRZF+LMRoman8-Regular              Type 1C           WinAnsi          yes yes no      37  0
+LPSIFV+LMMathSymbols8-Regular        Type 1C           Custom           yes yes no      39  0
+BHDLCM+LMMathItalic10-Bold           Type 1C           WinAnsi          yes yes no      41  0
+YPVUUF+LMRoman6-Regular              Type 1C           WinAnsi          yes yes no      43  0
+IDLPDJ+LMMathItalic6-Regular         Type 1C           WinAnsi          yes yes no      45  0
+
+[obstacle] reference speed scale [0, 1.539678e+00]; raw pressure scale +-2.965650e+00
+[obstacle] |e_u| scale LogNorm [0.001, 5.063026e-01] (values below the floor take the lowest colour); e_p scale +-1.729068e+00
+[obstacle] printed sh                   e_u 1.301995842443719e-01 -> 0.130; e_p(raw) 1.998940623359076e-01 -> 0.200
+[obstacle] printed analytic_constant_0  e_u 6.665080101949021e-02 -> 0.0667; e_p(raw) 1.593624471983764e-01 -> 0.159
+[obstacle] printed ridge_affine_0       e_u 6.378014404753077e-02 -> 0.0638; e_p(raw) 1.436227372752472e-01 -> 0.144
+[obstacle] printed rdeploy_0            e_u 6.424246691333924e-02 -> 0.0642; e_p(raw) 1.523698853570080e-01 -> 0.152
+[obstacle]   reference speed    min +3.397258e-05 max +1.539678e+00
+[obstacle]   reference pressure min -9.086566e-01 max +2.965650e+00
+[obstacle]   e_u      sh                   min +1.302492e-04 max +5.063026e-01 (full-resolution extract: [0.00013024916066048826, 0.5063026037085252])
+[obstacle]   e_p      sh                   min -1.481418e+00 max +1.729068e+00 (full-resolution extract: [-1.4814178724254752, 1.7290684129555056])
+[obstacle]   e_u      analytic_constant_0  min +5.819782e-05 max +3.955259e-01 (full-resolution extract: [5.819782416926063e-05, 0.39552588411374284])
+[obstacle]   e_p      analytic_constant_0  min -1.382651e+00 max +1.721088e+00 (full-resolution extract: [-1.3826509965008604, 1.7210879451730139])
+[obstacle]   e_u      ridge_affine_0       min +1.286858e-04 max +4.010689e-01 (full-resolution extract: [0.00012868584717639015, 0.4010689326603968])
+[obstacle]   e_p      ridge_affine_0       min -1.394342e+00 max +1.727033e+00 (full-resolution extract: [-1.3943424377281013, 1.727032814429974])
+[obstacle]   e_u      rdeploy_0            min +1.861050e-05 max +4.118990e-01 (full-resolution extract: [1.8610497957722087e-05, 0.4118990249700008])
+[obstacle]   e_p      rdeploy_0            min -1.419856e+00 max +1.727706e+00 (full-resolution extract: [-1.4198556655838028, 1.727706091877398])
+[supp_atlas_obstacle.pdf] compacted: fonts subset, 12 field rasters JPEG q88, metadata removed
+[supp_atlas_obstacle] figures/elev_20261213/supp_atlas_obstacle.pdf 176.3 kB (before compaction 886.9 kB) Page size:       453.54 x 400.26 pts sha256 448e5fdb06f255a9c5a57e7a8d21a36cb381e24861e1265504fa5df9098df99e
+[supp_atlas_obstacle] pdffonts:
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+ZCOFHX+LMRoman7-Regular              Type 1C           WinAnsi          yes yes no      10  0
+AMWYZY+LMMathItalic8-Regular         Type 1C           Custom           yes yes no      23  0
+GFEMIP+LMRoman7-Regular              Type 1C           WinAnsi          yes yes no      25  0
+LWNKUO+LMMathSymbols5-Regular        Type 1C           Custom           yes yes no      29  0
+YLSPVF+LMRoman5-Regular              Type 1C           WinAnsi          yes yes no      31  0
+QSYPGQ+LMRoman8-Regular              Type 1C           WinAnsi          yes yes no      34  0
+DQLEER+LMMathItalic5-Regular         Type 1C           WinAnsi          yes yes no      36  0
+HRSDJP+LMRoman8-Regular              Type 1C           WinAnsi          yes yes no      38  0
+LPSIFV+LMMathSymbols8-Regular        Type 1C           Custom           yes yes no      40  0
+BHDLCM+LMMathItalic10-Bold           Type 1C           WinAnsi          yes yes no      42  0
+YPVUUF+LMRoman6-Regular              Type 1C           WinAnsi          yes yes no      44  0
+IDLPDJ+LMMathItalic6-Regular         Type 1C           WinAnsi          yes yes no      46  0
+

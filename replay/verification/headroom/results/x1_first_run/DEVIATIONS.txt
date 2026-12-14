@@ -1,0 +1,6 @@
+Corrected 13 December 2026, 03:15 UTC (the earlier note in this file was wrong about the three-dimensional set).
+D1 (robust_solve gains the interpolant start) was applied at 01:44:26Z. The 144 two-dimensional cases with n <= 64
+were complete before it; the six two-dimensional cases with n = 128 on record and all 36 stretched-mesh cases ran
+with the D1 code. The three-dimensional set started at about 01:49Z with the D1 code, before the D2 corrections were
+written (02:06:46Z); its first 40 cases (n = 6 and 8) finished with the D1 code, the later ones with the D2 code.
+See reports/RUN_LEDGER.md of the elevation record for the full ledger and the decision to recompute the pre-D2 part.

@@ -131,11 +131,14 @@
       "sha256": "a1d990453d19455e9b363ae726c7809d366dd906d0fea5f12d4eaad955d70425"
     }
   ],
-  "publication_status": "Published model/data release0.1.1; model and numerical bytes unchanged from0.1.0.",
+  "publication_status": "Release 0.2.0 adds the open study (replay/) and the accepted-history network weights; model and numerical bytes of 0.1.1 are unchanged.",
   "private_solver_included": false,
   "training_source_included": false,
   "manuscript_source_included": false,
   "reserved_DOI": "10.5281/zenodo.24046881",
   "DOI": "10.5281/zenodo.24046881",
-  "licence": "MIT"
+  "licence": "MIT",
+  "open_study_included": true,
+  "replay_source": "Numerical replay archive of the manuscript edition of 13 December 2026 (checksums in replay/SHA256SUMS); machine paths in archived logs replaced by placeholders",
+  "accepted_history_networks_source": "https://github.com/ehsanakrami/pc-aistab-models, commit c2179d13e0c6c5456f3ac25303c46cf3f8d413fd, releases/2026-09-20_mltau_causal"
 }

@@ -1,0 +1,2 @@
+n = 8: largest relative difference of the scores between the two factorisations: 3.86e-16; seconds default 36.1, nested dissection 34.7
+exit 0

@@ -1,0 +1,412 @@
+{
+  "scope": "archived six-cycle functional summaries; vector-Laplacian/do-nothing, 74250 cells",
+  "native_rows": 18,
+  "source_sha256": {
+    "spatial_results.json": "1c58a3ddfd933c5621164b28a3242015d145a948847241dd9d896b54dbf4c5db",
+    "official_periodic_summary.json": "59ae3707327df9a6a7ad356d03ab888125b9d59fdf681c0251d639b0c34ad404"
+  },
+  "reference_probe_y": 0.199999,
+  "solver_probe_y": 0.2,
+  "primary_reference": [
+    6,
+    4
+  ],
+  "method_step_reference_rows": [
+    {
+      "arm": "rsecant_1",
+      "dt": 0.005,
+      "reference": [
+        6,
+        4
+      ],
+      "lift_amplitude": 0.5465597406093466,
+      "pressure_minimum": 1.5466246731560018,
+      "pressure_maximum": 1.3572948811875183
+    },
+    {
+      "arm": "rsecant_2",
+      "dt": 0.005,
+      "reference": [
+        6,
+        4
+      ],
+      "lift_amplitude": 0.5528599459730106,
+      "pressure_minimum": 1.8206815450541258,
+      "pressure_maximum": 1.5844274139037773
+    },
+    {
+      "arm": "rdeploy_0",
+      "dt": 0.005,
+      "reference": [
+        6,
+        4
+      ],
+      "lift_amplitude": 0.5275207738179897,
+      "pressure_minimum": 1.8567122511984406,
+      "pressure_maximum": 1.611597866296806
+    },
+    {
+      "arm": "rsecant_0",
+      "dt": 0.005,
+      "reference": [
+        6,
+        4
+      ],
+      "lift_amplitude": 0.5416281532252931,
+      "pressure_minimum": 2.076308172704786,
+      "pressure_maximum": 1.79595888864545
+    },
+    {
+      "arm": "rdeploy_1",
+      "dt": 0.005,
+      "reference": [
+        6,
+        4
+      ],
+      "lift_amplitude": 0.5587398144197205,
+      "pressure_minimum": 1.485860277106907,
+      "pressure_maximum": 1.3109694554481328
+    },
+    {
+      "arm": "rdeploy_2",
+      "dt": 0.005,
+      "reference": [
+        6,
+        4
+      ],
+      "lift_amplitude": 0.5489873255207468,
+      "pressure_minimum": 1.7897471098898072,
+      "pressure_maximum": 1.5581657716160149
+    },
+    {
+      "arm": "rsecant_2",
+      "dt": 0.0025,
+      "reference": [
+        6,
+        4
+      ],
+      "lift_amplitude": 0.49883595585370316,
+      "pressure_minimum": 1.9199762329096692,
+      "pressure_maximum": 1.7950279415709036
+    },
+    {
+      "arm": "rsecant_1",
+      "dt": 0.0025,
+      "reference": [
+        6,
+        4
+      ],
+      "lift_amplitude": 0.48989938379412334,
+      "pressure_minimum": 1.623480135505028,
+      "pressure_maximum": 1.5221639442300572
+    },
+    {
+      "arm": "rdeploy_0",
+      "dt": 0.0025,
+      "reference": [
+        6,
+        4
+      ],
+      "lift_amplitude": 0.44623341676893136,
+      "pressure_minimum": 1.9571725321081392,
+      "pressure_maximum": 1.8256130535528092
+    },
+    {
+      "arm": "rsecant_0",
+      "dt": 0.0025,
+      "reference": [
+        6,
+        4
+      ],
+      "lift_amplitude": 0.4682904898115696,
+      "pressure_minimum": 2.1964554017024676,
+      "pressure_maximum": 2.0472713214817553
+    },
+    {
+      "arm": "rdeploy_1",
+      "dt": 0.0025,
+      "reference": [
+        6,
+        4
+      ],
+      "lift_amplitude": 0.5140849443021522,
+      "pressure_minimum": 1.5582948137800425,
+      "pressure_maximum": 1.4679532235792945
+    },
+    {
+      "arm": "rdeploy_2",
+      "dt": 0.0025,
+      "reference": [
+        6,
+        4
+      ],
+      "lift_amplitude": 0.48999017563526615,
+      "pressure_minimum": 1.8855309889761713,
+      "pressure_maximum": 1.7630932486064612
+    },
+    {
+      "arm": "rsecant_1",
+      "dt": 0.005,
+      "reference": [
+        5,
+        4
+      ],
+      "lift_amplitude": 0.5252476230239992,
+      "pressure_minimum": 1.5254344764374248,
+      "pressure_maximum": 1.34792779004121
+    },
+    {
+      "arm": "rsecant_2",
+      "dt": 0.005,
+      "reference": [
+        5,
+        4
+      ],
+      "lift_amplitude": 0.5318439439502791,
+      "pressure_minimum": 1.7888673876678571,
+      "pressure_maximum": 1.569105658282082
+    },
+    {
+      "arm": "rdeploy_0",
+      "dt": 0.005,
+      "reference": [
+        5,
+        4
+      ],
+      "lift_amplitude": 0.5053138069320835,
+      "pressure_minimum": 1.8235013442898733,
+      "pressure_maximum": 1.595563791194893
+    },
+    {
+      "arm": "rsecant_0",
+      "dt": 0.005,
+      "reference": [
+        5,
+        4
+      ],
+      "lift_amplitude": 0.5200842464063372,
+      "pressure_minimum": 2.034584512889457,
+      "pressure_maximum": 1.775091476736621
+    },
+    {
+      "arm": "rdeploy_1",
+      "dt": 0.005,
+      "reference": [
+        5,
+        4
+      ],
+      "lift_amplitude": 0.5380001717301702,
+      "pressure_minimum": 1.4670256445788954,
+      "pressure_maximum": 1.3028168638878532
+    },
+    {
+      "arm": "rdeploy_2",
+      "dt": 0.005,
+      "reference": [
+        5,
+        4
+      ],
+      "lift_amplitude": 0.5277893067036686,
+      "pressure_minimum": 1.7591321423657988,
+      "pressure_maximum": 1.543532509476632
+    },
+    {
+      "arm": "rsecant_2",
+      "dt": 0.0025,
+      "reference": [
+        5,
+        4
+      ],
+      "lift_amplitude": 0.42331194044213133,
+      "pressure_minimum": 1.8816695178595644,
+      "pressure_maximum": 1.7702772036454768
+    },
+    {
+      "arm": "rsecant_1",
+      "dt": 0.0025,
+      "reference": [
+        5,
+        4
+      ],
+      "lift_amplitude": 0.4130286520451813,
+      "pressure_minimum": 1.5975191649540235,
+      "pressure_maximum": 1.5059079835751288
+    },
+    {
+      "arm": "rdeploy_0",
+      "dt": 0.0025,
+      "reference": [
+        5,
+        4
+      ],
+      "lift_amplitude": 0.3627823462963895,
+      "pressure_minimum": 1.9173170074438906,
+      "pressure_maximum": 1.799910142689173
+    },
+    {
+      "arm": "rsecant_0",
+      "dt": 0.0025,
+      "reference": [
+        5,
+        4
+      ],
+      "lift_amplitude": 0.3881633583643104,
+      "pressure_minimum": 2.146636423229275,
+      "pressure_maximum": 2.0146677654814544
+    },
+    {
+      "arm": "rdeploy_1",
+      "dt": 0.0025,
+      "reference": [
+        5,
+        4
+      ],
+      "lift_amplitude": 0.4408589086679472,
+      "pressure_minimum": 1.5350480824185344,
+      "pressure_maximum": 1.4533849461734911
+    },
+    {
+      "arm": "rdeploy_2",
+      "dt": 0.0025,
+      "reference": [
+        5,
+        4
+      ],
+      "lift_amplitude": 0.4131331259620632,
+      "pressure_minimum": 1.848658532874277,
+      "pressure_maximum": 1.739336698652252
+    },
+    {
+      "arm": "rsecant_1",
+      "dt": 0.005,
+      "reference": [
+        6,
+        2
+      ],
+      "lift_amplitude": 0.5300851073484909,
+      "pressure_minimum": 1.541608076014604,
+      "pressure_maximum": 1.3586630908464248
+    },
+    {
+      "arm": "rsecant_2",
+      "dt": 0.005,
+      "reference": [
+        6,
+        2
+      ],
+      "lift_amplitude": 0.5366142151324514,
+      "pressure_minimum": 1.8131498164383166,
+      "pressure_maximum": 1.5866653951196714
+    },
+    {
+      "arm": "rdeploy_0",
+      "dt": 0.005,
+      "reference": [
+        6,
+        2
+      ],
+      "lift_amplitude": 0.5103544066648353,
+      "pressure_minimum": 1.8488498541252374,
+      "pressure_maximum": 1.6139398928751119
+    },
+    {
+      "arm": "rsecant_0",
+      "dt": 0.005,
+      "reference": [
+        6,
+        2
+      ],
+      "lift_amplitude": 0.5249743429022699,
+      "pressure_minimum": 2.066430454468469,
+      "pressure_maximum": 1.7990068993975703
+    },
+    {
+      "arm": "rdeploy_1",
+      "dt": 0.005,
+      "reference": [
+        6,
+        2
+      ],
+      "lift_amplitude": 0.542707714094484,
+      "pressure_minimum": 1.4814013395635635,
+      "pressure_maximum": 1.312160268513114
+    },
+    {
+      "arm": "rdeploy_2",
+      "dt": 0.005,
+      "reference": [
+        6,
+        2
+      ],
+      "lift_amplitude": 0.5326008925691857,
+      "pressure_minimum": 1.7824992791780576,
+      "pressure_maximum": 1.5603031876278473
+    },
+    {
+      "arm": "rsecant_2",
+      "dt": 0.0025,
+      "reference": [
+        6,
+        2
+      ],
+      "lift_amplitude": 0.4417381888791458,
+      "pressure_minimum": 1.9108867092938713,
+      "pressure_maximum": 1.798664207745519
+    },
+    {
+      "arm": "rsecant_1",
+      "dt": 0.0025,
+      "reference": [
+        6,
+        2
+      ],
+      "lift_amplitude": 0.4317834705359905,
+      "pressure_minimum": 1.6173200443929674,
+      "pressure_maximum": 1.5245521962508048
+    },
+    {
+      "arm": "rdeploy_0",
+      "dt": 0.0025,
+      "reference": [
+        6,
+        2
+      ],
+      "lift_amplitude": 0.3831426270426149,
+      "pressure_minimum": 1.9477155026504616,
+      "pressure_maximum": 1.8293892086575254
+    },
+    {
+      "arm": "rsecant_0",
+      "dt": 0.0025,
+      "reference": [
+        6,
+        2
+      ],
+      "lift_amplitude": 0.40771266890542196,
+      "pressure_minimum": 2.184634216284853,
+      "pressure_maximum": 2.052061288076419
+    },
+    {
+      "arm": "rdeploy_1",
+      "dt": 0.0025,
+      "reference": [
+        6,
+        2
+      ],
+      "lift_amplitude": 0.4587244990672469,
+      "pressure_minimum": 1.552778764872582,
+      "pressure_maximum": 1.4700935288305055
+    },
+    {
+      "arm": "rdeploy_2",
+      "dt": 0.0025,
+      "reference": [
+        6,
+        2
+      ],
+      "lift_amplitude": 0.4318846063183025,
+      "pressure_minimum": 1.8767817903024593,
+      "pressure_maximum": 1.7665834531928588
+    }
+  ]
+}

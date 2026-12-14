@@ -1,0 +1,1243 @@
+[server:130092] mca_base_component_repository_open: unable to open mca_mtl_psm: libpsm_infinipath.so.1: cannot open shared object file: No such file or directory (ignored)
+============================================
+  MTFSI Simulation Driver
+============================================
+  Config: config.conf
+  Processes: 1
+  Mode: LINS
+  Viscous form: symmetric_gradient
+============================================
+
+
+=== INSSolver ===
+Turbulence model: No turbulence model (laminar)
+Number of turbulence DOFs: 0
+Requires wall distance: no
+Coupling mode: monolithic
+Jacobian method: hand_coded
+Viscous form: symmetric_gradient
+
+--- Setting up INSSolver ---
+Periodic BCs active: ghost DOF send_list size = 0, n_constrained_dofs = 99
+Taylor-Green Vortex IC set: u=sin(2*pi*x)cos(2*pi*y), v=-cos(2*pi*x)sin(2*pi*y)
+[OSS-PATH] method=supg_pspg_lsic use_oss=no refresh=per_step omega=0.5 divfree=YES R_mom_eff=YES ncdo_jac=no (jac_supg=Y jac_pspg=n jac_gls=n)
+Setup complete.
+
+=== Starting transient simulation ===
+
+--- Step 1, t = 0.000625, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0369289
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=4.06914e-05 < 0.0369289 (accepted)
+Newton 0: ||R|| = 0.0369289, ||delta|| = 8.02953, alpha = 1
+  Newton iter 1: ||R|| = 4.06914e-05
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.73067e-10 < 4.06914e-05 (accepted)
+Newton 1: ||R|| = 4.06914e-05, ||delta|| = 0.0142866, alpha = 1
+  Newton iter 2: ||R|| = 1.73067e-10
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=3.49243e-15 < 1.73067e-10 (accepted)
+Newton 2: ||R|| = 1.73067e-10, ||delta|| = 1.16959e-08, alpha = 1
+  Newton iter 3: ||R|| = 3.49243e-15
+  Newton converged in 4 iterations, ||R|| = 3.49243e-15
+[nonlinear-stop] step=1 time=6.25000000000000013e-04 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=3.69289284519351835e-02 final-residual=3.49242744220369665e-15 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 2, t = 0.00125, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.207579
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=0.00014113 < 0.207579 (accepted)
+Newton 0: ||R|| = 0.207579, ||delta|| = 2.25037, alpha = 1
+  Newton iter 1: ||R|| = 0.00014113
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.13474e-09 < 0.00014113 (accepted)
+Newton 1: ||R|| = 0.00014113, ||delta|| = 0.0472361, alpha = 1
+  Newton iter 2: ||R|| = 2.13474e-09
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=3.70577e-15 < 2.13474e-09 (accepted)
+Newton 2: ||R|| = 2.13474e-09, ||delta|| = 1.93588e-07, alpha = 1
+  Newton iter 3: ||R|| = 3.70577e-15
+  Newton converged in 4 iterations, ||R|| = 3.70577e-15
+[nonlinear-stop] step=2 time=1.25000000000000003e-03 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=2.07578553318551046e-01 final-residual=3.70576777979724526e-15 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 3, t = 0.001875, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.227444
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=0.000127738 < 0.227444 (accepted)
+Newton 0: ||R|| = 0.227444, ||delta|| = 1.79076, alpha = 1
+  Newton iter 1: ||R|| = 0.000127738
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.6234e-09 < 0.000127738 (accepted)
+Newton 1: ||R|| = 0.000127738, ||delta|| = 0.0637311, alpha = 1
+  Newton iter 2: ||R|| = 1.6234e-09
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=5.30255e-15 < 1.6234e-09 (accepted)
+Newton 2: ||R|| = 1.6234e-09, ||delta|| = 1.29403e-07, alpha = 1
+  Newton iter 3: ||R|| = 5.30255e-15
+  Newton converged in 4 iterations, ||R|| = 5.30255e-15
+[nonlinear-stop] step=3 time=1.87499999999999993e-03 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=2.27444143984241648e-01 final-residual=5.30255490997633896e-15 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 4, t = 0.0025, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.170716
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=7.72335e-05 < 0.170716 (accepted)
+Newton 0: ||R|| = 0.170716, ||delta|| = 1.2859, alpha = 1
+  Newton iter 1: ||R|| = 7.72335e-05
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=7.94422e-10 < 7.72335e-05 (accepted)
+Newton 1: ||R|| = 7.72335e-05, ||delta|| = 0.0510286, alpha = 1
+  Newton iter 2: ||R|| = 7.94422e-10
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=5.60841e-15 < 7.94422e-10 (accepted)
+Newton 2: ||R|| = 7.94422e-10, ||delta|| = 5.35518e-08, alpha = 1
+  Newton iter 3: ||R|| = 5.60841e-15
+  Newton converged in 4 iterations, ||R|| = 5.60841e-15
+[nonlinear-stop] step=4 time=2.50000000000000005e-03 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=1.70715753445034812e-01 final-residual=5.60840783933403450e-15 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 5, t = 0.003125, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.127585
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=4.77853e-05 < 0.127585 (accepted)
+Newton 0: ||R|| = 0.127585, ||delta|| = 0.885728, alpha = 1
+  Newton iter 1: ||R|| = 4.77853e-05
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=4.06052e-10 < 4.77853e-05 (accepted)
+Newton 1: ||R|| = 4.77853e-05, ||delta|| = 0.0378895, alpha = 1
+  Newton iter 2: ||R|| = 4.06052e-10
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=5.54083e-15 < 4.06052e-10 (accepted)
+Newton 2: ||R|| = 4.06052e-10, ||delta|| = 2.55625e-08, alpha = 1
+  Newton iter 3: ||R|| = 5.54083e-15
+  Newton converged in 4 iterations, ||R|| = 5.54083e-15
+[nonlinear-stop] step=5 time=3.12500000000000017e-03 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=1.27585461522949667e-01 final-residual=5.54082753157839254e-15 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 6, t = 0.00375, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0988279
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=3.13843e-05 < 0.0988279 (accepted)
+Newton 0: ||R|| = 0.0988279, ||delta|| = 0.599594, alpha = 1
+  Newton iter 1: ||R|| = 3.13843e-05
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.07721e-10 < 3.13843e-05 (accepted)
+Newton 1: ||R|| = 3.13843e-05, ||delta|| = 0.0268142, alpha = 1
+  Newton iter 2: ||R|| = 2.07721e-10
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=5.45656e-15 < 2.07721e-10 (accepted)
+Newton 2: ||R|| = 2.07721e-10, ||delta|| = 1.19313e-08, alpha = 1
+  Newton iter 3: ||R|| = 5.45656e-15
+  Newton converged in 4 iterations, ||R|| = 5.45656e-15
+[nonlinear-stop] step=6 time=3.75000000000000029e-03 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=9.88278613190000654e-02 final-residual=5.45655775748340756e-15 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 7, t = 0.004375, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0812158
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.17347e-05 < 0.0812158 (accepted)
+Newton 0: ||R|| = 0.0812158, ||delta|| = 0.404418, alpha = 1
+  Newton iter 1: ||R|| = 2.17347e-05
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.05431e-10 < 2.17347e-05 (accepted)
+Newton 1: ||R|| = 2.17347e-05, ||delta|| = 0.018495, alpha = 1
+  Newton iter 2: ||R|| = 1.05431e-10
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=5.67916e-15 < 1.05431e-10 (accepted)
+Newton 2: ||R|| = 1.05431e-10, ||delta|| = 5.28715e-09, alpha = 1
+  Newton iter 3: ||R|| = 5.67916e-15
+  Newton converged in 4 iterations, ||R|| = 5.67916e-15
+[nonlinear-stop] step=7 time=4.37500000000000042e-03 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=8.12157709756086421e-02 final-residual=5.67916177022400834e-15 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 8, t = 0.005, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0710382
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.56392e-05 < 0.0710382 (accepted)
+Newton 0: ||R|| = 0.0710382, ||delta|| = 0.273976, alpha = 1
+  Newton iter 1: ||R|| = 1.56392e-05
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=5.3939e-11 < 1.56392e-05 (accepted)
+Newton 1: ||R|| = 1.56392e-05, ||delta|| = 0.012625, alpha = 1
+  Newton iter 2: ||R|| = 5.3939e-11
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=5.17904e-15 < 5.3939e-11 (accepted)
+Newton 2: ||R|| = 5.3939e-11, ||delta|| = 2.30197e-09, alpha = 1
+  Newton iter 3: ||R|| = 5.17904e-15
+  Newton converged in 4 iterations, ||R|| = 5.17904e-15
+[nonlinear-stop] step=8 time=5.00000000000000010e-03 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=7.10381619215184057e-02 final-residual=5.17903721264816065e-15 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 9, t = 0.005625, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0653283
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.15787e-05 < 0.0653283 (accepted)
+Newton 0: ||R|| = 0.0653283, ||delta|| = 0.18724, alpha = 1
+  Newton iter 1: ||R|| = 1.15787e-05
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.82137e-11 < 1.15787e-05 (accepted)
+Newton 1: ||R|| = 1.15787e-05, ||delta|| = 0.00861132, alpha = 1
+  Newton iter 2: ||R|| = 2.82137e-11
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=5.22251e-15 < 2.82137e-11 (accepted)
+Newton 2: ||R|| = 2.82137e-11, ||delta|| = 1.01512e-09, alpha = 1
+  Newton iter 3: ||R|| = 5.22251e-15
+  Newton converged in 4 iterations, ||R|| = 5.22251e-15
+[nonlinear-stop] step=9 time=5.62499999999999979e-03 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=6.53283089258363536e-02 final-residual=5.22250717871132812e-15 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 10, t = 0.00625, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0621298
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=8.77659e-06 < 0.0621298 (accepted)
+Newton 0: ||R|| = 0.0621298, ||delta|| = 0.129307, alpha = 1
+  Newton iter 1: ||R|| = 8.77659e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.5207e-11 < 8.77659e-06 (accepted)
+Newton 1: ||R|| = 8.77659e-06, ||delta|| = 0.00590164, alpha = 1
+  Newton iter 2: ||R|| = 1.5207e-11
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=5.46382e-15 < 1.5207e-11 (accepted)
+Newton 2: ||R|| = 1.5207e-11, ||delta|| = 4.59724e-10, alpha = 1
+  Newton iter 3: ||R|| = 5.46382e-15
+  Newton converged in 4 iterations, ||R|| = 5.46382e-15
+[nonlinear-stop] step=10 time=6.24999999999999948e-03 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=6.21297661640299315e-02 final-residual=5.46381559107774543e-15 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 11, t = 0.006875, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0603032
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=6.79605e-06 < 0.0603032 (accepted)
+Newton 0: ||R|| = 0.0603032, ||delta|| = 0.0902097, alpha = 1
+  Newton iter 1: ||R|| = 6.79605e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=8.47621e-12 < 6.79605e-06 (accepted)
+Newton 1: ||R|| = 6.79605e-06, ||delta|| = 0.00407544, alpha = 1
+  Newton iter 2: ||R|| = 8.47621e-12
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=5.90172e-15 < 8.47621e-12 (accepted)
+Newton 2: ||R|| = 8.47621e-12, ||delta|| = 2.13291e-10, alpha = 1
+  Newton iter 3: ||R|| = 5.90172e-15
+  Newton converged in 4 iterations, ||R|| = 5.90172e-15
+[nonlinear-stop] step=11 time=6.87499999999999917e-03 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=6.03031539234167510e-02 final-residual=5.90172207061709157e-15 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 12, t = 0.0075, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0592272
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=5.37369e-06 < 0.0592272 (accepted)
+Newton 0: ||R|| = 0.0592272, ||delta|| = 0.0634667, alpha = 1
+  Newton iter 1: ||R|| = 5.37369e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=4.89468e-12 < 5.37369e-06 (accepted)
+Newton 1: ||R|| = 5.37369e-06, ||delta|| = 0.0028392, alpha = 1
+  Newton iter 2: ||R|| = 4.89468e-12
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=5.79297e-15 < 4.89468e-12 (accepted)
+Newton 2: ||R|| = 4.89468e-12, ||delta|| = 1.00892e-10, alpha = 1
+  Newton iter 3: ||R|| = 5.79297e-15
+  Newton converged in 4 iterations, ||R|| = 5.79297e-15
+[nonlinear-stop] step=12 time=7.49999999999999886e-03 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.92271918347260576e-02 final-residual=5.79296856311183086e-15 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 13, t = 0.008125, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0585699
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=4.34262e-06 < 0.0585699 (accepted)
+Newton 0: ||R|| = 0.0585699, ||delta|| = 0.0449175, alpha = 1
+  Newton iter 1: ||R|| = 4.34262e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.93343e-12 < 4.34262e-06 (accepted)
+Newton 1: ||R|| = 4.34262e-06, ||delta|| = 0.00199649, alpha = 1
+  Newton iter 2: ||R|| = 2.93343e-12
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=5.71226e-15 < 2.93343e-12 (accepted)
+Newton 2: ||R|| = 2.93343e-12, ||delta|| = 5.24769e-11, alpha = 1
+  Newton iter 3: ||R|| = 5.71226e-15
+  Newton converged in 4 iterations, ||R|| = 5.71226e-15
+[nonlinear-stop] step=13 time=8.12499999999999854e-03 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.85698634123652598e-02 final-residual=5.71226395934006690e-15 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 14, t = 0.00875, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0581522
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=3.59276e-06 < 0.0581522 (accepted)
+Newton 0: ||R|| = 0.0581522, ||delta|| = 0.0319012, alpha = 1
+  Newton iter 1: ||R|| = 3.59276e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.82928e-12 < 3.59276e-06 (accepted)
+Newton 1: ||R|| = 3.59276e-06, ||delta|| = 0.00141847, alpha = 1
+  Newton iter 2: ||R|| = 1.82928e-12
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=5.22013e-15 < 1.82928e-12 (accepted)
+Newton 2: ||R|| = 1.82928e-12, ||delta|| = 3.8548e-11, alpha = 1
+  Newton iter 3: ||R|| = 5.22013e-15
+  Newton converged in 4 iterations, ||R|| = 5.22013e-15
+[nonlinear-stop] step=14 time=8.74999999999999910e-03 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.81522484353849331e-02 final-residual=5.22013284722434100e-15 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 15, t = 0.009375, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0578757
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=3.04862e-06 < 0.0578757 (accepted)
+Newton 0: ||R|| = 0.0578757, ||delta|| = 0.0227192, alpha = 1
+  Newton iter 1: ||R|| = 3.04862e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.19065e-12 < 3.04862e-06 (accepted)
+Newton 1: ||R|| = 3.04862e-06, ||delta|| = 0.00102139, alpha = 1
+  Newton iter 2: ||R|| = 1.19065e-12
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=5.62781e-15 < 1.19065e-12 (accepted)
+Newton 2: ||R|| = 1.19065e-12, ||delta|| = 3.91756e-11, alpha = 1
+  Newton iter 3: ||R|| = 5.62781e-15
+  Newton converged in 4 iterations, ||R|| = 5.62781e-15
+[nonlinear-stop] step=15 time=9.37499999999999965e-03 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.78757390094689905e-02 final-residual=5.62781024847450728e-15 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 16, t = 0.01, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0576845
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.6564e-06 < 0.0576845 (accepted)
+Newton 0: ||R|| = 0.0576845, ||delta|| = 0.0162975, alpha = 1
+  Newton iter 1: ||R|| = 2.6564e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=8.14219e-13 < 2.6564e-06 (accepted)
+Newton 1: ||R|| = 2.6564e-06, ||delta|| = 0.000751113, alpha = 1
+  Newton iter 2: ||R|| = 8.14219e-13
+  Newton converged in 3 iterations, ||R|| = 8.14219e-13
+[nonlinear-stop] step=16 time=1.00000000000000002e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.76844866380983035e-02 final-residual=8.14219249008607284e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 17, t = 0.010625, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.057546
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.37639e-06 < 0.057546 (accepted)
+Newton 0: ||R|| = 0.057546, ||delta|| = 0.0119763, alpha = 1
+  Newton iter 1: ||R|| = 2.37639e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=5.88291e-13 < 2.37639e-06 (accepted)
+Newton 1: ||R|| = 2.37639e-06, ||delta|| = 0.000572438, alpha = 1
+  Newton iter 2: ||R|| = 5.88291e-13
+  Newton converged in 3 iterations, ||R|| = 5.88291e-13
+[nonlinear-stop] step=17 time=1.06250000000000008e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.75459875895098158e-02 final-residual=5.88291471610219054e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 18, t = 0.01125, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0574408
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.17859e-06 < 0.0574408 (accepted)
+Newton 0: ||R|| = 0.0574408, ||delta|| = 0.00935113, alpha = 1
+  Newton iter 1: ||R|| = 2.17859e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=4.51448e-13 < 2.17859e-06 (accepted)
+Newton 1: ||R|| = 2.17859e-06, ||delta|| = 0.000461455, alpha = 1
+  Newton iter 2: ||R|| = 4.51448e-13
+  Newton converged in 3 iterations, ||R|| = 4.51448e-13
+[nonlinear-stop] step=18 time=1.12500000000000013e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.74408427116217465e-02 final-residual=4.51448069238884650e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 19, t = 0.011875, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0573572
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.0402e-06 < 0.0573572 (accepted)
+Newton 0: ||R|| = 0.0573572, ||delta|| = 0.00809296, alpha = 1
+  Newton iter 1: ||R|| = 2.0402e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=3.67278e-13 < 2.0402e-06 (accepted)
+Newton 1: ||R|| = 2.0402e-06, ||delta|| = 0.000399708, alpha = 1
+  Newton iter 2: ||R|| = 3.67278e-13
+  Newton converged in 3 iterations, ||R|| = 3.67278e-13
+[nonlinear-stop] step=19 time=1.18750000000000019e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.73572087108919354e-02 final-residual=3.67277702856331912e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 20, t = 0.0125, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0572877
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.94411e-06 < 0.0572877 (accepted)
+Newton 0: ||R|| = 0.0572877, ||delta|| = 0.00779293, alpha = 1
+  Newton iter 1: ||R|| = 1.94411e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=3.16586e-13 < 1.94411e-06 (accepted)
+Newton 1: ||R|| = 1.94411e-06, ||delta|| = 0.000371125, alpha = 1
+  Newton iter 2: ||R|| = 3.16586e-13
+  Newton converged in 3 iterations, ||R|| = 3.16586e-13
+[nonlinear-stop] step=20 time=1.25000000000000024e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.72877062861154515e-02 final-residual=3.16586188785590726e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 21, t = 0.013125, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0572277
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.87771e-06 < 0.0572277 (accepted)
+Newton 0: ||R|| = 0.0572277, ||delta|| = 0.00801489, alpha = 1
+  Newton iter 1: ||R|| = 1.87771e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.86836e-13 < 1.87771e-06 (accepted)
+Newton 1: ||R|| = 1.87771e-06, ||delta|| = 0.000362308, alpha = 1
+  Newton iter 2: ||R|| = 2.86836e-13
+  Newton converged in 3 iterations, ||R|| = 2.86836e-13
+[nonlinear-stop] step=21 time=1.31250000000000030e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.72276515032076813e-02 final-residual=2.86835677652151368e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 22, t = 0.01375, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.057174
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.83191e-06 < 0.057174 (accepted)
+Newton 0: ||R|| = 0.057174, ||delta|| = 0.00844536, alpha = 1
+  Newton iter 1: ||R|| = 1.83191e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.68747e-13 < 1.83191e-06 (accepted)
+Newton 1: ||R|| = 1.83191e-06, ||delta|| = 0.000363785, alpha = 1
+  Newton iter 2: ||R|| = 2.68747e-13
+  Newton converged in 3 iterations, ||R|| = 2.68747e-13
+[nonlinear-stop] step=22 time=1.37500000000000035e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.71740199559473139e-02 final-residual=2.68746983233210619e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 23, t = 0.014375, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0571248
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.8003e-06 < 0.0571248 (accepted)
+Newton 0: ||R|| = 0.0571248, ||delta|| = 0.00891871, alpha = 1
+  Newton iter 1: ||R|| = 1.8003e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.58949e-13 < 1.8003e-06 (accepted)
+Newton 1: ||R|| = 1.8003e-06, ||delta|| = 0.000369883, alpha = 1
+  Newton iter 2: ||R|| = 2.58949e-13
+  Newton converged in 3 iterations, ||R|| = 2.58949e-13
+[nonlinear-stop] step=23 time=1.43750000000000041e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.71248272490765679e-02 final-residual=2.58949071519573397e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 24, t = 0.015, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0570788
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.77842e-06 < 0.0570788 (accepted)
+Newton 0: ||R|| = 0.0570788, ||delta|| = 0.00936319, alpha = 1
+  Newton iter 1: ||R|| = 1.77842e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.5243e-13 < 1.77842e-06 (accepted)
+Newton 1: ||R|| = 1.77842e-06, ||delta|| = 0.000377596, alpha = 1
+  Newton iter 2: ||R|| = 2.5243e-13
+  Newton converged in 3 iterations, ||R|| = 2.5243e-13
+[nonlinear-stop] step=24 time=1.50000000000000046e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.70787514700188681e-02 final-residual=2.52429761170935558e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 25, t = 0.015625, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0570349
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.76321e-06 < 0.0570349 (accepted)
+Newton 0: ||R|| = 0.0570349, ||delta|| = 0.00975351, alpha = 1
+  Newton iter 1: ||R|| = 1.76321e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.49964e-13 < 1.76321e-06 (accepted)
+Newton 1: ||R|| = 1.76321e-06, ||delta|| = 0.00038547, alpha = 1
+  Newton iter 2: ||R|| = 2.49964e-13
+  Newton converged in 3 iterations, ||R|| = 2.49964e-13
+[nonlinear-stop] step=25 time=1.56250000000000035e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.70348991895389124e-02 final-residual=2.49964248717939881e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 26, t = 0.01625, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0569927
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.75256e-06 < 0.0569927 (accepted)
+Newton 0: ||R|| = 0.0569927, ||delta|| = 0.010085, alpha = 1
+  Newton iter 1: ||R|| = 1.75256e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.48765e-13 < 1.75256e-06 (accepted)
+Newton 1: ||R|| = 1.75256e-06, ||delta|| = 0.000392871, alpha = 1
+  Newton iter 2: ||R|| = 2.48765e-13
+  Newton converged in 3 iterations, ||R|| = 2.48765e-13
+[nonlinear-stop] step=26 time=1.62500000000000040e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.69926581412499855e-02 final-residual=2.48764924208184850e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 27, t = 0.016875, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0569516
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.74502e-06 < 0.0569516 (accepted)
+Newton 0: ||R|| = 0.0569516, ||delta|| = 0.0103615, alpha = 1
+  Newton iter 1: ||R|| = 1.74502e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.47746e-13 < 1.74502e-06 (accepted)
+Newton 1: ||R|| = 1.74502e-06, ||delta|| = 0.000399572, alpha = 1
+  Newton iter 2: ||R|| = 2.47746e-13
+  Newton converged in 3 iterations, ||R|| = 2.47746e-13
+[nonlinear-stop] step=27 time=1.68750000000000046e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.69516031081148746e-02 final-residual=2.47746324983377051e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 28, t = 0.0175, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0569114
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.73961e-06 < 0.0569114 (accepted)
+Newton 0: ||R|| = 0.0569114, ||delta|| = 0.0105896, alpha = 1
+  Newton iter 1: ||R|| = 1.73961e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.47774e-13 < 1.73961e-06 (accepted)
+Newton 1: ||R|| = 1.73961e-06, ||delta|| = 0.000405539, alpha = 1
+  Newton iter 2: ||R|| = 2.47774e-13
+  Newton converged in 3 iterations, ||R|| = 2.47774e-13
+[nonlinear-stop] step=28 time=1.75000000000000051e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.69114349629420771e-02 final-residual=2.47774135979400028e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 29, t = 0.018125, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0568719
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.73566e-06 < 0.0568719 (accepted)
+Newton 0: ||R|| = 0.0568719, ||delta|| = 0.0107766, alpha = 1
+  Newton iter 1: ||R|| = 1.73566e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.47897e-13 < 1.73566e-06 (accepted)
+Newton 1: ||R|| = 1.73566e-06, ||delta|| = 0.000410826, alpha = 1
+  Newton iter 2: ||R|| = 2.47897e-13
+  Newton converged in 3 iterations, ||R|| = 2.47897e-13
+[nonlinear-stop] step=29 time=1.81250000000000057e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.68719406590942125e-02 final-residual=2.47897190724344399e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 30, t = 0.01875, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.056833
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.7327e-06 < 0.056833 (accepted)
+Newton 0: ||R|| = 0.056833, ||delta|| = 0.0109293, alpha = 1
+  Newton iter 1: ||R|| = 1.7327e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.48911e-13 < 1.7327e-06 (accepted)
+Newton 1: ||R|| = 1.7327e-06, ||delta|| = 0.000415513, alpha = 1
+  Newton iter 2: ||R|| = 2.48911e-13
+  Newton converged in 3 iterations, ||R|| = 2.48911e-13
+[nonlinear-stop] step=30 time=1.87500000000000062e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.68329666365567018e-02 final-residual=2.48911462965817728e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 31, t = 0.019375, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0567944
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.73043e-06 < 0.0567944 (accepted)
+Newton 0: ||R|| = 0.0567944, ||delta|| = 0.0110535, alpha = 1
+  Newton iter 1: ||R|| = 1.73043e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.4924e-13 < 1.73043e-06 (accepted)
+Newton 1: ||R|| = 1.73043e-06, ||delta|| = 0.000419691, alpha = 1
+  Newton iter 2: ||R|| = 2.4924e-13
+  Newton converged in 3 iterations, ||R|| = 2.4924e-13
+[nonlinear-stop] step=31 time=1.93750000000000068e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.67944009282061735e-02 final-residual=2.49239610951398930e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 32, t = 0.02, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0567562
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.72861e-06 < 0.0567562 (accepted)
+Newton 0: ||R|| = 0.0567562, ||delta|| = 0.0111545, alpha = 1
+  Newton iter 1: ||R|| = 1.72861e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.5021e-13 < 1.72861e-06 (accepted)
+Newton 1: ||R|| = 1.72861e-06, ||delta|| = 0.000423441, alpha = 1
+  Newton iter 2: ||R|| = 2.5021e-13
+  Newton converged in 3 iterations, ||R|| = 2.5021e-13
+[nonlinear-stop] step=32 time=2.00000000000000074e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.67561609777522333e-02 final-residual=2.50209652540144233e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 33, t = 0.020625, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0567182
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.72711e-06 < 0.0567182 (accepted)
+Newton 0: ||R|| = 0.0567182, ||delta|| = 0.0112363, alpha = 1
+  Newton iter 1: ||R|| = 1.72711e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.51015e-13 < 1.72711e-06 (accepted)
+Newton 1: ||R|| = 1.72711e-06, ||delta|| = 0.000426839, alpha = 1
+  Newton iter 2: ||R|| = 2.51015e-13
+  Newton converged in 3 iterations, ||R|| = 2.51015e-13
+[nonlinear-stop] step=33 time=2.06250000000000079e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.67181852519534069e-02 final-residual=2.51015012675124923e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 34, t = 0.02125, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0566804
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.72582e-06 < 0.0566804 (accepted)
+Newton 0: ||R|| = 0.0566804, ||delta|| = 0.0113026, alpha = 1
+  Newton iter 1: ||R|| = 1.72582e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.51785e-13 < 1.72582e-06 (accepted)
+Newton 1: ||R|| = 1.72582e-06, ||delta|| = 0.000429945, alpha = 1
+  Newton iter 2: ||R|| = 2.51785e-13
+  Newton converged in 3 iterations, ||R|| = 2.51785e-13
+[nonlinear-stop] step=34 time=2.12500000000000085e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.66804274023257199e-02 final-residual=2.51785342152371852e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 35, t = 0.021875, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0566429
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.72467e-06 < 0.0566429 (accepted)
+Newton 0: ||R|| = 0.0566429, ||delta|| = 0.011356, alpha = 1
+  Newton iter 1: ||R|| = 1.72467e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.52465e-13 < 1.72467e-06 (accepted)
+Newton 1: ||R|| = 1.72467e-06, ||delta|| = 0.000432812, alpha = 1
+  Newton iter 2: ||R|| = 2.52465e-13
+  Newton converged in 3 iterations, ||R|| = 2.52465e-13
+[nonlinear-stop] step=35 time=2.18750000000000090e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.66428521589348241e-02 final-residual=2.52465118626302564e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 36, t = 0.0225, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0566054
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.72362e-06 < 0.0566054 (accepted)
+Newton 0: ||R|| = 0.0566054, ||delta|| = 0.0113991, alpha = 1
+  Newton iter 1: ||R|| = 1.72362e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.53019e-13 < 1.72362e-06 (accepted)
+Newton 1: ||R|| = 1.72362e-06, ||delta|| = 0.000435484, alpha = 1
+  Newton iter 2: ||R|| = 2.53019e-13
+  Newton converged in 3 iterations, ||R|| = 2.53019e-13
+[nonlinear-stop] step=36 time=2.25000000000000096e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.66054324134973169e-02 final-residual=2.53018677183325666e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 37, t = 0.023125, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0565681
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.72262e-06 < 0.0565681 (accepted)
+Newton 0: ||R|| = 0.0565681, ||delta|| = 0.0114337, alpha = 1
+  Newton iter 1: ||R|| = 1.72262e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.53753e-13 < 1.72262e-06 (accepted)
+Newton 1: ||R|| = 1.72262e-06, ||delta|| = 0.000437994, alpha = 1
+  Newton iter 2: ||R|| = 2.53753e-13
+  Newton converged in 3 iterations, ||R|| = 2.53753e-13
+[nonlinear-stop] step=37 time=2.31250000000000101e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.65681471274774722e-02 final-residual=2.53753060758500674e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 38, t = 0.02375, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.056531
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.72166e-06 < 0.056531 (accepted)
+Newton 0: ||R|| = 0.056531, ||delta|| = 0.0114613, alpha = 1
+  Newton iter 1: ||R|| = 1.72166e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.5465e-13 < 1.72166e-06 (accepted)
+Newton 1: ||R|| = 1.72166e-06, ||delta|| = 0.000440372, alpha = 1
+  Newton iter 2: ||R|| = 2.5465e-13
+  Newton converged in 3 iterations, ||R|| = 2.5465e-13
+[nonlinear-stop] step=38 time=2.37500000000000107e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.65309798180368486e-02 final-residual=2.54649976998146420e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 39, t = 0.024375, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0564939
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.72072e-06 < 0.0564939 (accepted)
+Newton 0: ||R|| = 0.0564939, ||delta|| = 0.0114833, alpha = 1
+  Newton iter 1: ||R|| = 1.72072e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.55429e-13 < 1.72072e-06 (accepted)
+Newton 1: ||R|| = 1.72072e-06, ||delta|| = 0.00044264, alpha = 1
+  Newton iter 2: ||R|| = 2.55429e-13
+  Newton converged in 3 iterations, ||R|| = 2.55429e-13
+[nonlinear-stop] step=39 time=2.43750000000000112e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.64939174525256049e-02 final-residual=2.55428788738856054e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 40, t = 0.025, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0564569
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.71979e-06 < 0.0564569 (accepted)
+Newton 0: ||R|| = 0.0564569, ||delta|| = 0.0115005, alpha = 1
+  Newton iter 1: ||R|| = 1.71979e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.56334e-13 < 1.71979e-06 (accepted)
+Newton 1: ||R|| = 1.71979e-06, ||delta|| = 0.000444817, alpha = 1
+  Newton iter 2: ||R|| = 2.56334e-13
+  Newton converged in 3 iterations, ||R|| = 2.56334e-13
+[nonlinear-stop] step=40 time=2.50000000000000118e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.64569496343379357e-02 final-residual=2.56333540511770216e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 41, t = 0.025625, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0564201
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.71887e-06 < 0.0564201 (accepted)
+Newton 0: ||R|| = 0.0564201, ||delta|| = 0.011514, alpha = 1
+  Newton iter 1: ||R|| = 1.71887e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.56964e-13 < 1.71887e-06 (accepted)
+Newton 1: ||R|| = 1.71887e-06, ||delta|| = 0.000446919, alpha = 1
+  Newton iter 2: ||R|| = 2.56964e-13
+  Newton converged in 3 iterations, ||R|| = 2.56964e-13
+[nonlinear-stop] step=41 time=2.56250000000000124e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.64200679983535014e-02 final-residual=2.56964003120787848e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 42, t = 0.02625, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0563833
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.71795e-06 < 0.0563833 (accepted)
+Newton 0: ||R|| = 0.0563833, ||delta|| = 0.0115243, alpha = 1
+  Newton iter 1: ||R|| = 1.71795e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.57739e-13 < 1.71795e-06 (accepted)
+Newton 1: ||R|| = 1.71795e-06, ||delta|| = 0.000448957, alpha = 1
+  Newton iter 2: ||R|| = 2.57739e-13
+  Newton converged in 3 iterations, ||R|| = 2.57739e-13
+[nonlinear-stop] step=42 time=2.62500000000000129e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.63832657583078559e-02 final-residual=2.57738845898929362e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 43, t = 0.026875, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0563465
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.71704e-06 < 0.0563465 (accepted)
+Newton 0: ||R|| = 0.0563465, ||delta|| = 0.011532, alpha = 1
+  Newton iter 1: ||R|| = 1.71704e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.58791e-13 < 1.71704e-06 (accepted)
+Newton 1: ||R|| = 1.71704e-06, ||delta|| = 0.000450941, alpha = 1
+  Newton iter 2: ||R|| = 2.58791e-13
+  Newton converged in 3 iterations, ||R|| = 2.58791e-13
+[nonlinear-stop] step=43 time=2.68750000000000135e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.63465373651763218e-02 final-residual=2.58791390132777701e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 44, t = 0.0275, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0563099
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.71612e-06 < 0.0563099 (accepted)
+Newton 0: ||R|| = 0.0563099, ||delta|| = 0.0115376, alpha = 1
+  Newton iter 1: ||R|| = 1.71612e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.59425e-13 < 1.71612e-06 (accepted)
+Newton 1: ||R|| = 1.71612e-06, ||delta|| = 0.000452879, alpha = 1
+  Newton iter 2: ||R|| = 2.59425e-13
+  Newton converged in 3 iterations, ||R|| = 2.59425e-13
+[nonlinear-stop] step=44 time=2.75000000000000140e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.63098782472681442e-02 final-residual=2.59424933668493033e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 45, t = 0.028125, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0562733
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.71519e-06 < 0.0562733 (accepted)
+Newton 0: ||R|| = 0.0562733, ||delta|| = 0.0115413, alpha = 1
+  Newton iter 1: ||R|| = 1.71519e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.60266e-13 < 1.71519e-06 (accepted)
+Newton 1: ||R|| = 1.71519e-06, ||delta|| = 0.000454777, alpha = 1
+  Newton iter 2: ||R|| = 2.60266e-13
+  Newton converged in 3 iterations, ||R|| = 2.60266e-13
+[nonlinear-stop] step=45 time=2.81250000000000146e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.62732846108979362e-02 final-residual=2.60265851390243766e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 46, t = 0.02875, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0562368
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.71427e-06 < 0.0562368 (accepted)
+Newton 0: ||R|| = 0.0562368, ||delta|| = 0.0115436, alpha = 1
+  Newton iter 1: ||R|| = 1.71427e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.60908e-13 < 1.71427e-06 (accepted)
+Newton 1: ||R|| = 1.71427e-06, ||delta|| = 0.00045664, alpha = 1
+  Newton iter 2: ||R|| = 2.60908e-13
+  Newton converged in 3 iterations, ||R|| = 2.60908e-13
+[nonlinear-stop] step=46 time=2.87500000000000151e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.62367532863064234e-02 final-residual=2.60907744717552522e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 47, t = 0.029375, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0562003
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.71334e-06 < 0.0562003 (accepted)
+Newton 0: ||R|| = 0.0562003, ||delta|| = 0.0115447, alpha = 1
+  Newton iter 1: ||R|| = 1.71334e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.62169e-13 < 1.71334e-06 (accepted)
+Newton 1: ||R|| = 1.71334e-06, ||delta|| = 0.000458473, alpha = 1
+  Newton iter 2: ||R|| = 2.62169e-13
+  Newton converged in 3 iterations, ||R|| = 2.62169e-13
+[nonlinear-stop] step=47 time=2.93750000000000157e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.62002816075924116e-02 final-residual=2.62168843895381811e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 48, t = 0.03, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0561639
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.71242e-06 < 0.0561639 (accepted)
+Newton 0: ||R|| = 0.0561639, ||delta|| = 0.0115447, alpha = 1
+  Newton iter 1: ||R|| = 1.71242e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.62742e-13 < 1.71242e-06 (accepted)
+Newton 1: ||R|| = 1.71242e-06, ||delta|| = 0.000460277, alpha = 1
+  Newton iter 2: ||R|| = 2.62742e-13
+  Newton converged in 3 iterations, ||R|| = 2.62742e-13
+[nonlinear-stop] step=48 time=3.00000000000000162e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.61638673184429726e-02 final-residual=2.62741686376518146e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 49, t = 0.030625, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0561275
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.71149e-06 < 0.0561275 (accepted)
+Newton 0: ||R|| = 0.0561275, ||delta|| = 0.0115438, alpha = 1
+  Newton iter 1: ||R|| = 1.71149e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.63206e-13 < 1.71149e-06 (accepted)
+Newton 1: ||R|| = 1.71149e-06, ||delta|| = 0.000462057, alpha = 1
+  Newton iter 2: ||R|| = 2.63206e-13
+  Newton converged in 3 iterations, ||R|| = 2.63206e-13
+[nonlinear-stop] step=49 time=3.06250000000000168e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.61275084975216693e-02 final-residual=2.63205781832543900e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 50, t = 0.03125, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0560912
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.71056e-06 < 0.0560912 (accepted)
+Newton 0: ||R|| = 0.0560912, ||delta|| = 0.0115422, alpha = 1
+  Newton iter 1: ||R|| = 1.71056e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.64258e-13 < 1.71056e-06 (accepted)
+Newton 1: ||R|| = 1.71056e-06, ||delta|| = 0.000463814, alpha = 1
+  Newton iter 2: ||R|| = 2.64258e-13
+  Newton converged in 3 iterations, ||R|| = 2.64258e-13
+[nonlinear-stop] step=50 time=3.12500000000000139e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.60912034989852551e-02 final-residual=2.64257519253992260e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 51, t = 0.031875, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.056055
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.70963e-06 < 0.056055 (accepted)
+Newton 0: ||R|| = 0.056055, ||delta|| = 0.01154, alpha = 1
+  Newton iter 1: ||R|| = 1.70963e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.64864e-13 < 1.70963e-06 (accepted)
+Newton 1: ||R|| = 1.70963e-06, ||delta|| = 0.000465549, alpha = 1
+  Newton iter 2: ||R|| = 2.64864e-13
+  Newton converged in 3 iterations, ||R|| = 2.64864e-13
+[nonlinear-stop] step=51 time=3.18750000000000144e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.60549509047223241e-02 final-residual=2.64864064116701654e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 52, t = 0.0325, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0560187
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.7087e-06 < 0.0560187 (accepted)
+Newton 0: ||R|| = 0.0560187, ||delta|| = 0.0115372, alpha = 1
+  Newton iter 1: ||R|| = 1.7087e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.66014e-13 < 1.7087e-06 (accepted)
+Newton 1: ||R|| = 1.7087e-06, ||delta|| = 0.000467264, alpha = 1
+  Newton iter 2: ||R|| = 2.66014e-13
+  Newton converged in 3 iterations, ||R|| = 2.66014e-13
+[nonlinear-stop] step=52 time=3.25000000000000150e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.60187494857260909e-02 final-residual=2.66014129194393782e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 53, t = 0.033125, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0559826
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.70777e-06 < 0.0559826 (accepted)
+Newton 0: ||R|| = 0.0559826, ||delta|| = 0.011534, alpha = 1
+  Newton iter 1: ||R|| = 1.70777e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.66641e-13 < 1.70777e-06 (accepted)
+Newton 1: ||R|| = 1.70777e-06, ||delta|| = 0.000468959, alpha = 1
+  Newton iter 2: ||R|| = 2.66641e-13
+  Newton converged in 3 iterations, ||R|| = 2.66641e-13
+[nonlinear-stop] step=53 time=3.31250000000000155e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.59825981706656914e-02 final-residual=2.66641335983039187e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 54, t = 0.03375, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0559465
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.70684e-06 < 0.0559465 (accepted)
+Newton 0: ||R|| = 0.0559465, ||delta|| = 0.0115303, alpha = 1
+  Newton iter 1: ||R|| = 1.70684e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.67664e-13 < 1.70684e-06 (accepted)
+Newton 1: ||R|| = 1.70684e-06, ||delta|| = 0.000470636, alpha = 1
+  Newton iter 2: ||R|| = 2.67664e-13
+  Newton converged in 3 iterations, ||R|| = 2.67664e-13
+[nonlinear-stop] step=54 time=3.37500000000000161e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.59464960201555492e-02 final-residual=2.67664197625784790e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 55, t = 0.034375, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0559104
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.70591e-06 < 0.0559104 (accepted)
+Newton 0: ||R|| = 0.0559104, ||delta|| = 0.0115263, alpha = 1
+  Newton iter 1: ||R|| = 1.70591e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.6871e-13 < 1.70591e-06 (accepted)
+Newton 1: ||R|| = 1.70591e-06, ||delta|| = 0.000472295, alpha = 1
+  Newton iter 2: ||R|| = 2.6871e-13
+  Newton converged in 3 iterations, ||R|| = 2.6871e-13
+[nonlinear-stop] step=55 time=3.43750000000000167e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.59104422055667349e-02 final-residual=2.68709999860469689e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 56, t = 0.035, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0558744
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.70498e-06 < 0.0558744 (accepted)
+Newton 0: ||R|| = 0.0558744, ||delta|| = 0.011522, alpha = 1
+  Newton iter 1: ||R|| = 1.70498e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.69492e-13 < 1.70498e-06 (accepted)
+Newton 1: ||R|| = 1.70498e-06, ||delta|| = 0.000473935, alpha = 1
+  Newton iter 2: ||R|| = 2.69492e-13
+  Newton converged in 3 iterations, ||R|| = 2.69492e-13
+[nonlinear-stop] step=56 time=3.50000000000000172e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.58744359915065089e-02 final-residual=2.69491623926082250e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 57, t = 0.035625, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0558385
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.70406e-06 < 0.0558385 (accepted)
+Newton 0: ||R|| = 0.0558385, ||delta|| = 0.0115175, alpha = 1
+  Newton iter 1: ||R|| = 1.70406e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.70298e-13 < 1.70406e-06 (accepted)
+Newton 1: ||R|| = 1.70406e-06, ||delta|| = 0.000475558, alpha = 1
+  Newton iter 2: ||R|| = 2.70298e-13
+  Newton converged in 3 iterations, ||R|| = 2.70298e-13
+[nonlinear-stop] step=57 time=3.56250000000000178e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.58384767212470531e-02 final-residual=2.70298230580448496e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 58, t = 0.03625, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0558026
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.70313e-06 < 0.0558026 (accepted)
+Newton 0: ||R|| = 0.0558026, ||delta|| = 0.0115127, alpha = 1
+  Newton iter 1: ||R|| = 1.70313e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.71121e-13 < 1.70313e-06 (accepted)
+Newton 1: ||R|| = 1.70313e-06, ||delta|| = 0.000477164, alpha = 1
+  Newton iter 2: ||R|| = 2.71121e-13
+  Newton converged in 3 iterations, ||R|| = 2.71121e-13
+[nonlinear-stop] step=58 time=3.62500000000000183e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.58025638045749964e-02 final-residual=2.71121239484817726e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 59, t = 0.036875, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0557667
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.70221e-06 < 0.0557667 (accepted)
+Newton 0: ||R|| = 0.0557667, ||delta|| = 0.0115077, alpha = 1
+  Newton iter 1: ||R|| = 1.70221e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.71788e-13 < 1.70221e-06 (accepted)
+Newton 1: ||R|| = 1.70221e-06, ||delta|| = 0.000478752, alpha = 1
+  Newton iter 2: ||R|| = 2.71788e-13
+  Newton converged in 3 iterations, ||R|| = 2.71788e-13
+[nonlinear-stop] step=59 time=3.68750000000000189e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.57666967076116543e-02 final-residual=2.71788353732125381e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 60, t = 0.0375, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0557309
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.70129e-06 < 0.0557309 (accepted)
+Newton 0: ||R|| = 0.0557309, ||delta|| = 0.0115025, alpha = 1
+  Newton iter 1: ||R|| = 1.70129e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.72699e-13 < 1.70129e-06 (accepted)
+Newton 1: ||R|| = 1.70129e-06, ||delta|| = 0.000480322, alpha = 1
+  Newton iter 2: ||R|| = 2.72699e-13
+  Newton converged in 3 iterations, ||R|| = 2.72699e-13
+[nonlinear-stop] step=60 time=3.75000000000000194e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.57308749442680246e-02 final-residual=2.72698769655119348e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 61, t = 0.038125, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0556951
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.70038e-06 < 0.0556951 (accepted)
+Newton 0: ||R|| = 0.0556951, ||delta|| = 0.0114971, alpha = 1
+  Newton iter 1: ||R|| = 1.70038e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.73497e-13 < 1.70038e-06 (accepted)
+Newton 1: ||R|| = 1.70038e-06, ||delta|| = 0.000481875, alpha = 1
+  Newton iter 2: ||R|| = 2.73497e-13
+  Newton converged in 3 iterations, ||R|| = 2.73497e-13
+[nonlinear-stop] step=61 time=3.81250000000000200e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.56950980690493619e-02 final-residual=2.73497404488252579e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 62, t = 0.03875, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0556594
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.69946e-06 < 0.0556594 (accepted)
+Newton 0: ||R|| = 0.0556594, ||delta|| = 0.0114916, alpha = 1
+  Newton iter 1: ||R|| = 1.69946e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.74157e-13 < 1.69946e-06 (accepted)
+Newton 1: ||R|| = 1.69946e-06, ||delta|| = 0.000483411, alpha = 1
+  Newton iter 2: ||R|| = 2.74157e-13
+  Newton converged in 3 iterations, ||R|| = 2.74157e-13
+[nonlinear-stop] step=62 time=3.87500000000000205e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.56593656709744311e-02 final-residual=2.74157408173740419e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 63, t = 0.039375, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0556237
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.69855e-06 < 0.0556237 (accepted)
+Newton 0: ||R|| = 0.0556237, ||delta|| = 0.0114859, alpha = 1
+  Newton iter 1: ||R|| = 1.69855e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.74799e-13 < 1.69855e-06 (accepted)
+Newton 1: ||R|| = 1.69855e-06, ||delta|| = 0.000484929, alpha = 1
+  Newton iter 2: ||R|| = 2.74799e-13
+  Newton converged in 3 iterations, ||R|| = 2.74799e-13
+[nonlinear-stop] step=63 time=3.93750000000000211e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.56236773684479907e-02 final-residual=2.74798551943762077e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 64, t = 0.04, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.055588
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.69764e-06 < 0.055588 (accepted)
+Newton 0: ||R|| = 0.055588, ||delta|| = 0.0114801, alpha = 1
+  Newton iter 1: ||R|| = 1.69764e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.76129e-13 < 1.69764e-06 (accepted)
+Newton 1: ||R|| = 1.69764e-06, ||delta|| = 0.000486428, alpha = 1
+  Newton iter 2: ||R|| = 2.76129e-13
+  Newton converged in 3 iterations, ||R|| = 2.76129e-13
+[nonlinear-stop] step=64 time=4.00000000000000216e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.55880328049065467e-02 final-residual=2.76129466932377891e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 65, t = 0.040625, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0555524
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.69673e-06 < 0.0555524 (accepted)
+Newton 0: ||R|| = 0.0555524, ||delta|| = 0.0114742, alpha = 1
+  Newton iter 1: ||R|| = 1.69673e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.76974e-13 < 1.69673e-06 (accepted)
+Newton 1: ||R|| = 1.69673e-06, ||delta|| = 0.00048791, alpha = 1
+  Newton iter 2: ||R|| = 2.76974e-13
+  Newton converged in 3 iterations, ||R|| = 2.76974e-13
+[nonlinear-stop] step=65 time=4.06250000000000222e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.55524316451339387e-02 final-residual=2.76973779096148500e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 66, t = 0.04125, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0555169
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.69582e-06 < 0.0555169 (accepted)
+Newton 0: ||R|| = 0.0555169, ||delta|| = 0.0114682, alpha = 1
+  Newton iter 1: ||R|| = 1.69582e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.77785e-13 < 1.69582e-06 (accepted)
+Newton 1: ||R|| = 1.69582e-06, ||delta|| = 0.000489374, alpha = 1
+  Newton iter 2: ||R|| = 2.77785e-13
+  Newton converged in 3 iterations, ||R|| = 2.77785e-13
+[nonlinear-stop] step=66 time=4.12500000000000228e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.55168735721314616e-02 final-residual=2.77784603391712267e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 67, t = 0.041875, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0554814
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.69492e-06 < 0.0554814 (accepted)
+Newton 0: ||R|| = 0.0554814, ||delta|| = 0.011462, alpha = 1
+  Newton iter 1: ||R|| = 1.69492e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.78517e-13 < 1.69492e-06 (accepted)
+Newton 1: ||R|| = 1.69492e-06, ||delta|| = 0.000490819, alpha = 1
+  Newton iter 2: ||R|| = 2.78517e-13
+  Newton converged in 3 iterations, ||R|| = 2.78517e-13
+[nonlinear-stop] step=67 time=4.18750000000000233e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.54813582844604497e-02 final-residual=2.78516868802869552e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 68, t = 0.0425, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0554459
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.69402e-06 < 0.0554459 (accepted)
+Newton 0: ||R|| = 0.0554459, ||delta|| = 0.0114558, alpha = 1
+  Newton iter 1: ||R|| = 1.69402e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.7937e-13 < 1.69402e-06 (accepted)
+Newton 1: ||R|| = 1.69402e-06, ||delta|| = 0.000492245, alpha = 1
+  Newton iter 2: ||R|| = 2.7937e-13
+  Newton converged in 3 iterations, ||R|| = 2.7937e-13
+[nonlinear-stop] step=68 time=4.25000000000000239e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.54458854939839652e-02 final-residual=2.79370201539649706e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 69, t = 0.043125, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0554105
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.69312e-06 < 0.0554105 (accepted)
+Newton 0: ||R|| = 0.0554105, ||delta|| = 0.0114495, alpha = 1
+  Newton iter 1: ||R|| = 1.69312e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.80233e-13 < 1.69312e-06 (accepted)
+Newton 1: ||R|| = 1.69312e-06, ||delta|| = 0.000493653, alpha = 1
+  Newton iter 2: ||R|| = 2.80233e-13
+  Newton converged in 3 iterations, ||R|| = 2.80233e-13
+[nonlinear-stop] step=69 time=4.31250000000000244e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.54104549239456123e-02 final-residual=2.80233012858697836e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 70, t = 0.04375, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0553751
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.69222e-06 < 0.0553751 (accepted)
+Newton 0: ||R|| = 0.0553751, ||delta|| = 0.0114431, alpha = 1
+  Newton iter 1: ||R|| = 1.69222e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.80581e-13 < 1.69222e-06 (accepted)
+Newton 1: ||R|| = 1.69222e-06, ||delta|| = 0.000495041, alpha = 1
+  Newton iter 2: ||R|| = 2.80581e-13
+  Newton converged in 3 iterations, ||R|| = 2.80581e-13
+[nonlinear-stop] step=70 time=4.37500000000000250e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.53750663073408200e-02 final-residual=2.80581209059851602e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 71, t = 0.044375, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0553397
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.69133e-06 < 0.0553397 (accepted)
+Newton 0: ||R|| = 0.0553397, ||delta|| = 0.0114367, alpha = 1
+  Newton iter 1: ||R|| = 1.69133e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.81769e-13 < 1.69133e-06 (accepted)
+Newton 1: ||R|| = 1.69133e-06, ||delta|| = 0.00049641, alpha = 1
+  Newton iter 2: ||R|| = 2.81769e-13
+  Newton converged in 3 iterations, ||R|| = 2.81769e-13
+[nonlinear-stop] step=71 time=4.43750000000000255e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.53397193855217073e-02 final-residual=2.81768643462569726e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 72, t = 0.045, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0553044
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.69044e-06 < 0.0553044 (accepted)
+Newton 0: ||R|| = 0.0553044, ||delta|| = 0.0114301, alpha = 1
+  Newton iter 1: ||R|| = 1.69044e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.82248e-13 < 1.69044e-06 (accepted)
+Newton 1: ||R|| = 1.69044e-06, ||delta|| = 0.00049776, alpha = 1
+  Newton iter 2: ||R|| = 2.82248e-13
+  Newton converged in 3 iterations, ||R|| = 2.82248e-13
+[nonlinear-stop] step=72 time=4.50000000000000261e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.53044139070248686e-02 final-residual=2.82248000822804735e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 73, t = 0.045625, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0552691
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.68954e-06 < 0.0552691 (accepted)
+Newton 0: ||R|| = 0.0552691, ||delta|| = 0.0114235, alpha = 1
+  Newton iter 1: ||R|| = 1.68954e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.83233e-13 < 1.68954e-06 (accepted)
+Newton 1: ||R|| = 1.68954e-06, ||delta|| = 0.00049909, alpha = 1
+  Newton iter 2: ||R|| = 2.83233e-13
+  Newton converged in 3 iterations, ||R|| = 2.83233e-13
+[nonlinear-stop] step=73 time=4.56250000000000266e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.52691496265623472e-02 final-residual=2.83233212147383096e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 74, t = 0.04625, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0552339
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.68866e-06 < 0.0552339 (accepted)
+Newton 0: ||R|| = 0.0552339, ||delta|| = 0.0114168, alpha = 1
+  Newton iter 1: ||R|| = 1.68866e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.84498e-13 < 1.68866e-06 (accepted)
+Newton 1: ||R|| = 1.68866e-06, ||delta|| = 0.000500401, alpha = 1
+  Newton iter 2: ||R|| = 2.84498e-13
+  Newton converged in 3 iterations, ||R|| = 2.84498e-13
+[nonlinear-stop] step=74 time=4.62500000000000272e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.52339263041710521e-02 final-residual=2.84497916501085604e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 75, t = 0.046875, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0551987
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.68777e-06 < 0.0551987 (accepted)
+Newton 0: ||R|| = 0.0551987, ||delta|| = 0.0114101, alpha = 1
+  Newton iter 1: ||R|| = 1.68777e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.84805e-13 < 1.68777e-06 (accepted)
+Newton 1: ||R|| = 1.68777e-06, ||delta|| = 0.000501691, alpha = 1
+  Newton iter 2: ||R|| = 2.84805e-13
+  Newton converged in 3 iterations, ||R|| = 2.84805e-13
+[nonlinear-stop] step=75 time=4.68750000000000278e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.51987437044900095e-02 final-residual=2.84804511662829897e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 76, t = 0.0475, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0551636
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.68688e-06 < 0.0551636 (accepted)
+Newton 0: ||R|| = 0.0551636, ||delta|| = 0.0114033, alpha = 1
+  Newton iter 1: ||R|| = 1.68688e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.85957e-13 < 1.68688e-06 (accepted)
+Newton 1: ||R|| = 1.68688e-06, ||delta|| = 0.000502961, alpha = 1
+  Newton iter 2: ||R|| = 2.85957e-13
+  Newton converged in 3 iterations, ||R|| = 2.85957e-13
+[nonlinear-stop] step=76 time=4.75000000000000283e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.51636015961442933e-02 final-residual=2.85957055729133287e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 77, t = 0.048125, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0551285
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.686e-06 < 0.0551285 (accepted)
+Newton 0: ||R|| = 0.0551285, ||delta|| = 0.0113965, alpha = 1
+  Newton iter 1: ||R|| = 1.686e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.8652e-13 < 1.686e-06 (accepted)
+Newton 1: ||R|| = 1.686e-06, ||delta|| = 0.000504211, alpha = 1
+  Newton iter 2: ||R|| = 2.8652e-13
+  Newton converged in 3 iterations, ||R|| = 2.8652e-13
+[nonlinear-stop] step=77 time=4.81250000000000289e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.51284997512226163e-02 final-residual=2.86519810530600160e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 78, t = 0.04875, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0550934
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.68511e-06 < 0.0550934 (accepted)
+Newton 0: ||R|| = 0.0550934, ||delta|| = 0.0113896, alpha = 1
+  Newton iter 1: ||R|| = 1.68511e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.8715e-13 < 1.68511e-06 (accepted)
+Newton 1: ||R|| = 1.68511e-06, ||delta|| = 0.000505441, alpha = 1
+  Newton iter 2: ||R|| = 2.8715e-13
+  Newton converged in 3 iterations, ||R|| = 2.8715e-13
+[nonlinear-stop] step=78 time=4.87500000000000294e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.50934379448404440e-02 final-residual=2.87150464563038488e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 79, t = 0.049375, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0550584
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.68423e-06 < 0.0550584 (accepted)
+Newton 0: ||R|| = 0.0550584, ||delta|| = 0.0113827, alpha = 1
+  Newton iter 1: ||R|| = 1.68423e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.87869e-13 < 1.68423e-06 (accepted)
+Newton 1: ||R|| = 1.68423e-06, ||delta|| = 0.00050665, alpha = 1
+  Newton iter 2: ||R|| = 2.87869e-13
+  Newton converged in 3 iterations, ||R|| = 2.87869e-13
+[nonlinear-stop] step=79 time=4.93750000000000300e-02 dt=6.25000000000000013e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.50584159547632401e-02 final-residual=2.87868578673248385e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+
+--- Step 80, t = 0.05, dt = 0.000625 ---
+  Newton iter 0: ||R|| = 0.0550234
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=1.68335e-06 < 0.0550234 (accepted)
+Newton 0: ||R|| = 0.0550234, ||delta|| = 0.0113757, alpha = 1
+  Newton iter 1: ||R|| = 1.68335e-06
+    Linear solve: 1 iterations, reason: CONVERGED_ITS
+  [LineSearch] alpha=1 ||R||=2.88342e-13 < 1.68335e-06 (accepted)
+Newton 1: ||R|| = 1.68335e-06, ||delta|| = 0.000507838, alpha = 1
+  Newton iter 2: ||R|| = 2.88342e-13
+  Newton converged in 3 iterations, ||R|| = 2.88342e-13
+[nonlinear-stop] step=80 time=5.00000000000000028e-02 dt=6.24999999999972800e-04 nonlinear-accepted=yes residual-qualified=yes reason=residual-abs initial-residual=5.50234335611022585e-02 final-residual=2.88341518270136471e-13 abs-tol=9.99999999999999980e-13 rel-tol=9.99999999999999939e-12
+[work-summary] attempted-steps=80 accepted-steps=80 rejected-attempts=0 unrecovered-failed-steps=0 newton-iterations=255 linear-solve-attempts=175 ksp-iterations=175 line-search-calls=175 line-search-trials=175 line-search-reductions=0 accepted-damped-updates=0
+Profile written to ./solution_profile.dat (17 points)
+ERROR_INDICATOR eta_zz = 1.891530e+00  eta_res = 5.088019e-02
+POST_SOLVE  ||u_h||_inf = 9.569738e-01  ||u_h||_rms = 6.750839e-01  ||div u_h||_inf = 9.264458e-01  ||div u_h||_L2 = 4.831460e-01
+
+ ------------------------------------------------------------------------------
+| Time:           Fri Dec 11 22:05:20 2026                                     |
+| OS:             Linux                                                        |
+| HostName:       server                                                       |
+| OS Release:     7.0.0-48-generic                                             |
+| OS Version:     #48-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec  2 13:12:37 UTC 2026  |
+| Machine:        x86_64                                                       |
+| Username:       user                                                         |
+| Configuration:  ../configure  '--prefix=<SOURCE>/libmesh/install-opt/'|
+|  '--enable-petsc'                                                            |
+|  '--enable-vtk'                                                              |
+|  '--with-cxx=mpicxx'                                                         |
+|  '--with-cc=mpicc'                                                           |
+|  '--with-parmetis=internal'                                                  |
+|  '--enable-parmesh'                                                          |
+|  '--enable-everything'                                                       |
+|  'PETSC_DIR=<SOURCE>/petsc'                                       |
+|  'PETSC_ARCH=arch-opt'                                                       |
+|  '--with-methods=opt'                                                        |
+|  '--with-trilinos=/usr/lib/x86_64-linux-gnu'                                 |
+|  '--with-vtk-include=/usr/include/vtk-9.1'                                   |
+|  '--with-vtk-lib=/usr/lib/x86_64-linux-gnu'                                  |
+|  '--enable-triangle=yes'                                                     |
+|  '--enable-tetgen=yes'                                                       |
+|  '--with-metis=/usr/lib/x86_64-linux-gnu'                                    |
+|  '--with-metis-include=/usr/include'                                         |
+|  '--with-eigen-include=/usr/include'                                         |
+|  '--with-glpk-include=/usr/include'                                          |
+|  '--with-glpk-lib=/usr/lib/x86_64-linux-gnu'                                 |
+|  '--with-nlopt-include=/usr/include'                                         |
+|  '--with-nlopt-lib=/usr/lib/x86_64-linux-gnu'                                |
+|  'SLEPC_DIR=<SOURCE>/petsc/arch-opt/externalpackages/git.slepc'   |
+|  '--enable-tecplot'                                                          |
+ ------------------------------------------------------------------------------
+ -----------------------------------------------------------------------------------------------------------------
+| libMesh Performance: Alive time=3.55913, Active time=0.430011                                                   |
+ -----------------------------------------------------------------------------------------------------------------
+| Event                              nCalls     Total Time  Avg Time    Total Time  Avg Time    % of Active Time  |
+|                                               w/o Sub     w/o Sub     With Sub    With Sub    w/o S    With S   |
+|-----------------------------------------------------------------------------------------------------------------|
+|                                                                                                                 |
+|                                                                                                                 |
+| DefaultCoupling                                                                                                 |
+|   operator()                       256        0.0002      0.000001    0.0002      0.000001    0.04     0.04     |
+|                                                                                                                 |
+| DofMap                                                                                                          |
+|   add_neighbors_to_send_list()     1          0.0000      0.000000    0.0000      0.000000    0.00     0.00     |
+|   build_constraint_matrix()        110080     0.0401      0.000000    0.0401      0.000000    9.32     9.32     |
+|   build_sparsity()                 1          0.0011      0.001095    0.0014      0.001351    0.25     0.31     |
+|   cnstrn_elem_mat_vec()            65280      0.0180      0.000000    0.0180      0.000000    4.19     4.19     |
+|   constrain_elem_vector()          44800      0.0036      0.000000    0.0036      0.000000    0.83     0.83     |
+|   create_dof_constraints()         1          0.0018      0.001778    0.0042      0.004180    0.41     0.97     |
+|   distribute_dofs()                1          0.0000      0.000034    0.0001      0.000120    0.01     0.03     |
+|   dof_indices()                    530570     0.0576      0.000000    0.0576      0.000000    13.39    13.39    |
+|   enforce_constraints_exactly()    350        0.0037      0.000010    0.0037      0.000010    0.85     0.85     |
+|   prepare_send_list()              1          0.0000      0.000000    0.0000      0.000000    0.00     0.00     |
+|   reinit()                         1          0.0001      0.000086    0.0001      0.000086    0.02     0.02     |
+|                                                                                                                 |
+| EquationSystems                                                                                                 |
+|   build_parallel_solution_vector() 80         0.0188      0.000235    0.0244      0.000306    4.37     5.68     |
+|   build_solution_vector()          80         0.0001      0.000001    0.0246      0.000307    0.03     5.71     |
+|                                                                                                                 |
+| ExodusII_IO                                                                                                     |
+|   write_nodal_data()               80         0.0046      0.000057    0.0050      0.000062    1.07     1.16     |
+|                                                                                                                 |
+| ExodusII_IO_Helper                                                                                              |
+|   write_elements()                 1          0.0002      0.000186    0.0002      0.000186    0.04     0.04     |
+|   write_elemsets()                 1          0.0000      0.000000    0.0000      0.000000    0.00     0.00     |
+|   write_nodesets()                 1          0.0001      0.000087    0.0001      0.000087    0.02     0.02     |
+|   write_sidesets()                 1          0.0001      0.000114    0.0001      0.000114    0.03     0.03     |
+|                                                                                                                 |
+| FE                                                                                                              |
+|   compute_shape_functions()        223370     0.1390      0.000001    0.1390      0.000001    32.33    32.33    |
+|   init_shape_functions()           1302       0.0037      0.000003    0.0037      0.000003    0.86     0.86     |
+|                                                                                                                 |
+| FEMap                                                                                                           |
+|   compute_affine_map()             223370     0.1299      0.000001    0.1299      0.000001    30.21    30.21    |
+|   compute_face_map()               192        0.0001      0.000001    0.0003      0.000002    0.03     0.07     |
+|   init_face_shape_functions()      180        0.0000      0.000000    0.0000      0.000000    0.01     0.01     |
+|   init_reference_to_physical_map() 1302       0.0027      0.000002    0.0027      0.000002    0.64     0.64     |
+|   inverse_map()                    2615       0.0010      0.000000    0.0010      0.000000    0.23     0.23     |
+|                                                                                                                 |
+| Mesh                                                                                                            |
+|   find_neighbors()                 2          0.0001      0.000064    0.0001      0.000064    0.03     0.03     |
+|   renumber_nodes_and_elem()        4          0.0000      0.000001    0.0000      0.000001    0.00     0.00     |
+|                                                                                                                 |
+| MeshBase                                                                                                        |
+|   prepare_for_use()                2          0.0001      0.000025    0.0002      0.000096    0.01     0.04     |
+|                                                                                                                 |
+| MeshOutput                                                                                                      |
+|   write_equation_systems()         80         0.0004      0.000005    0.0299      0.000374    0.09     6.96     |
+|                                                                                                                 |
+| MeshTools::Generation                                                                                           |
+|   build_cube()                     1          0.0001      0.000090    0.0002      0.000203    0.02     0.05     |
+|                                                                                                                 |
+| Partitioner                                                                                                     |
+|   single_partition_range()         2          0.0000      0.000004    0.0000      0.000004    0.00     0.00     |
+|                                                                                                                 |
+| PatchRecoveryErrorEstimator                                                                                     |
+|   estimate_error()                 1          0.0021      0.002082    0.0030      0.003008    0.48     0.70     |
+|                                                                                                                 |
+| PointLocatorTree                                                                                                |
+|   init(no master)                  1          0.0001      0.000070    0.0001      0.000070    0.02     0.02     |
+|   operator() - Version 2           256        0.0007      0.000003    0.0009      0.000003    0.17     0.20     |
+ -----------------------------------------------------------------------------------------------------------------
+| Totals:                            1204266    0.4300                                          100.00            |
+ -----------------------------------------------------------------------------------------------------------------
+
+WARNING! There are options you set that were not used!
+WARNING! could be spelling mistake, etc!
+There is one unused database option. It is:
+Option left: name:--config value: config.conf source: command line

@@ -1,0 +1,30 @@
+{
+ "authors-archive:/runs/2026-10-10_mltau_research_audit/code_data/matched_pilot_atlas_v4/atlas_completed.json": {
+  "label": "analytical atlas receipt",
+  "sha256": "e1a09734cf438cab66804dade44f034a095cd3dcc107c14732f252bd6a003479"
+ },
+ "authors-archive:/runs/2026-10-10_mltau_research_audit/code_data/matched_pilot_atlas_v4/field_request.json": {
+  "label": "analytical atlas field records",
+  "sha256": "824c9e40153823e392b44920d6c24bccc6618c0d1ce94feb8a470109ac6071dc"
+ },
+ "authors-archive:/runs/2026-10-10_mltau_research_audit/job_5325618_physical_atlas_v3/atlas_completed.json": {
+  "label": "physical atlas receipt",
+  "sha256": "68450f7294395be5f05d50e00c54f707065419b7c7325c27ffaf73fc477d096f"
+ },
+ "authors-archive:/runs/2026-10-10_mltau_research_audit/job_5325618_unpacked/matched/native/evaluation_results.json": {
+  "label": "physical native evaluation records",
+  "sha256": "02c5556941e916d8bcf1ca6001b2ba14be90bdd106b1607e950795ee27995fb4"
+ },
+ "authors-archive:/workspace_relocated/runs_2026-09-15_mltau_adaptivity_reliability/confirmation_results.json": {
+  "label": "historical R_D/R_S records",
+  "sha256": "f2e4531aa773ce0c3a3acd9884df12b922effd95809b121e218e7d9bbcb2e4a0"
+ },
+ "authors-archive:/workspace_relocated/runs_2026-09-15_mltau_adaptivity_reliability/reference384_results.json": {
+  "label": "n = 384 reference records",
+  "sha256": "2a26456db2bdf979154195ebe481d36785229572a7dc556563347d42052a88d7"
+ },
+ "authors-archive:/audit_2026-11-18/arrays_backup/fig07_08_physical_fields/fig07_08_physical_fields_arrays.npz": {
+  "label": "independent replay arrays (check only)",
+  "sha256": "9152d9626f032b96ba9481ef21c79cfdddc05dc5b6f818a707e4f5698b24884c"
+ }
+}

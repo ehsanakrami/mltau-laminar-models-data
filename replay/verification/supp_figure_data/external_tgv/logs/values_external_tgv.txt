@@ -1,0 +1,34 @@
+tgv_nu0.01_n24 sh: e_u 5.7076297556e-02 (archived 5.7076297556e-02), e_p 3.621757e-02 (archived 3.621757e-02), e_div 2.848190e-01, raster max 8.414253e-02
+tgv_nu0.01_n24 ml: e_u 4.2156230103e-02 (archived 4.2156230103e-02), e_p 2.934488e-02 (archived 2.934488e-02), e_div 3.409637e-01, raster max 9.822587e-02
+tgv_nu0.01_n24: ML-S/SH velocity ratio 0.738594
+tgv_nu0.01_n24: shared magnitude scale 0..9.822587e-02; difference scale +-8.382263e-02 (min -6.972445e-02, max 8.382263e-02)
+tgv_nu0.01_n48 sh: e_u 5.2041773220e-03 (archived 5.2041773220e-03), e_p 3.382477e-03 (archived 3.382477e-03), e_div 1.541317e-01, raster max 8.570980e-03
+tgv_nu0.01_n48 ml: e_u 8.5652854646e-03 (archived 8.5652854646e-03), e_p 6.561220e-03 (archived 6.561220e-03), e_div 1.675327e-01, raster max 1.882352e-02
+tgv_nu0.01_n48: ML-S/SH velocity ratio 1.645848
+tgv_nu0.01_n48: shared magnitude scale 0..1.882352e-02; difference scale +-1.775810e-02 (min -1.775810e-02, max 6.583016e-03)
+tgv_nu0.05_n24 sh: e_u 4.2841542606e-02 (archived 4.2841542606e-02), e_p 1.967246e-02 (archived 1.967246e-02), e_div 2.071016e-01, raster max 6.305380e-02
+tgv_nu0.05_n24 ml: e_u 1.7772827150e-02 (archived 1.7772827150e-02), e_p 2.583088e-02 (archived 2.583088e-02), e_div 2.373592e-01, raster max 3.469122e-02
+tgv_nu0.05_n24: ML-S/SH velocity ratio 0.414850
+tgv_nu0.05_n24: shared magnitude scale 0..6.305380e-02; difference scale +-6.135210e-02 (min -1.151912e-02, max 6.135210e-02)
+tgv_nu0.05_n48 sh: e_u 4.1618757598e-03 (archived 4.1618757598e-03), e_p 1.814697e-03 (archived 1.814697e-03), e_div 1.123028e-01, raster max 6.768494e-03
+tgv_nu0.05_n48 ml: e_u 4.3825918665e-03 (archived 4.3825918665e-03), e_p 1.078769e-02 (archived 1.078769e-02), e_div 1.156157e-01, raster max 1.012029e-02
+tgv_nu0.05_n48: ML-S/SH velocity ratio 1.053033
+tgv_nu0.05_n48: shared magnitude scale 0..1.012029e-02; difference scale +-6.450382e-03 (min -6.450382e-03, max 5.879394e-03)
+[supp_external_tgv_errors.pdf] compacted: fonts subset (CFF), 12 field rasters JPEG q85, metadata removed
+[supp_external_tgv_errors] file figures/elev_20261213/supp_external_tgv_errors.pdf size 350.4 kB sha256 ad86b9a046cd81ffaabe476a3a18a522369c31049b3efbc81cad0bfaf95e81a3
+[supp_external_tgv_errors] pdffonts:
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+DERCKP+LMRoman8-Regular              Type 1C           WinAnsi          yes yes no      10  0
+HMRESC+LMMathItalic9-Regular         Type 1C           Custom           yes yes no      12  0
+STDVKP+LMRoman9-Regular              Type 1C           WinAnsi          yes yes no      14  0
+BUDPMP+LMRoman9-Regular              Type 1C           Custom           yes yes no      16  0
+XEROAL+LMRoman7-Regular              Type 1C           WinAnsi          yes yes no      18  0
+FAECPS+LMMathItalic8-Regular         Type 1C           Custom           yes yes no      20  0
+RYADFQ+LMMathItalic7-Regular         Type 1C           Custom           yes yes no      22  0
+HRSDJP+LMRoman8-Regular              Type 1C           WinAnsi          yes yes no      24  0
+TMBZMO+LMMathSymbols8-Regular        Type 1C           Custom           yes yes no      26  0
+VQCGCZ+LMMathSymbols7-Regular        Type 1C           Custom           yes yes no      28  0
+VQUKIL+LMMathSymbols9-Regular        Type 1C           Custom           yes yes no      32  0
+BHDLCM+LMMathItalic10-Bold           Type 1C           WinAnsi          yes yes no      34  0
+

@@ -1,0 +1,8 @@
+{
+  "matrix_sha256": "d26d08110e7442aa5ba8bd3004860ade40c836e1cc09901db7d36409ab7305b9",
+  "load": "fixed rank-one y",
+  "strict_lower": "1.0185603758731",
+  "strict_upper": "1.0185603758732",
+  "width": "1/10000000000000",
+  "dimension": 464
+}

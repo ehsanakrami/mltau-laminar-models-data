@@ -1,0 +1,12 @@
+# Agreement of two runs of the regime map
+
+first: x1_stretched.jsonl (36 cases); second: x1_stretched.jsonl (36 cases); common: 36; arms that converged in one run only: 0
+
+| arm/quantity | n | largest relative difference | median | above 1e-6 |
+|---|---|---|---|---|
+| SH/H1 | 36 | 0.00e+00 | 0.00e+00 | 0 |
+| SH/d | 36 | 0.00e+00 | 0.00e+00 | 0 |
+| SH/p | 36 | 0.00e+00 | 0.00e+00 | 0 |
+| SH/u | 36 | 0.00e+00 | 0.00e+00 | 0 |
+| ST/H1 | 36 | 0.00e+00 | 0.00e+00 | 0 |
+| ST/d | 36 | 0.00e+00 | 0.00e+00 | 0 |

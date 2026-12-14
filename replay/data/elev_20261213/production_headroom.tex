@@ -1,0 +1,36 @@
+\begin{tabular}{@{}lllrrrrr@{}}
+\toprule
+\multicolumn{8}{@{}l}{(a) Velocity objective, initial state from the nodal interpolant of the exact solution}\\
+\addlinespace[2pt]
+Case & Arm & $c$ or $\gamma$ & $e_u/e_u^{\rm SH}$ & $e_p/e_p^{\rm SH}$ & $\ediv/\ediv^{\rm SH}$ & $e_u/e_u^{\rm scalar}$ & \\
+\midrule
+MMS $24^2$ & SH & 1 & 1 & 1 & 1 & 1.7396 & \\
+& best observed scalar & 0.04335 & 0.5748 & 1.2113 & 1.0212 & 1 & \\
+& guarded ML-S & 1 & 0.6469 & 0.9925 & 1.0160 & 1.1254 & \\
+& offline teacher & --- & 0.4277 & 1.2487 & 1.0521 & 0.7440 & \\
+\addlinespace
+Kovasznay $24^2$ & SH & 1 & 1 & 1 & 1 & 1.4526 & \\
+& best observed scalar & 0.002 & 0.6884 & 0.5728 & 0.7059 & 1 & \\
+& guarded ML-S & 1 & 0.6781 & 0.5923 & 0.7492 & 0.9850 & \\
+& offline teacher & --- & 0.3887 & 1.1540 & 0.8862 & 0.5646 & \\
+\addlinespace
+MMS $16\times8$ & SH & 1 & 1 & 1 & 1 & 2.0540 & \\
+& best observed scalar & 0.05307 & 0.4868 & 0.4676 & 1.1927 & 1 & \\
+& guarded ML-S & 0.5 & 0.4173 & 0.4023 & 1.0977 & 0.8570 & \\
+& offline teacher & --- & 0.1499 & 0.0681 & 1.1988 & 0.3078 & \\
+\midrule
+\multicolumn{8}{@{}l}{(b) Velocity and composite objectives \eqref{eq:supp-pressure-objective}, cold start;}\\
+\multicolumn{8}{@{}l}{\phantom{(b) }the SH-seeded search returns the same endpoints}\\
+\addlinespace[2pt]
+Case & Teacher & & $e_u/e_u^{\rm SH}$ & $e_p/e_p^{\rm SH}$ & $\ediv/\ediv^{\rm SH}$ & $e_p/e_p^{\rm scalar}$ & $1-E/E^{\rm scalar}$\\
+\midrule
+MMS $24^2$ & $E_V$ & & 0.441367 & 0.991017 & 1.027844 & 0.996733 & 0.445043\\
+& $E_{VP}$ & & 0.374777 & 0.297830 & 1.019661 & 0.335971 & 0.813646\\
+\addlinespace
+Kovasznay $24^2$ & $E_V$ & & 0.440399 & 0.882053 & 0.972054 & 1.540030 & 0.590734\\
+& $E_{VP}$ & & 0.520821 & 0.545409 & 0.733953 & 0.990198 & 0.271402\\
+\addlinespace
+MMS $16\times8$ & cold & \multicolumn{6}{l}{no search: primal and derivative checks incomplete}\\
+& SH-seeded & & 0.483733 & 0.462992 & 1.197923 & 1 & 0\\
+\bottomrule
+\end{tabular}

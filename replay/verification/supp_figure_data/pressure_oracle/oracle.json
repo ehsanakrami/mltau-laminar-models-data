@@ -1,0 +1,90 @@
+{
+ "arms": {
+  "global_pressure": {
+   "arm": "global_pressure_r6",
+   "c_max": 0.310464453018371,
+   "c_min": 0.310464453018371,
+   "mode": "pressure",
+   "native_pressure_mean": 0.40841762559075256,
+   "quadrature20": {
+    "div_L2": 0.1668356661587931,
+    "p_L2": 0.003713898281173187,
+    "p_gauge": 0.003132891021401907,
+    "velocity_L2": 0.005737712080347507
+   }
+  },
+  "sh": {
+   "arm": "sh",
+   "c_max": null,
+   "c_min": null,
+   "mode": null,
+   "native_pressure_mean": 0.4078515449943145,
+   "quadrature20": {
+    "div_L2": 0.16680855419714044,
+    "p_L2": 0.004189520603690792,
+    "p_gauge": 0.0025668104249639834,
+    "velocity_L2": 0.008612138447144225
+   }
+  },
+  "teacher_pressure": {
+   "arm": "local_pressure_i24_b1",
+   "c_max": 59.999999999999986,
+   "c_min": 0.015452086544852882,
+   "mode": "pressure",
+   "native_pressure_mean": 0.4056715008645602,
+   "quadrature20": {
+    "div_L2": 0.17008809562332705,
+    "p_L2": 0.0012477633843544715,
+    "p_gauge": 0.0003867662952093398,
+    "velocity_L2": 0.0032276296467240733
+   }
+  },
+  "teacher_velocity": {
+   "arm": "local_velocity_i5_b0",
+   "c_max": 5.005738612083512,
+   "c_min": 0.03017214758240228,
+   "mode": "velocity",
+   "native_pressure_mean": 0.40659689821210926,
+   "quadrature20": {
+    "div_L2": 0.17145314388981994,
+    "p_L2": 0.00415188458677372,
+    "p_gauge": 0.0013121636427587124,
+    "velocity_L2": 0.003801110623827874
+   }
+  }
+ },
+ "former_ranges": {
+  "pressure": {
+   "all_methods_included": true,
+   "constant_range_padding_only": false,
+   "data_max": 0.6106682137234487,
+   "data_min": -0.41903524087850347,
+   "display_max": 0.6106682137234487,
+   "display_min": -0.41903524087850347
+  },
+  "pressure_error": {
+   "all_methods_included": true,
+   "constant_range_padding_only": false,
+   "data_max": 0.024518604923626897,
+   "data_min": 0.0,
+   "display_max": 0.024518604923626897,
+   "display_min": 0.0
+  },
+  "speed": {
+   "all_methods_included": true,
+   "constant_range_padding_only": false,
+   "data_max": 1.0046924196629858,
+   "data_min": 0.0,
+   "display_max": 1.0046924196629858,
+   "display_min": 0.0
+  },
+  "velocity_error": {
+   "all_methods_included": true,
+   "constant_range_padding_only": false,
+   "data_max": 0.01935318078928051,
+   "data_min": 0.0,
+   "display_max": 0.01935318078928051,
+   "display_min": 0.0
+  }
+ }
+}

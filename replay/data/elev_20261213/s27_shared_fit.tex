@@ -1,0 +1,16 @@
+% Shared fit of the Oseen response study; values as archived.
+\begin{table}[!htbp]
+\centering\small
+\caption{Every fit with all 62 response directions satisfies the 271 fitting inequalities; restricting training to 58 directions does not. Independent re-check of the fits of the expanded model, all started from zero residual about the same function. Features: number of Legendre features in $\log\nu$; Directions: trainable response directions; Updates: accepted optimizer updates; Maximum ratio: largest ratio of a fitting map to its bound. ``Pass'' concerns the fitting inequalities only, not the physical tests of the text or a test at new viscosities.}
+\label{tab:expanded_shared_fit}
+\begin{tabular}{lrrrrl}
+\toprule
+Model & Features & Directions & Updates & Maximum ratio & Inequalities \\
+\midrule
+Main fit & 4 & 62 & 118 & 0.99999973 & Pass \\
+Direction ablation & 4 & 58 & 1636 & 1.13082069 & Fail \\
+Gradient-margin control & 4 & 62 & 134 & 0.99999960 & Pass \\
+Capacity control & 5 & 62 & 107 & 0.99999951 & Pass \\
+\bottomrule
+\end{tabular}
+\end{table}

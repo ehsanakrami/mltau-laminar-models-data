@@ -1,0 +1,42 @@
+{
+ "authors-archive:/runs/2026-09-21_mltau_dfg_completion/parent_audit/fields/vector_laplacian__fine__2__sh.npz": {
+  "label": "field reference",
+  "sha256": "d1de35ed4753adda2fd888026d7db870e610a699374f8161e25497a20a5c619b"
+ },
+ "authors-archive:/runs/2026-09-21_mltau_dfg_completion/parent_audit/fields/vector_laplacian__fine__1__sh.npz": {
+  "label": "field sh",
+  "sha256": "3fc4c75df47c204bd2bfd928d2b75ad2b4239d533a2f0dc9aa39232bf3e18823"
+ },
+ "authors-archive:/runs/2026-09-21_mltau_dfg_completion/parent_audit/fields/vector_laplacian__fine__1__mrss.npz": {
+  "label": "field mrss",
+  "sha256": "f74ac42361f013c2a9c6ef73f1691e4252d66b97ac1e27ffaf2a80752d14f1a0"
+ },
+ "authors-archive:/runs/2026-09-21_mltau_dfg_completion/parent_audit/fields/vector_laplacian__fine__1__fixed.npz": {
+  "label": "field fixed",
+  "sha256": "9aefcd564893c8be30a3046668ff60bda7bdc53099c5e67603c30d2340ee6f7c"
+ },
+ "authors-archive:/runs/2026-09-21_mltau_dfg_completion/extra_fields/vector_laplacian__fine__blind8_0.npz": {
+  "label": "field blind8_0",
+  "sha256": "679a288816c9883a1a6a91b44bb8eb5026ba0c08223b96cd1a730fe55ed5f1db"
+ },
+ "authors-archive:/runs/2026-09-21_mltau_dfg_completion/parent_audit/fields/vector_laplacian__fine__1__rdeploy_0.npz": {
+  "label": "field rdeploy_0",
+  "sha256": "5f3d68e9200b10064db2dbcbb1ae8f0aaf95c74baf70b3268b9dd2e703807d69"
+ },
+ "authors-archive:/runs/2026-09-21_mltau_dfg_completion/parent_audit/fields/vector_laplacian__fine__1__rsecant_0.npz": {
+  "label": "field rsecant_0",
+  "sha256": "c3ed480ee4f3a02c36626d9581cabd77ba4a3d5eba1d1965b108ccfcfe3c7136"
+ },
+ "authors-archive:/runs/2026-09-21_mltau_dfg_completion/receipts/plot_contract.json": {
+  "label": "receipt of the former figure (shared limits)",
+  "sha256": "909128e3b6d6ab31e1adfd094156fe6f7f0254036d114d151878985c4f13f3c6"
+ },
+ "authors-archive:/audit_2026-11-18/arrays_backup/fig23_dfg_fields/fig23_dfg_fields_display.npz": {
+  "label": "independent replay arrays (check only)",
+  "sha256": "4896954ae8047227fb22d3ffbe2bff0d22c4762ed57c7e32c2d315e5f3fe0e44"
+ },
+ "authors-archive:/runs/2026-09-20_mltau_dfg_contract/isoparametric.py": {
+  "label": "archived isoparametric sampler",
+  "sha256": "32bdde483aa8efbb7a941c85ae9008d093169416de84a0ae1b8d0a819864e430"
+ }
+}

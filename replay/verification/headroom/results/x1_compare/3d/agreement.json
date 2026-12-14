@@ -1,0 +1,217 @@
+{
+ "first": "x1_first_run/x1_3d.jsonl",
+ "second": "x1/x1_3d.jsonl",
+ "cases_first": 80,
+ "cases_second": 80,
+ "common": 80,
+ "only_first": 0,
+ "only_second": 0,
+ "status_changes": [],
+ "relative_difference": {
+  "SH/H1": {
+   "n": 80,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"brick\", \"P\", 1.1, 1.75], 0.01, [12, 12, 12]]"
+  },
+  "SH/d": {
+   "n": 80,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"brick\", \"P\", 1.1, 1.75], 0.01, [12, 12, 12]]"
+  },
+  "SH/p": {
+   "n": 80,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"brick\", \"P\", 1.1, 1.75], 0.01, [12, 12, 12]]"
+  },
+  "SH/u": {
+   "n": 80,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"brick\", \"P\", 1.1, 1.75], 0.01, [12, 12, 12]]"
+  },
+  "ST/H1": {
+   "n": 80,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"brick\", \"P\", 1.1, 1.75], 0.01, [12, 12, 12]]"
+  },
+  "ST/d": {
+   "n": 80,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"brick\", \"P\", 1.1, 1.75], 0.01, [12, 12, 12]]"
+  },
+  "ST/p": {
+   "n": 80,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"brick\", \"P\", 1.1, 1.75], 0.01, [12, 12, 12]]"
+  },
+  "ST/u": {
+   "n": 80,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"brick\", \"P\", 1.1, 1.75], 0.01, [12, 12, 12]]"
+  },
+  "cal_SH/H1": {
+   "n": 60,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"brick\", \"P\", 1.1, 1.75], 0.01, [12, 12, 12]]"
+  },
+  "cal_SH/d": {
+   "n": 60,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"brick\", \"P\", 1.1, 1.75], 0.01, [12, 12, 12]]"
+  },
+  "cal_SH/p": {
+   "n": 60,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"brick\", \"P\", 1.1, 1.75], 0.01, [12, 12, 12]]"
+  },
+  "cal_SH/u": {
+   "n": 60,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"brick\", \"P\", 1.1, 1.75], 0.01, [12, 12, 12]]"
+  },
+  "coth/H1": {
+   "n": 80,
+   "max": 3.46248298634365e-16,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"brick\", \"S\", 1.6, 2.25], 0.01, [8, 8, 8]]"
+  },
+  "coth/d": {
+   "n": 80,
+   "max": 1.003018576886215e-15,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"brick\", \"S\", 1.6, 2.25], 0.01, [8, 8, 8]]"
+  },
+  "coth/p": {
+   "n": 80,
+   "max": 1.0281750290909041e-14,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"brick\", \"P\", 1.1, 1.75], 0.16, [8, 8, 8]]"
+  },
+  "coth/u": {
+   "n": 80,
+   "max": 1.5781986753980444e-15,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"brick\", \"S\", 1.6, 2.25], 0.01, [8, 8, 8]]"
+  },
+  "metric/H1": {
+   "n": 80,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"brick\", \"P\", 1.1, 1.75], 0.01, [12, 12, 12]]"
+  },
+  "metric/d": {
+   "n": 80,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"brick\", \"P\", 1.1, 1.75], 0.01, [12, 12, 12]]"
+  },
+  "metric/p": {
+   "n": 80,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"brick\", \"P\", 1.1, 1.75], 0.01, [12, 12, 12]]"
+  },
+  "metric/u": {
+   "n": 80,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"brick\", \"P\", 1.1, 1.75], 0.01, [12, 12, 12]]"
+  },
+  "pair_S53/H1": {
+   "n": 80,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"brick\", \"P\", 1.1, 1.75], 0.01, [12, 12, 12]]"
+  },
+  "pair_S53/d": {
+   "n": 80,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"brick\", \"P\", 1.1, 1.75], 0.01, [12, 12, 12]]"
+  },
+  "pair_S53/p": {
+   "n": 80,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"brick\", \"P\", 1.1, 1.75], 0.01, [12, 12, 12]]"
+  },
+  "pair_S53/u": {
+   "n": 80,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"brick\", \"P\", 1.1, 1.75], 0.01, [12, 12, 12]]"
+  },
+  "ridge_S53/H1": {
+   "n": 80,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"brick\", \"P\", 1.1, 1.75], 0.01, [12, 12, 12]]"
+  },
+  "ridge_S53/d": {
+   "n": 80,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"brick\", \"P\", 1.1, 1.75], 0.01, [12, 12, 12]]"
+  },
+  "ridge_S53/p": {
+   "n": 80,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"brick\", \"P\", 1.1, 1.75], 0.01, [12, 12, 12]]"
+  },
+  "ridge_S53/u": {
+   "n": 80,
+   "max": 0.0,
+   "median": 0.0,
+   "above_1e_6": 0,
+   "worst_case": "[[\"brick\", \"P\", 1.1, 1.75], 0.01, [12, 12, 12]]"
+  }
+ },
+ "pairs": {
+  "cal_SH": {
+   "n": 60,
+   "max_log_cM": 0.0,
+   "max_log_cC": 0.0,
+   "max_dF": 0.0,
+   "median_dF": 0.0
+  }
+ }
+}

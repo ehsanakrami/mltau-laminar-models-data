@@ -1,0 +1,16 @@
+{
+  "case": "tolerance_sh",
+  "model": "sh",
+  "n": 24,
+  "dt": 0.00125,
+  "end": 0.05,
+  "returncode": 0,
+  "expected_steps": 40,
+  "stop_records": 40,
+  "accepted": 40,
+  "terminal": true,
+  "wall_seconds": 3.9791303839956527,
+  "core": 2,
+  "config_sha256": "e0977671e83beec7df2ff54c760dba06cc73e04787796f4d6f0f976fcfc3e2c0",
+  "solution_sha256": "e33cb23b1791dbf76c20d8f4720d025115d3b4b0c4899169223df44e52845252"
+}

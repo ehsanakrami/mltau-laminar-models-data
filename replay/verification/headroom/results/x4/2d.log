@@ -1,0 +1,287 @@
+teachers: 232 to run, 0 done
+teachers 1 232 ["train", null, ["planar", "S", 0.75, 1.5], 0.08, [24, 24]] ok 204.5
+teachers 2 232 ["train", null, ["planar", "S", 0.75, 1.0], 0.08, [24, 24]] ok 204.5
+teachers 3 232 ["train", null, ["planar", "S", 1.25, 2.0], 0.08, [24, 24]] ok 212.3
+teachers 4 232 ["train", null, ["planar", "S", 0.75, 2.0], 0.08, [24, 24]] ok 219.0
+teachers 5 232 ["train", null, ["planar", "S", 1.25, 1.5], 0.08, [24, 24]] ok 222.0
+teachers 6 232 ["train", null, ["planar", "S", 1.75, 1.0], 0.08, [24, 24]] ok 225.7
+teachers 7 232 ["train", null, ["planar", "S", 1.75, 1.5], 0.08, [24, 24]] ok 226.3
+teachers 8 232 ["train", null, ["planar", "S", 1.25, 1.0], 0.08, [24, 24]] ok 242.1
+teachers 9 232 ["train", null, ["planar", "P", 0.75, 1.0], 0.08, [24, 24]] ok 198.7
+teachers 10 232 ["train", null, ["planar", "P", 0.75, 2.0], 0.08, [24, 24]] ok 198.8
+teachers 11 232 ["train", null, ["planar", "P", 1.25, 1.5], 0.08, [24, 24]] ok 193.9
+teachers 12 232 ["train", null, ["planar", "P", 1.25, 1.0], 0.08, [24, 24]] ok 206.9
+teachers 13 232 ["train", null, ["planar", "P", 0.75, 1.5], 0.08, [24, 24]] ok 223.2
+teachers 14 232 ["train", null, ["planar", "P", 1.25, 2.0], 0.08, [24, 24]] ok 227.9
+teachers 15 232 ["train", null, ["planar", "S", 1.75, 2.0], 0.08, [24, 24]] ok 252.8
+teachers 16 232 ["train", null, ["planar", "P", 1.75, 1.0], 0.08, [24, 24]] ok 227.0
+teachers 17 232 ["train", null, ["planar", "P", 1.75, 2.0], 0.08, [24, 24]] ok 203.3
+teachers 18 232 ["train", null, ["planar", "S", 0.75, 1.0], 0.04, [24, 24]] ok 205.2
+teachers 19 232 ["train", null, ["planar", "S", 0.75, 1.5], 0.04, [24, 24]] ok 197.6
+teachers 20 232 ["train", null, ["planar", "P", 1.75, 1.5], 0.08, [24, 24]] ok 235.1
+teachers 21 232 ["train", null, ["planar", "S", 0.75, 2.0], 0.04, [24, 24]] ok 226.7
+teachers 22 232 ["train", null, ["planar", "S", 1.25, 2.0], 0.04, [24, 24]] ok 199.2
+teachers 23 232 ["train", null, ["planar", "S", 1.25, 1.0], 0.04, [24, 24]] ok 217.2
+teachers 24 232 ["train", null, ["planar", "S", 1.25, 1.5], 0.04, [24, 24]] ok 219.1
+teachers 25 232 ["train", null, ["planar", "S", 1.75, 1.5], 0.04, [24, 24]] ok 148.5
+teachers 26 232 ["train", null, ["planar", "P", 0.75, 1.0], 0.04, [24, 24]] ok 139.9
+teachers 27 232 ["train", null, ["planar", "S", 1.75, 2.0], 0.04, [24, 24]] ok 152.6
+teachers 28 232 ["train", null, ["planar", "S", 1.75, 1.0], 0.04, [24, 24]] ok 159.2
+teachers 29 232 ["train", null, ["planar", "P", 0.75, 1.5], 0.04, [24, 24]] ok 127.1
+teachers 30 232 ["train", null, ["planar", "P", 1.25, 1.0], 0.04, [24, 24]] ok 130.7
+teachers 31 232 ["train", null, ["planar", "P", 0.75, 2.0], 0.04, [24, 24]] ok 134.9
+teachers 32 232 ["train", null, ["planar", "P", 1.25, 1.5], 0.04, [24, 24]] ok 131.9
+teachers 33 232 ["train", null, ["planar", "P", 1.25, 2.0], 0.04, [24, 24]] ok 126.7
+teachers 34 232 ["train", null, ["planar", "P", 1.75, 1.5], 0.04, [24, 24]] ok 134.0
+teachers 35 232 ["train", null, ["planar", "P", 1.75, 1.0], 0.04, [24, 24]] ok 135.7
+teachers 36 232 ["train", null, ["planar", "P", 1.75, 2.0], 0.04, [24, 24]] ok 134.5
+teachers 37 232 ["train", null, ["planar", "S", 0.75, 1.0], 0.02, [24, 24]] ok 142.3
+teachers 38 232 ["train", null, ["planar", "S", 0.75, 2.0], 0.02, [24, 24]] ok 135.5
+teachers 39 232 ["train", null, ["planar", "S", 0.75, 1.5], 0.02, [24, 24]] ok 142.9
+teachers 40 232 ["train", null, ["planar", "S", 1.25, 1.0], 0.02, [24, 24]] ok 142.2
+teachers 41 232 ["train", null, ["planar", "S", 1.25, 1.5], 0.02, [24, 24]] ok 135.7
+teachers 42 232 ["train", null, ["planar", "S", 1.25, 2.0], 0.02, [24, 24]] ok 136.4
+teachers 43 232 ["train", null, ["planar", "S", 1.75, 1.0], 0.02, [24, 24]] ok 146.5
+teachers 44 232 ["train", null, ["planar", "S", 1.75, 1.5], 0.02, [24, 24]] ok 150.9
+teachers 45 232 ["train", null, ["planar", "P", 0.75, 1.0], 0.02, [24, 24]] ok 138.7
+teachers 46 232 ["train", null, ["planar", "S", 1.75, 2.0], 0.02, [24, 24]] ok 148.2
+teachers 47 232 ["train", null, ["planar", "P", 0.75, 2.0], 0.02, [24, 24]] ok 133.7
+teachers 48 232 ["train", null, ["planar", "P", 0.75, 1.5], 0.02, [24, 24]] ok 146.6
+teachers 49 232 ["train", null, ["planar", "P", 1.25, 1.0], 0.02, [24, 24]] ok 142.2
+teachers 50 232 ["train", null, ["planar", "P", 1.25, 1.5], 0.02, [24, 24]] ok 138.2
+teachers 51 232 ["train", null, ["planar", "P", 1.25, 2.0], 0.02, [24, 24]] ok 128.6
+teachers 52 232 ["train", null, ["planar", "P", 1.75, 1.0], 0.02, [24, 24]] ok 148.1
+teachers 53 232 ["train", null, ["planar", "P", 1.75, 1.5], 0.02, [24, 24]] ok 146.6
+teachers 54 232 ["train", null, ["planar", "P", 1.75, 2.0], 0.02, [24, 24]] ok 149.9
+teachers 55 232 ["train", null, ["planar", "S", 0.75, 1.0], 0.01, [24, 24]] ok 152.4
+teachers 56 232 ["train", null, ["planar", "S", 0.75, 1.5], 0.01, [24, 24]] ok 150.7
+teachers 57 232 ["train", null, ["planar", "S", 0.75, 2.0], 0.01, [24, 24]] ok 149.0
+teachers 58 232 ["train", null, ["planar", "S", 1.25, 1.5], 0.01, [24, 24]] ok 152.5
+teachers 59 232 ["train", null, ["planar", "S", 1.25, 1.0], 0.01, [24, 24]] ok 156.3
+teachers 60 232 ["train", null, ["planar", "S", 1.25, 2.0], 0.01, [24, 24]] ok 159.6
+teachers 61 232 ["train", null, ["planar", "S", 1.75, 1.0], 0.01, [24, 24]] ok 162.3
+teachers 62 232 ["train", null, ["planar", "S", 1.75, 1.5], 0.01, [24, 24]] ok 159.0
+teachers 63 232 ["train", null, ["planar", "P", 0.75, 1.0], 0.01, [24, 24]] ok 154.6
+teachers 64 232 ["train", null, ["planar", "S", 1.75, 2.0], 0.01, [24, 24]] ok 161.6
+teachers 65 232 ["train", null, ["planar", "P", 0.75, 1.5], 0.01, [24, 24]] ok 159.3
+teachers 66 232 ["val", null, ["planar", "S", 1.0, 1.5], 0.06, [24, 24]] ok 0.4
+teachers 67 232 ["val", null, ["planar", "S", 1.0, 1.5], 0.015, [24, 24]] ok 0.4
+teachers 68 232 ["val", null, ["planar", "S", 1.5, 1.25], 0.06, [24, 24]] ok 0.4
+teachers 69 232 ["val", null, ["planar", "S", 1.5, 1.25], 0.015, [24, 24]] ok 0.4
+teachers 70 232 ["val", null, ["planar", "P", 1.0, 1.5], 0.06, [24, 24]] ok 0.6
+teachers 71 232 ["val", null, ["planar", "P", 1.0, 1.5], 0.015, [24, 24]] ok 0.5
+teachers 72 232 ["val", null, ["planar", "P", 1.5, 1.25], 0.06, [24, 24]] ok 0.6
+teachers 73 232 ["val", null, ["planar", "P", 1.5, 1.25], 0.015, [24, 24]] ok 0.6
+teachers 74 232 ["train", null, ["planar", "P", 0.75, 2.0], 0.01, [24, 24]] ok 158.0
+teachers 75 232 ["train", null, ["planar", "P", 1.25, 1.0], 0.01, [24, 24]] ok 166.1
+teachers 76 232 ["train", null, ["planar", "P", 1.25, 1.5], 0.01, [24, 24]] ok 160.4
+teachers 77 232 ["train", null, ["planar", "S", 0.75, 1.0], 0.08, [16, 16]] ok 60.2
+teachers 78 232 ["train", null, ["planar", "P", 1.25, 2.0], 0.01, [24, 24]] ok 169.8
+teachers 79 232 ["train", null, ["planar", "P", 1.75, 1.0], 0.01, [24, 24]] ok 167.5
+teachers 80 232 ["train", null, ["planar", "S", 0.75, 1.5], 0.08, [16, 16]] ok 57.2
+teachers 81 232 ["train", null, ["planar", "P", 1.75, 2.0], 0.01, [24, 24]] ok 162.1
+teachers 82 232 ["train", null, ["planar", "P", 1.75, 1.5], 0.01, [24, 24]] ok 170.0
+teachers 83 232 ["train", null, ["planar", "S", 0.75, 2.0], 0.08, [16, 16]] ok 59.2
+teachers 84 232 ["train", null, ["planar", "S", 1.25, 1.0], 0.08, [16, 16]] ok 64.1
+teachers 85 232 ["train", null, ["planar", "S", 1.25, 1.5], 0.08, [16, 16]] ok 61.9
+teachers 86 232 ["train", null, ["planar", "S", 1.75, 1.0], 0.08, [16, 16]] ok 59.6
+teachers 87 232 ["train", null, ["planar", "S", 1.75, 1.5], 0.08, [16, 16]] ok 60.0
+teachers 88 232 ["train", null, ["planar", "S", 1.25, 2.0], 0.08, [16, 16]] ok 61.3
+teachers 89 232 ["train", null, ["planar", "S", 1.75, 2.0], 0.08, [16, 16]] ok 62.1
+teachers 90 232 ["train", null, ["planar", "P", 0.75, 1.0], 0.08, [16, 16]] ok 59.1
+teachers 91 232 ["train", null, ["planar", "P", 0.75, 1.5], 0.08, [16, 16]] ok 58.3
+teachers 92 232 ["train", null, ["planar", "P", 0.75, 2.0], 0.08, [16, 16]] ok 52.7
+teachers 93 232 ["train", null, ["planar", "P", 1.25, 1.0], 0.08, [16, 16]] ok 60.8
+teachers 94 232 ["train", null, ["planar", "P", 1.25, 2.0], 0.08, [16, 16]] ok 56.7
+teachers 95 232 ["train", null, ["planar", "P", 1.25, 1.5], 0.08, [16, 16]] ok 61.2
+teachers 96 232 ["train", null, ["planar", "P", 1.75, 1.0], 0.08, [16, 16]] ok 60.1
+teachers 97 232 ["train", null, ["planar", "P", 1.75, 2.0], 0.08, [16, 16]] ok 58.6
+teachers 98 232 ["train", null, ["planar", "P", 1.75, 1.5], 0.08, [16, 16]] ok 64.2
+teachers 99 232 ["train", null, ["planar", "S", 0.75, 1.0], 0.04, [16, 16]] ok 62.8
+teachers 100 232 ["train", null, ["planar", "S", 0.75, 1.5], 0.04, [16, 16]] ok 62.5
+teachers 101 232 ["train", null, ["planar", "S", 0.75, 2.0], 0.04, [16, 16]] ok 59.4
+teachers 102 232 ["train", null, ["planar", "S", 1.25, 1.0], 0.04, [16, 16]] ok 61.4
+teachers 103 232 ["train", null, ["planar", "S", 1.25, 1.5], 0.04, [16, 16]] ok 57.9
+teachers 104 232 ["train", null, ["planar", "S", 1.25, 2.0], 0.04, [16, 16]] ok 64.1
+teachers 105 232 ["train", null, ["planar", "S", 1.75, 1.0], 0.04, [16, 16]] ok 62.5
+teachers 106 232 ["train", null, ["planar", "S", 1.75, 1.5], 0.04, [16, 16]] ok 63.4
+teachers 107 232 ["train", null, ["planar", "S", 1.75, 2.0], 0.04, [16, 16]] ok 63.2
+teachers 108 232 ["train", null, ["planar", "P", 0.75, 1.0], 0.04, [16, 16]] ok 58.6
+teachers 109 232 ["train", null, ["planar", "P", 0.75, 2.0], 0.04, [16, 16]] ok 53.6
+teachers 110 232 ["train", null, ["planar", "P", 0.75, 1.5], 0.04, [16, 16]] ok 57.0
+teachers 111 232 ["train", null, ["planar", "P", 1.25, 1.0], 0.04, [16, 16]] ok 57.0
+teachers 112 232 ["train", null, ["planar", "P", 1.25, 1.5], 0.04, [16, 16]] ok 57.6
+teachers 113 232 ["train", null, ["planar", "P", 1.25, 2.0], 0.04, [16, 16]] ok 53.7
+teachers 114 232 ["train", null, ["planar", "P", 1.75, 1.0], 0.04, [16, 16]] ok 57.4
+teachers 115 232 ["train", null, ["planar", "P", 1.75, 1.5], 0.04, [16, 16]] ok 54.9
+teachers 116 232 ["train", null, ["planar", "P", 1.75, 2.0], 0.04, [16, 16]] ok 59.4
+teachers 117 232 ["train", null, ["planar", "S", 0.75, 1.0], 0.02, [16, 16]] ok 53.2
+teachers 118 232 ["train", null, ["planar", "S", 0.75, 1.5], 0.02, [16, 16]] ok 60.3
+teachers 119 232 ["train", null, ["planar", "S", 0.75, 2.0], 0.02, [16, 16]] ok 58.7
+teachers 120 232 ["train", null, ["planar", "S", 1.25, 1.0], 0.02, [16, 16]] ok 58.2
+teachers 121 232 ["train", null, ["planar", "S", 1.75, 1.0], 0.02, [16, 16]] ok 49.1
+teachers 122 232 ["train", null, ["planar", "S", 1.25, 1.5], 0.02, [16, 16]] ok 62.8
+teachers 123 232 ["train", null, ["planar", "S", 1.25, 2.0], 0.02, [16, 16]] ok 57.7
+teachers 124 232 ["train", null, ["planar", "S", 1.75, 1.5], 0.02, [16, 16]] ok 57.1
+teachers 125 232 ["train", null, ["planar", "S", 1.75, 2.0], 0.02, [16, 16]] ok 63.7
+teachers 126 232 ["train", null, ["planar", "P", 0.75, 1.0], 0.02, [16, 16]] ok 60.9
+teachers 127 232 ["train", null, ["planar", "P", 0.75, 1.5], 0.02, [16, 16]] ok 60.4
+teachers 128 232 ["train", null, ["planar", "P", 1.25, 1.0], 0.02, [16, 16]] ok 57.6
+teachers 129 232 ["train", null, ["planar", "P", 0.75, 2.0], 0.02, [16, 16]] ok 60.7
+teachers 130 232 ["train", null, ["planar", "P", 1.25, 2.0], 0.02, [16, 16]] ok 59.2
+teachers 131 232 ["train", null, ["planar", "P", 1.25, 1.5], 0.02, [16, 16]] ok 65.0
+teachers 132 232 ["train", null, ["planar", "P", 1.75, 1.0], 0.02, [16, 16]] ok 64.2
+teachers 133 232 ["train", null, ["planar", "P", 1.75, 1.5], 0.02, [16, 16]] ok 61.4
+teachers 134 232 ["train", null, ["planar", "S", 0.75, 1.0], 0.01, [16, 16]] ok 62.6
+teachers 135 232 ["train", null, ["planar", "P", 1.75, 2.0], 0.02, [16, 16]] ok 67.4
+teachers 136 232 ["train", null, ["planar", "S", 0.75, 2.0], 0.01, [16, 16]] ok 60.6
+teachers 137 232 ["train", null, ["planar", "S", 0.75, 1.5], 0.01, [16, 16]] ok 65.8
+teachers 138 232 ["train", null, ["planar", "S", 1.25, 1.0], 0.01, [16, 16]] ok 59.8
+teachers 139 232 ["train", null, ["planar", "S", 1.25, 1.5], 0.01, [16, 16]] ok 66.9
+teachers 140 232 ["train", null, ["planar", "S", 1.25, 2.0], 0.01, [16, 16]] ok 58.5
+teachers 141 232 ["train", null, ["planar", "S", 1.75, 1.5], 0.01, [16, 16]] ok 59.4
+teachers 142 232 ["train", null, ["planar", "S", 1.75, 1.0], 0.01, [16, 16]] ok 67.8
+teachers 143 232 ["train", null, ["planar", "P", 0.75, 1.0], 0.01, [16, 16]] ok 55.9
+teachers 144 232 ["train", null, ["planar", "S", 1.75, 2.0], 0.01, [16, 16]] ok 62.3
+teachers 145 232 ["train", null, ["planar", "P", 0.75, 2.0], 0.01, [16, 16]] ok 65.1
+teachers 146 232 ["val", null, ["planar", "S", 1.0, 1.5], 0.06, [16, 16]] ok 0.2
+teachers 147 232 ["val", null, ["planar", "S", 1.0, 1.5], 0.015, [16, 16]] ok 0.3
+teachers 148 232 ["val", null, ["planar", "S", 1.5, 1.25], 0.06, [16, 16]] ok 0.3
+teachers 149 232 ["train", null, ["planar", "P", 0.75, 1.5], 0.01, [16, 16]] ok 69.5
+teachers 150 232 ["val", null, ["planar", "S", 1.5, 1.25], 0.015, [16, 16]] ok 0.3
+teachers 151 232 ["val", null, ["planar", "P", 1.0, 1.5], 0.06, [16, 16]] ok 0.4
+teachers 152 232 ["val", null, ["planar", "P", 1.0, 1.5], 0.015, [16, 16]] ok 0.6
+teachers 153 232 ["val", null, ["planar", "P", 1.5, 1.25], 0.06, [16, 16]] ok 0.3
+teachers 154 232 ["val", null, ["planar", "P", 1.5, 1.25], 0.015, [16, 16]] ok 0.6
+teachers 155 232 ["train", null, ["planar", "P", 1.25, 1.0], 0.01, [16, 16]] ok 61.4
+teachers 156 232 ["train", null, ["planar", "P", 1.25, 1.5], 0.01, [16, 16]] ok 62.9
+teachers 157 232 ["train", null, ["planar", "S", 0.75, 1.0], 0.08, [12, 12]] ok 30.7
+teachers 158 232 ["train", null, ["planar", "S", 0.75, 1.5], 0.08, [12, 12]] ok 31.0
+teachers 159 232 ["train", null, ["planar", "S", 0.75, 2.0], 0.08, [12, 12]] ok 32.1
+teachers 160 232 ["train", null, ["planar", "P", 1.75, 1.5], 0.01, [16, 16]] ok 61.8
+teachers 161 232 ["train", null, ["planar", "P", 1.25, 2.0], 0.01, [16, 16]] ok 64.0
+teachers 162 232 ["train", null, ["planar", "P", 1.75, 1.0], 0.01, [16, 16]] ok 65.4
+teachers 163 232 ["train", null, ["planar", "P", 1.75, 2.0], 0.01, [16, 16]] ok 63.7
+teachers 164 232 ["train", null, ["planar", "S", 1.25, 1.0], 0.08, [12, 12]] ok 33.2
+teachers 165 232 ["train", null, ["planar", "S", 1.25, 1.5], 0.08, [12, 12]] ok 29.1
+teachers 166 232 ["train", null, ["planar", "S", 1.25, 2.0], 0.08, [12, 12]] ok 32.0
+teachers 167 232 ["train", null, ["planar", "S", 1.75, 1.0], 0.08, [12, 12]] ok 30.9
+teachers 168 232 ["train", null, ["planar", "S", 1.75, 2.0], 0.08, [12, 12]] ok 31.1
+teachers 169 232 ["train", null, ["planar", "S", 1.75, 1.5], 0.08, [12, 12]] ok 33.5
+teachers 170 232 ["train", null, ["planar", "P", 0.75, 1.0], 0.08, [12, 12]] ok 34.1
+teachers 171 232 ["train", null, ["planar", "P", 0.75, 1.5], 0.08, [12, 12]] ok 35.2
+teachers 172 232 ["train", null, ["planar", "P", 0.75, 2.0], 0.08, [12, 12]] ok 33.6
+teachers 173 232 ["train", null, ["planar", "P", 1.25, 1.0], 0.08, [12, 12]] ok 34.1
+teachers 174 232 ["train", null, ["planar", "P", 1.25, 1.5], 0.08, [12, 12]] ok 34.1
+teachers 175 232 ["train", null, ["planar", "P", 1.25, 2.0], 0.08, [12, 12]] ok 31.7
+teachers 176 232 ["train", null, ["planar", "P", 1.75, 1.0], 0.08, [12, 12]] ok 35.6
+teachers 177 232 ["train", null, ["planar", "P", 1.75, 1.5], 0.08, [12, 12]] ok 35.5
+teachers 178 232 ["train", null, ["planar", "P", 1.75, 2.0], 0.08, [12, 12]] ok 33.0
+teachers 179 232 ["train", null, ["planar", "S", 0.75, 1.0], 0.04, [12, 12]] ok 32.8
+teachers 180 232 ["train", null, ["planar", "S", 0.75, 1.5], 0.04, [12, 12]] ok 34.4
+teachers 181 232 ["train", null, ["planar", "S", 0.75, 2.0], 0.04, [12, 12]] ok 32.1
+teachers 182 232 ["train", null, ["planar", "S", 1.25, 1.0], 0.04, [12, 12]] ok 32.9
+teachers 183 232 ["train", null, ["planar", "S", 1.25, 1.5], 0.04, [12, 12]] ok 32.9
+teachers 184 232 ["train", null, ["planar", "S", 1.25, 2.0], 0.04, [12, 12]] ok 35.9
+teachers 185 232 ["train", null, ["planar", "S", 1.75, 1.0], 0.04, [12, 12]] ok 35.2
+teachers 186 232 ["train", null, ["planar", "S", 1.75, 1.5], 0.04, [12, 12]] ok 36.6
+teachers 187 232 ["train", null, ["planar", "S", 1.75, 2.0], 0.04, [12, 12]] ok 36.2
+teachers 188 232 ["train", null, ["planar", "P", 0.75, 1.0], 0.04, [12, 12]] ok 35.7
+teachers 189 232 ["train", null, ["planar", "P", 0.75, 1.5], 0.04, [12, 12]] ok 37.1
+teachers 190 232 ["train", null, ["planar", "P", 0.75, 2.0], 0.04, [12, 12]] ok 35.7
+teachers 191 232 ["train", null, ["planar", "P", 1.25, 1.0], 0.04, [12, 12]] ok 36.8
+teachers 192 232 ["train", null, ["planar", "P", 1.25, 1.5], 0.04, [12, 12]] ok 35.3
+teachers 193 232 ["train", null, ["planar", "P", 1.25, 2.0], 0.04, [12, 12]] ok 36.6
+teachers 194 232 ["train", null, ["planar", "P", 1.75, 1.0], 0.04, [12, 12]] ok 38.8
+teachers 195 232 ["train", null, ["planar", "P", 1.75, 2.0], 0.04, [12, 12]] ok 35.6
+teachers 196 232 ["train", null, ["planar", "P", 1.75, 1.5], 0.04, [12, 12]] ok 40.3
+teachers 197 232 ["train", null, ["planar", "S", 0.75, 1.0], 0.02, [12, 12]] ok 36.2
+teachers 198 232 ["train", null, ["planar", "S", 0.75, 2.0], 0.02, [12, 12]] ok 30.9
+teachers 199 232 ["train", null, ["planar", "S", 0.75, 1.5], 0.02, [12, 12]] ok 36.6
+teachers 200 232 ["train", null, ["planar", "S", 1.25, 1.0], 0.02, [12, 12]] ok 37.0
+teachers 201 232 ["train", null, ["planar", "S", 1.25, 2.0], 0.02, [12, 12]] ok 30.8
+teachers 202 232 ["train", null, ["planar", "S", 1.25, 1.5], 0.02, [12, 12]] ok 36.3
+teachers 203 232 ["train", null, ["planar", "S", 1.75, 1.0], 0.02, [12, 12]] ok 35.2
+teachers 204 232 ["train", null, ["planar", "S", 1.75, 1.5], 0.02, [12, 12]] ok 35.4
+teachers 205 232 ["train", null, ["planar", "S", 1.75, 2.0], 0.02, [12, 12]] ok 36.0
+teachers 206 232 ["train", null, ["planar", "P", 0.75, 1.0], 0.02, [12, 12]] ok 34.6
+teachers 207 232 ["train", null, ["planar", "P", 0.75, 1.5], 0.02, [12, 12]] ok 34.6
+teachers 208 232 ["train", null, ["planar", "P", 0.75, 2.0], 0.02, [12, 12]] ok 30.9
+teachers 209 232 ["train", null, ["planar", "P", 1.25, 1.5], 0.02, [12, 12]] ok 32.2
+teachers 210 232 ["train", null, ["planar", "P", 1.25, 1.0], 0.02, [12, 12]] ok 35.4
+teachers 211 232 ["train", null, ["planar", "P", 1.25, 2.0], 0.02, [12, 12]] ok 35.4
+teachers 212 232 ["train", null, ["planar", "P", 1.75, 1.0], 0.02, [12, 12]] ok 33.2
+teachers 213 232 ["train", null, ["planar", "P", 1.75, 2.0], 0.02, [12, 12]] ok 30.9
+teachers 214 232 ["train", null, ["planar", "P", 1.75, 1.5], 0.02, [12, 12]] ok 32.9
+teachers 215 232 ["train", null, ["planar", "S", 0.75, 1.0], 0.01, [12, 12]] ok 31.5
+teachers 216 232 ["train", null, ["planar", "S", 0.75, 1.5], 0.01, [12, 12]] ok 31.0
+teachers 217 232 ["train", null, ["planar", "S", 0.75, 2.0], 0.01, [12, 12]] ok 28.7
+teachers 218 232 ["train", null, ["planar", "S", 1.25, 1.0], 0.01, [12, 12]] ok 35.3
+teachers 219 232 ["train", null, ["planar", "S", 1.25, 2.0], 0.01, [12, 12]] ok 32.8
+teachers 220 232 ["train", null, ["planar", "S", 1.75, 1.0], 0.01, [12, 12]] ok 36.1
+teachers 221 232 ["train", null, ["planar", "S", 1.25, 1.5], 0.01, [12, 12]] ok 38.1
+teachers 222 232 ["train", null, ["planar", "S", 1.75, 1.5], 0.01, [12, 12]] ok 36.5
+teachers 223 232 ["train", null, ["planar", "S", 1.75, 2.0], 0.01, [12, 12]] ok 37.1
+teachers 224 232 ["train", null, ["planar", "P", 0.75, 1.0], 0.01, [12, 12]] ok 34.9
+teachers 225 232 ["train", null, ["planar", "P", 0.75, 1.5], 0.01, [12, 12]] ok 37.6
+teachers 226 232 ["train", null, ["planar", "P", 0.75, 2.0], 0.01, [12, 12]] ok 31.5
+teachers 227 232 ["train", null, ["planar", "P", 1.25, 1.0], 0.01, [12, 12]] ok 34.0
+teachers 228 232 ["train", null, ["planar", "P", 1.75, 1.0], 0.01, [12, 12]] ok 32.0
+teachers 229 232 ["train", null, ["planar", "P", 1.25, 1.5], 0.01, [12, 12]] ok 34.7
+teachers 230 232 ["train", null, ["planar", "P", 1.25, 2.0], 0.01, [12, 12]] ok 35.8
+teachers 231 232 ["train", null, ["planar", "P", 1.75, 1.5], 0.01, [12, 12]] ok 38.2
+teachers 232 232 ["train", null, ["planar", "P", 1.75, 2.0], 0.01, [12, 12]] ok 33.1
+fit teachers_used ok None 0.0
+fit family_pair ok -8.537136610594478 105.3
+fit pair_check ok None 11.4
+fit R1 ok None 0.1
+fit R2 ok None 0.1
+fit R3 ok -8.872050741030582 551.6
+fit R3_half ok -8.86881966469575 333.4
+fit R3_quarter ok -8.915213731249281 307.6
+fit R4_s0 ok -9.293308982140857 1888.5
+fit R4_s1 ok -9.31191753397251 1774.0
+fit R4_s2 ok -9.299298800979711 1927.5
+fit R4 ok None 0.0
+test: 40 to run, 0 done
+test 1 40 ["test", "i", ["planar", "S", 1.6, 2.25], 0.05, [48, 48]] ok 142.3
+test 2 40 ["test", "i", ["planar", "S", 1.1, 1.75], 0.05, [48, 48]] ok 144.0
+test 3 40 ["test", "i", ["planar", "S", 1.1, 1.75], 0.0125, [48, 48]] ok 154.7
+test 4 40 ["test", "i", ["planar", "P", 1.1, 1.75], 0.05, [48, 48]] ok 155.1
+test 5 40 ["test", "i", ["planar", "P", 1.6, 2.25], 0.05, [48, 48]] ok 162.6
+test 6 40 ["test", "i", ["planar", "P", 1.1, 1.75], 0.0125, [48, 48]] ok 163.8
+test 7 40 ["test", "i", ["planar", "P", 1.6, 2.25], 0.0125, [48, 48]] ok 182.8
+test 8 40 ["test", "i", ["planar", "S", 1.6, 2.25], 0.0125, [48, 48]] ok 211.8
+test 9 40 ["test", "i", ["planar", "S", 1.1, 1.75], 0.05, [32, 32]] ok 62.6
+test 10 40 ["test", "i", ["planar", "S", 1.1, 1.75], 0.0125, [32, 32]] ok 75.3
+test 11 40 ["test", "i", ["planar", "S", 1.6, 2.25], 0.05, [32, 32]] ok 59.8
+test 12 40 ["test", "i", ["planar", "P", 1.1, 1.75], 0.05, [32, 32]] ok 59.9
+test 13 40 ["test", "i", ["planar", "S", 1.6, 2.25], 0.0125, [32, 32]] ok 83.4
+test 14 40 ["test", "i", ["planar", "P", 1.1, 1.75], 0.0125, [32, 32]] ok 61.9
+test 15 40 ["test", "i", ["planar", "P", 1.6, 2.25], 0.05, [32, 32]] ok 61.8
+test 16 40 ["test", "ii", ["layer", 4.0, 1.5], 0.05, [48, 48]] ok 172.4
+test 17 40 ["test", "ii", ["layer", 8.0, 1.0], 0.05, [48, 48]] ok 186.4
+test 18 40 ["test", "i", ["planar", "P", 1.6, 2.25], 0.0125, [32, 32]] ok 74.4
+test 19 40 ["test", "ii", ["layer", 4.0, 1.5], 0.05, [32, 32]] ok 65.3
+test 20 40 ["test", "ii", ["layer", 8.0, 1.0], 0.05, [32, 32]] ok 60.3
+test 21 40 ["test", "iii", ["planar", "S", 1.1, 1.75], 0.05, [128, 8]] ok 39.0
+test 22 40 ["test", "iii", ["planar", "S", 1.1, 1.75], 0.05, [64, 16]] ok 59.2
+test 23 40 ["test", "i", ["planar", "S", 1.1, 1.75], 0.05, [16, 16]] ok 11.5
+test 24 40 ["test", "iii", ["planar", "P", 1.6, 2.25], 0.05, [64, 16]] ok 52.9
+test 25 40 ["test", "iii", ["planar", "P", 1.6, 2.25], 0.05, [128, 8]] ok 51.1
+test 26 40 ["test", "i", ["planar", "S", 1.1, 1.75], 0.0125, [16, 16]] ok 23.8
+test 27 40 ["test", "i", ["planar", "S", 1.6, 2.25], 0.05, [16, 16]] ok 14.2
+test 28 40 ["test", "i", ["planar", "S", 1.6, 2.25], 0.0125, [16, 16]] ok 19.6
+test 29 40 ["test", "i", ["planar", "P", 1.1, 1.75], 0.05, [16, 16]] ok 18.1
+test 30 40 ["test", "i", ["planar", "P", 1.1, 1.75], 0.0125, [16, 16]] ok 16.2
+test 31 40 ["test", "i", ["planar", "P", 1.6, 2.25], 0.05, [16, 16]] ok 16.7
+test 32 40 ["test", "ii", ["layer", 4.0, 1.5], 0.05, [16, 16]] ok 14.5
+test 33 40 ["test", "ii", ["layer", 8.0, 1.0], 0.05, [16, 16]] ok 11.7
+test 34 40 ["test", "i", ["planar", "P", 1.6, 2.25], 0.0125, [16, 16]] ok 27.3
+test 35 40 ["test", "ii", ["layer", 8.0, 1.0], 0.0125, [48, 48]] ok 314.3
+test 36 40 ["test", "ii", ["layer", 8.0, 1.0], 0.0125, [32, 32]] ok 187.2
+test 37 40 ["test", "ii", ["layer", 4.0, 1.5], 0.0125, [16, 16]] ok 61.7
+test 38 40 ["test", "ii", ["layer", 8.0, 1.0], 0.0125, [16, 16]] ok 56.7
+test 39 40 ["test", "ii", ["layer", 4.0, 1.5], 0.0125, [32, 32]] ok 207.0
+test 40 40 ["test", "ii", ["layer", 4.0, 1.5], 0.0125, [48, 48]] ok 491.7
+X4_2D_EXIT 0

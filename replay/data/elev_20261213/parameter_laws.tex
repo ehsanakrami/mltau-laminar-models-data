@@ -1,0 +1,20 @@
+% Limits of the parameter laws of Section 2 (Eqs. op-sh, op-metric, op-coth; ST = SH with factor 9 and tau_C = h^2/(4 tau_M)).
+% Every entry is checked symbolically (d = 2 and 3; flow along an axis and along the diagonal) by
+% verification/headroom/verify_limits.py (laws of the open solver with the temporal term added) and, except the
+% column for small time steps, numerically against the implemented laws by verification/headroom/tests_limits.py.
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+ & \multicolumn{2}{c}{$\tauM$} & \multicolumn{3}{c}{$\tauC$} & \multicolumn{2}{c}{$\alpha=\tauM\nu/h_n^2$, $U=0$}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-6}\cmidrule(l){7-8}
+Law & diffusive & advective & diffusive & advective & $\Delta t\to0$ & cubic & $h_t=a\,h_n$\\
+\midrule
+SH     & $h^2/(4\nu)$  & $h/(2U)$ & $4\nu$ & $2Uh$ & $2h^2/\Delta t$ & $1/4$  & $a^{2(d-1)/d}/4$\\
+ST     & $h^2/(12\nu)$ & $h/(2U)$ & $3\nu$ & $Uh/2$ & $h^2/(2\Delta t)$ & $1/12$ & $a^{2(d-1)/d}/12$\\
+metric & $h^2/(24\sqrt d\,\nu)$ & $h/(2U)$ & $6\nu/\sqrt d$ & $Uh/(2d)$ & $h^2/(2d\,\Delta t)$ & $1/(24\sqrt d)$
+       & $\gamma_a/24$\\
+coth   & $h^2/(12\nu)$ & $h/(2U)$ & $U^2h^2/(6\nu)\to0$ & $Uh$ & unchanged & $1/12$ & $a^{2(d-1)/d}/12$\\
+coth, directional & \multicolumn{5}{c}{as coth on cubic cells} & $1/12$
+       & $\sqrt d\,\gamma_a/12$\\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,7 @@
+probe 3 12 ok 0.6078147888183594 0.919279966
+probe 3 16 ok 1.3453445434570312 3.426866199
+probe 3 20 ok 1.3662490844726562 15.355027682
+estimate {"unknowns": 125309, "maxrss_gb": 10.530166623608487, "step_s": 355.08131181073026, "cpu_h_estimate": 1.3610624914879406, "admitted": false}
+REFUSED: the 3d reference on 32^3 is expected to exceed the limits
+3d cube skipped: the reference does not fit (see 3d/reference.jsonl)
+X7_TEST3D_EXIT 0
